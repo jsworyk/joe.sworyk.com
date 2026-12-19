@@ -1,0 +1,1950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joe Sworyk portfolio</title>
+<meta name="claude:search" content="Portfolio of Joe Sworyk, a senior full-stack engineer in Winnipeg (Staff Software Engineer at Craver Solutions, over five years at Amazon) who works in TypeScript, React, React Native and Node. It opens on a dark hero with a live phone demo that re-brands itself from a brand colour and shows its contrast checks, then a dated work history (Craver Solutions, Arena Physica, Amazon, Toronto Star, Perfect Presence, Scrawlr), a How I work section with a skills list and his process for planning the work that coding agents build, a wall of six projects built outside his day job (Froese Financial, Alooma Network, FatTuna, HotSpot, LinkPerks, Trainr) with case studies, key decisions and screens, and contact details. Availability: open to Staff roles, full-time or contract, remote, TN-eligible for US roles, Central Time. Also a developer resume, CV or work showcase.">
+<meta name="description" content="Joe Sworyk is a senior full-stack engineer in Winnipeg: 9+ years with React, React Native and TypeScript, over five at Amazon, now Staff Software Engineer at Craver Solutions. Open to Staff roles, full-time or contract, remote.">
+<link rel="canonical" href="https://joe.sworyk.com/">
+<meta property="og:url" content="https://joe.sworyk.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Joe Sworyk, senior full-stack engineer">
+<meta property="og:description" content="9+ years building web and mobile apps with React, React Native and TypeScript. Over five years at Amazon, now Staff engineer at Craver. Case studies with real decisions and screens.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='t' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF7A4D'/%3E%3Cstop offset='1' stop-color='%23FFC2A8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%230A0A0B'/%3E%3Cpath d='M11 34 L32 44.5 L53 34' fill='none' stroke='%23F4F4F5' stroke-opacity='.4' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M11 23.5 L32 34 L53 23.5' fill='none' stroke='%23F4F4F5' stroke-opacity='.78' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M32 9 L53 19.5 L32 30 L11 19.5 Z' fill='url(%23t)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens: "Lit by the work" (round 4). Two rooms: ink for the work, paper for the career. ===== */
+@font-face{font-family:"Geist Fallback";src:local("Arial"),local("ArialMT");size-adjust:102.2%;ascent-override:92%;descent-override:22%;line-gap-override:0%}
+@font-face{font-family:"Geist Mono Fallback";src:local("Menlo"),local("Menlo-Regular");size-adjust:99.7%}
+@font-face{font-family:"Instrument Serif Fallback";font-style:italic;src:local("Georgia Italic"),local("Georgia-Italic");size-adjust:78%}
+:root{
+  color-scheme:dark;
+  --ink-0:#0A0A0B;--ink-1:#111113;--ink-2:#18181B;--ink-3:#232327;
+  --ink-line:rgba(255,255,255,.08);--ink-line-2:rgba(255,255,255,.14);
+  --ink-text:#EDEDEF;--ink-mute:#A1A1AA;
+  --paper:#F4F1EA;--paper-2:#EBE7DD;--paper-card:#FBFAF6;
+  --text:#17150F;--text-2:#3D3A33;--text-mute:#5E5A51;
+  --line:rgba(23,21,15,.12);--line-2:rgba(23,21,15,.24);
+  --acc:#B83A14;--acc-hi:#FF7A4D;
+  --f-sans:"Geist","Geist Fallback",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"Geist Mono","Geist Mono Fallback",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --f-serif:"Instrument Serif","Instrument Serif Fallback",Georgia,serif;
+  --fs-d1:clamp(2.375rem,1.2rem + 3.3vw,4.125rem);
+  --fs-d2:clamp(2rem,1.1rem + 3.8vw,4.5rem);
+  --fs-d3:clamp(3rem,1rem + 7vw,8rem);
+  --fs-h3:clamp(1.375rem,1.1rem + .6vw,1.75rem);
+  --fs-num:clamp(2.75rem,1.2rem + 3.6vw,4.5rem);
+  --fs-lede:clamp(1.0625rem,1rem + .3vw,1.25rem);
+  --fs-body:1.0625rem;--fs-small:.9375rem;
+  --ease-out:cubic-bezier(.16,1,.3,1);
+  --mx:clamp(20px,5vw,80px);--gap:24px;
+  --section:clamp(80px,4rem + 5vw,168px);
+  /* room tokens: ink by default */
+  --bgc:var(--ink-0);--fg:var(--ink-text);--fg2:#D4D4D8;--mu:var(--ink-mute);--ln:var(--ink-line);--ln2:var(--ink-line-2);--card:var(--ink-1);--card2:var(--ink-2);--a:var(--acc-hi);--on-a:#0A0A0B;
+}
+.paper,body.nav-paper .nav{color-scheme:light;--bgc:var(--paper);--fg:var(--text);--fg2:var(--text-2);--mu:var(--text-mute);--ln:var(--line);--ln2:var(--line-2);--card:var(--paper-card);--card2:var(--paper-2);--a:var(--acc);--on-a:#fff}
+.paper{background:var(--paper);color:var(--text-2)}
+.ink{background:var(--ink-0);color:var(--fg2)}
+
+/* ===== Base ===== */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%;background:var(--ink-0)}
+body{margin:0;background:var(--ink-0);color:var(--fg2);font:400 var(--fs-body)/1.6 var(--f-sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{margin:0;color:var(--fg);font-family:var(--f-sans);font-weight:600;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+h1 em,h2 em,.em{font-family:var(--f-serif);font-style:italic;font-weight:400;font-size:1.08em;letter-spacing:-.01em;color:var(--a)}
+p,li,dd,figcaption{text-wrap:pretty}
+p,figure{margin:0}
+ul,ol{margin:0;padding:0}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+::selection{background:color-mix(in srgb,var(--a) 30%,transparent)}
+.wrap{max-width:calc(1280px + 2 * var(--mx));margin:0 auto;padding-inline:var(--mx)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--ink-text);color:var(--ink-0);padding:12px 16px;border-radius:8px;text-decoration:none;font-weight:500}
+.skip:focus{top:12px}
+.mono{font-family:var(--f-mono);font-size:.8125rem;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.eyebrow{display:block;margin:0 0 16px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+.h2{font-size:var(--fs-d2);letter-spacing:-.04em;line-height:1.02;max-width:17em}
+.sub{font-size:var(--fs-lede);color:var(--mu);max-width:36em;margin-top:24px;line-height:1.5}
+.sec{padding-block:var(--section)}
+@media(scripting:enabled){[data-copy]{display:inline-flex}}
+html:not(.js) [data-copy],html:not(.js) .menu-btn,html:not(.js) .ctl,html:not(.js) .tl-more{display:none!important}
+
+/* ===== Buttons and links (colour changes are instant; only transforms animate) ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:500 var(--fs-small)/1.2 var(--f-sans);border:1px solid var(--ln2);background:transparent;color:var(--fg);text-decoration:none;white-space:nowrap;transition:transform .18s var(--ease-out)}
+.btn:hover{border-color:var(--fg)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:var(--a);color:var(--on-a);border-color:var(--a)}
+.btn.icon{width:48px;padding:0}
+.btn svg{width:18px;height:18px;flex:none}
+.flip{display:inline-grid;height:1.2em;overflow:hidden;line-height:1.2}
+.flip>span{grid-area:1/1;transition:transform .42s var(--ease-out)}
+.flip>span+span{transform:translateY(110%)}
+.done .flip>span:first-child{transform:translateY(-110%)}
+.done .flip>span+span{transform:none}
+.tlink{color:var(--fg);text-decoration:underline;text-decoration-color:var(--a);text-decoration-thickness:1.5px;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+.tlink:hover{text-decoration-thickness:2.5px}
+.spec .tlink,.rail figcaption .tlink{display:inline;min-height:0;position:relative}
+.spec .tlink::after,.rail figcaption .tlink::after{content:"";position:absolute;inset:-12px 0 -14px}
+.tag{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:6px;font:500 12px/1 var(--f-mono);letter-spacing:.02em;white-space:nowrap;background:rgba(63,185,80,.14);color:#7EE2A8}
+.tag::before{content:"";width:6px;height:6px;flex:none;background:currentColor;border-radius:1px}
+
+/* ===== Nav: dark at load (the hero is dark), paper over the paper room ===== */
+.nav{position:sticky;top:0;z-index:40;height:64px;border-bottom:1px solid var(--ln);color:var(--fg)}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--ink-0) 78%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}
+body.nav-paper .nav{background:color-mix(in srgb,var(--paper) 84%,transparent)}
+.nav>.wrap{height:100%;display:flex;align-items:center;gap:24px}
+.brand{font:600 17px/1 var(--f-sans);letter-spacing:-.01em;text-decoration:none;color:var(--fg);min-height:44px;display:inline-flex;align-items:center;gap:11px;white-space:nowrap}
+.mark{position:relative;flex:none;width:34px;height:34px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;padding-right:1px;background:radial-gradient(130% 130% at 0% 0%,color-mix(in srgb,var(--acc-hi) 34%,transparent),transparent 58%),linear-gradient(160deg,#1C1C1F,#0A0A0B);box-shadow:inset 0 0 0 1px rgba(255,255,255,.10),inset 0 1px 0 rgba(255,255,255,.14),0 8px 20px -10px color-mix(in srgb,var(--acc-hi) 70%,transparent)}
+.mark::after{content:"";position:absolute;inset:-1px;border-radius:11px;box-shadow:0 0 0 1px color-mix(in srgb,var(--acc-hi) 55%,transparent),0 0 22px -2px color-mix(in srgb,var(--acc-hi) 55%,transparent);opacity:0;transition:opacity .25s var(--ease,ease)}
+.brand:hover .mark::after,.brand:focus-visible .mark::after{opacity:1}
+.mark svg{width:30px;height:30px;overflow:visible}
+.mark .mk-a{stop-color:var(--acc-hi)}
+.mark .mk-b{stop-color:color-mix(in srgb,var(--acc-hi) 45%,#fff)}
+.mark .mk-halo{fill:var(--acc-hi);opacity:.55}
+.mark .mk-l2,.mark .mk-l3{fill:none;stroke:#F4F4F5;stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.mark .mk-l2{stroke-opacity:.72}
+.mark .mk-l3{stroke-opacity:.34}
+.brand .bn{display:inline-flex;flex-direction:column;gap:4px}
+.brand .bn small{font:500 10.5px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+@media(max-width:420px){.brand .bn small{display:none}}
+.nl{display:flex;gap:4px;margin-left:auto}
+.nl a{font:500 15px/1 var(--f-sans);color:var(--mu);text-decoration:none;padding:0 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px}
+.nl a:hover,.nl a[aria-current]{color:var(--fg)}
+.nav-cta .btn{min-height:44px;padding:0 20px}
+.crumb{display:none;align-items:center;gap:12px;min-width:0}
+.crumb a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:500 15px/1 var(--f-sans);color:var(--mu);text-decoration:none;white-space:nowrap}
+.crumb a:hover{color:var(--fg)}
+.crumb .mono{color:var(--fg);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.crumb svg{width:16px;height:16px}
+.menu-btn{display:none;width:44px;height:44px;border:1px solid var(--ln2);border-radius:50%;background:none;place-items:center;padding:0;margin-left:auto}
+.menu-btn span,.menu-btn span::before{display:block;width:16px;height:1.5px;background:var(--fg);position:relative;transition:transform .18s var(--ease-out)}
+.menu-btn span::before{content:"";position:absolute;top:5px}
+.menu-btn span{transform:translateY(-2.5px)}
+.menu-btn[aria-expanded=true] span{transform:rotate(45deg)}
+.menu-btn[aria-expanded=true] span::before{transform:translateY(-5px) rotate(-90deg)}
+.sheet{position:fixed;inset:64px 0 0;z-index:39;background:var(--ink-0);color:var(--ink-text);padding:24px var(--mx) 32px;display:flex;flex-direction:column;--fg:var(--ink-text);--a:var(--acc-hi);--on-a:#0A0A0B;--ln2:var(--ink-line-2)}
+.sheet ul{list-style:none}
+.sheet .row{display:flex;justify-content:space-between;align-items:center;min-height:64px;font:600 32px/1 var(--f-sans);letter-spacing:-.03em;color:var(--ink-text);text-decoration:none;border-bottom:1px solid var(--ink-line)}
+.sheet .row .mono{color:var(--ink-mute);font-weight:400}
+.sheet .acts{margin-top:auto;display:flex;gap:12px}
+.sheet .acts .btn{flex:1}
+body.menu-open{overflow:hidden}
+@media(max-width:720px){.nl,.nav-cta{display:none}.menu-btn{display:grid}body.is-case .menu-btn{margin-left:auto}}
+
+/* ===== Hero: the dark room, with the live demo on the right ===== */
+.hero{position:relative;overflow:clip;padding:40px 0 64px;background:var(--ink-0)}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);align-items:start}
+.hero-txt{padding-top:40px}
+.hero-txt{grid-column:1/span 8;min-width:0}
+.avail{display:inline-flex;align-items:center;gap:10px;min-height:32px;padding:5px 14px;background:var(--ink-2);border:1px solid var(--ink-line-2);border-radius:16px;font:500 13px/1.4 var(--f-mono);color:var(--ink-text)}
+.avail i{flex:none;width:8px;height:8px;border-radius:50%;background:#3FB950;box-shadow:0 0 0 3px rgba(63,185,80,.25)}
+.status{margin-top:16px;color:var(--ink-mute)}
+.hero h1{margin-top:24px;font-size:var(--fs-d1);letter-spacing:-.045em;line-height:.98;max-width:15em}
+.hero h1 em{display:block;margin-top:.04em;font-size:1em}
+.hero .lede{margin-top:24px;font-size:var(--fs-lede);line-height:1.5;color:#CFCFD6;max-width:36em}
+.hero .lede b{color:var(--ink-text);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.record{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;margin-top:36px;padding-top:20px;border-top:1px solid var(--ink-line);max-width:40em}
+.record .eyebrow{margin:0;width:100%;font-size:12px}
+.record>span:not(.eyebrow){font:600 20px/1.2 var(--f-sans);letter-spacing:-.01em;color:var(--ink-text)}
+.record small{margin-left:8px;font:400 12px/1 var(--f-mono);color:var(--ink-mute)}
+
+/* The live stage */
+.live{grid-column:9/span 4;position:relative;display:grid;justify-items:center;min-width:0}
+.dpw{position:relative;isolation:isolate}
+.dpw .glow{position:absolute;z-index:-1;left:50%;top:50%;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(closest-side,var(--c,#f97316),transparent 72%);opacity:0;pointer-events:none;transition:opacity .6s var(--ease-out)}
+.dpw .glow.on{opacity:.35}
+.fchip{position:absolute;z-index:2;display:grid;gap:2px;padding:10px 14px;border-radius:14px;background:rgba(24,24,27,.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid var(--ink-line-2);white-space:nowrap;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.fchip span{font:400 13px/1.3 var(--f-sans);color:var(--ink-mute)}
+.fchip b{font:500 15px/1.3 var(--f-mono);color:var(--ink-text);font-variant-numeric:tabular-nums}
+.fchip em,.cr em{font:500 11px/1 var(--f-mono);font-style:normal;padding:3px 7px;border-radius:99px;margin-left:8px;background:rgba(52,211,153,.14);color:#6ee7b7;vertical-align:2px}
+.fchip em.fail,.cr em.fail{background:rgba(251,113,133,.14);color:#fda4af}
+.fchip.c1{left:-64px;top:24%}
+.fchip.c2{right:-48px;top:62%}
+.ctl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 12px;margin-top:20px;max-width:360px}
+.sw{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.sw button,.sw label{position:relative;width:44px;height:44px;border:0;border-radius:50%;background:none;padding:0;display:grid;place-items:center;transition:transform .18s var(--ease-out)}
+.sw button::before,.sw label::before{content:"";width:32px;height:32px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.sw label::before{background:conic-gradient(#f43f5e,#f59e0b,#84cc16,#06b6d4,#6366f1,#d946ef,#f43f5e)}
+.sw button[aria-pressed=true]::before{box-shadow:0 0 0 3px var(--ink-0),0 0 0 5px var(--ink-text)}
+.sw button:active,.sw label:active{transform:scale(.92)}
+.sw label{cursor:pointer}
+.sw label:focus-within{outline:2px solid var(--acc-hi);outline-offset:0}
+.sw input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;margin:0;border:0;padding:0}
+.seg{width:140px;display:inline-grid;grid-template-columns:1fr 1fr;padding:3px;border-radius:12px;background:var(--ink-2);border:1px solid var(--ink-line);position:relative}
+.seg button{position:relative;z-index:1;border:0;background:none;padding:0;font-size:14px;color:var(--ink-mute);border-radius:9px;min-height:44px}
+.seg button[aria-pressed=true]{color:var(--ink-text)}
+.seg::before{content:"";position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:9px;background:var(--ink-3);transition:transform .18s var(--ease-out)}
+.seg.is-dark::before{transform:translateX(100%)}
+.checks{width:auto}
+.checks[open]{width:100%;text-align:center}
+.checks summary{list-style:none;width:184px;justify-content:center;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--ink-line-2);font:500 14px/1 var(--f-sans);color:var(--ink-text);cursor:pointer}
+.checks summary::-webkit-details-marker{display:none}
+.checks summary::after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.checks[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.checks .panel{margin-top:12px;padding:16px;border-radius:14px;background:var(--ink-2);border:1px solid var(--ink-line);text-align:left}
+.checks .panel>p{font-size:13px;line-height:1.5;color:var(--ink-mute);margin-top:12px}
+.cr{display:grid;gap:6px;font-size:13.5px;list-style:none}
+.cr li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 10px;border-radius:10px;background:var(--ink-1);border:1px solid var(--ink-line)}
+.cr span{color:var(--ink-mute);line-height:1.3}
+.cr small{display:block;font:12px/1.4 var(--f-mono);color:var(--ink-mute);margin-top:2px}
+.cr b{font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink-text)}
+.accent-chip{display:flex;align-items:center;gap:8px;margin-top:12px;color:var(--ink-mute);font-size:12px}
+.accent-chip i{width:12px;height:12px;flex:none;border-radius:3px;background:var(--acc-hi)}
+.ichip{display:none;font:500 13px/1.3 var(--f-mono);color:var(--ink-text);padding:8px 14px;border-radius:12px;background:var(--ink-2);border:1px solid var(--ink-line-2)}
+.ichip span{font-family:var(--f-sans);color:var(--ink-mute);margin-right:6px}
+.live .cap{min-height:3em;margin-top:16px;font-size:13px;line-height:1.5;color:var(--ink-mute);text-align:center;max-width:30em}
+
+/* The phone mock. Its own palette comes from the theme engine via inline custom properties. */
+.dp{min-height:0;--p:#f97316;--on:#111111;--pt:#f97316;--bg:#141210;--sf:#1f1c19;--tx:#fafaf9;--mt:#a8a29e;--ln:rgba(255,255,255,.1);width:clamp(240px,17.4vw,256px);aspect-ratio:9/19.3;border-radius:46px;padding:10px;background:linear-gradient(145deg,#3a3a40,#121215 40%,#26262b);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 0 0 1px rgba(255,255,255,.1) inset,0 50px 100px -30px rgba(0,0,0,.8)}
+.ds{position:relative;height:100%;border-radius:37px;overflow:hidden;background:var(--bg);color:var(--tx);display:flex;flex-direction:column;font-size:12px;line-height:1.35}
+.ds button{position:relative;color:var(--tx)}
+.ds button::after{content:"";position:absolute;inset:-7px}
+.ds :focus-visible{outline-color:var(--pt)}
+.sb{display:flex;justify-content:space-between;align-items:center;padding:13px 24px 6px;font-size:12px;font-weight:600}
+.sb::after{content:"";position:absolute;top:9px;left:50%;width:82px;height:24px;margin-left:-41px;border-radius:20px;background:#000}
+.sb i{display:inline-block;width:22px;height:10px;border-radius:3px;border:1.5px solid currentColor;opacity:.9;position:relative}
+.sb i::after{content:"";position:absolute;inset:1.5px;right:5px;background:currentColor;border-radius:1px}
+.dh{display:flex;align-items:center;gap:10px;padding:10px 14px 0}
+.dh .x{flex:none;width:44px;height:44px;margin:-7px;border-radius:50%;border:0;display:grid;place-items:center;background:none;font-size:15px;line-height:1;padding:0}
+.dh .x::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1px solid var(--ln)}
+.dh div{flex:1;min-width:0}
+.dh b{display:block;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dh span{color:var(--mt)}
+.dh .all{flex:none;min-width:44px;min-height:44px;margin:-8px 0;font-size:12px;padding:0 10px;border-radius:99px;border:0;background:none;font-weight:600;line-height:1}
+.dh .all::before{content:"";position:absolute;inset:8px 0;border-radius:99px;border:1px solid var(--ln)}
+.pg{display:flex;gap:4px;padding:12px 14px 0}
+.pg i{flex:1;height:4px;border-radius:4px;background:var(--ln);overflow:hidden;position:relative}
+.pg i::after{content:"";position:absolute;inset:0;background:var(--pt);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease-out)}
+.pg i.on::after{transform:none}
+.dm{position:relative;margin:12px 14px 0;border-radius:16px;overflow:hidden;aspect-ratio:16/11;background:#3b2618}
+.dm img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease-out)}
+.dm .pl{position:absolute;inset:0;margin:auto;width:42px;height:42px;border-radius:50%;background:var(--p);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.dm .pl::after{content:"";border-left:12px solid var(--on);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.dt{padding:14px 16px 0;font-size:15px;line-height:1.35;font-weight:500;letter-spacing:-.01em;min-height:72px}
+.dv{margin:8px 14px 0;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--sf);border:1px solid var(--ln)}
+.dv i{flex:none;width:28px;height:28px;border-radius:50%;background:color-mix(in srgb,var(--pt) 18%,transparent);display:grid;place-items:center}
+.dv i::after{content:"";width:7px;height:12px;border-radius:6px;background:var(--pt)}
+.dv span{color:var(--mt);line-height:1.3}
+.dv b{color:var(--tx);font-weight:600}
+.db{margin-top:auto;display:flex;gap:8px;padding:14px 14px 22px}
+.db button{flex:1;height:44px;border-radius:99px;font-size:12.5px;font-weight:600;border:1px solid var(--ln);background:none}
+.db button::after{inset:-7px -4px}
+.db button:disabled{opacity:.45;cursor:default}
+.ds .nx{background:var(--p);color:var(--on);border-color:var(--p)}
+.dsteps{position:absolute;left:0;right:0;bottom:0;top:92px;z-index:3;background:var(--sf);border-top:1px solid var(--ln);border-radius:22px 22px 0 0;padding:16px 14px 22px;display:flex;flex-direction:column;gap:6px;box-shadow:0 -20px 40px -20px rgba(0,0,0,.4)}
+.dsteps p{font-weight:600;font-size:13px;padding:0 4px 6px}
+.dsteps button{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:44px;padding:10px;border-radius:12px;border:1px solid var(--ln);background:var(--bg);font-size:12.5px;line-height:1.35}
+.dsteps button::after{inset:-3px 0}
+.dsteps button[aria-current] span{color:var(--tx);font-weight:700}
+.dsteps span{flex:none;color:var(--mt);font-variant-numeric:tabular-nums}
+.dover{position:absolute;inset:0;z-index:4;background:var(--bg);display:flex;flex-direction:column;justify-content:flex-end;padding:48px 18px 22px;gap:8px}
+.dover b{font-size:19px;line-height:1.2;letter-spacing:-.01em}
+.dover span{color:var(--mt)}
+.dover button{margin-top:10px;height:44px;border-radius:99px;font-weight:600;font-size:13px;border:1px solid var(--p)}
+
+/* Proof: still in the dark room, four numerals */
+.proof{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-top:72px;padding-top:40px;border-top:1px solid var(--ink-line)}
+.proof .num{display:block;font:500 var(--fs-num)/.95 var(--f-sans);letter-spacing:-.045em;font-variant-numeric:tabular-nums;color:var(--ink-text);white-space:nowrap}
+.proof .num.word{font-size:clamp(2rem,1.3rem + 1.6vw,2.5rem);line-height:1;padding-block:calc((var(--fs-num) * .95 - 2.5rem) / 2) 0}
+.proof p{margin-top:16px;font-size:var(--fs-small);line-height:1.5;color:var(--ink-mute)}
+.proof p b{color:var(--ink-text);font-weight:500}
+.proof small{display:block;margin-top:12px;font:500 12px/1.3 var(--f-mono);color:var(--acc-hi)}
+
+@media(max-width:1023px){
+  .hero-grid{grid-template-columns:1fr;min-height:0;gap:56px}
+  .hero-txt,.live{grid-column:1/-1}
+  .dp{width:260px}
+  .proof{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px var(--gap)}
+  .proof .num{font-size:min(2.75rem,11.5vw)}.proof .num.word{font-size:2rem;padding:0}
+}
+@media(max-width:599px){.proof{grid-template-columns:1fr;gap:32px}.proof .num{font-size:2.75rem}}
+@media(max-width:699px){
+  .hero{padding-top:32px}
+  .hero-txt{padding-top:0}
+  .hero h1 em{display:inline;margin:0}
+  .dp{width:224px}
+  .fchip{display:none}
+  .ichip{display:block}
+  .record{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px}
+  .record>span:not(.eyebrow){font-size:17px}
+  .record .eyebrow{grid-column:1/-1}
+  .avail{font-size:12px;padding:5px 12px;gap:8px}
+  .record small{display:block;margin:4px 0 0}
+  .cta .btn:not(.icon){padding:0 18px}
+}
+
+/* ===== Experience: the paper room ===== */
+#experience{padding:160px 0 var(--section)}
+.tl{list-style:none;margin-top:64px;position:relative}
+.tl::before{content:"";position:absolute;left:171.5px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.tl>li{display:grid;grid-template-columns:160px 24px minmax(0,1fr);padding-bottom:24px;position:relative}
+.tl>li.full{padding-bottom:56px}
+.tl .when{padding-top:4px;color:var(--text-mute);font-size:12.5px}
+.tl>li.full .when{position:sticky;top:88px;align-self:start;color:var(--text)}
+.tl .node{width:9px;height:9px;margin:9px auto 0;border-radius:50%;background:var(--paper);border:1.5px solid var(--line-2);position:relative;z-index:1}
+.tl>li.current .node{width:11px;height:11px;margin-top:8px;background:var(--acc);border:0;box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 18%,transparent)}
+.tl .body{max-width:44em;padding-left:24px}
+.tl h3{font-size:20px;letter-spacing:-.015em}
+.tl>li.full h3{font-size:28px;letter-spacing:-.02em}
+.tl .org{margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;font-size:15px}
+.tl .org b{color:var(--text);font-weight:600}
+.tl .org span{font:400 12.5px/1.4 var(--f-mono);color:var(--text-mute)}
+.tl .about{margin-top:8px;font-size:var(--fs-small);color:var(--text-mute)}
+.tl .one{margin-top:12px;font-size:var(--fs-small);color:var(--text-2)}
+.tl>li.full .one{font-size:var(--fs-body)}
+.tl .extra{margin-top:12px;padding-left:18px;font-size:var(--fs-small);color:var(--text-2);display:grid;gap:6px}
+@media(scripting:enabled){.tl .extra:not(.open){display:none}}
+.tl-more{margin-top:8px;min-height:44px;padding:0;border:0;background:none;font:500 14px/1 var(--f-sans);color:var(--text);text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:4px}
+@media(max-width:720px){
+  #experience{padding-top:96px}
+  .tl::before{left:12px}
+  .tl>li{grid-template-columns:24px minmax(0,1fr)}
+  .tl .when{grid-column:2;grid-row:1;padding:0 0 4px 16px}
+  .tl>li.full .when{position:static}
+  .tl .node{grid-column:1;grid-row:1}
+  .tl .body{grid-column:2;padding-left:16px}
+}
+
+/* ===== How I work: a ruled table, then the agentic process strip ===== */
+.how{list-style:none;margin-top:64px;border-bottom:1px solid var(--line)}
+.how>li{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);padding:28px 0;border-top:1px solid var(--line)}
+.how h3{grid-column:1/span 4;font-size:24px;letter-spacing:-.02em;align-self:start}
+.how h3 span{background:linear-gradient(var(--acc),var(--acc)) 0 100%/100% 2px no-repeat;background-size:0 2px}
+.how p{grid-column:5/span 7;max-width:64ch;color:var(--text-2)}
+@media(hover:hover){.how>li:hover h3 span{background-size:100% 2px}}
+@media(max-width:1023px){
+  .how>li{grid-template-columns:1fr;gap:12px;padding:20px 0}
+  .how h3,.how p{grid-column:1}
+}
+.agentic{margin-top:96px}
+.agentic h3.t{font-size:28px;letter-spacing:-.02em}
+.agentic .line{margin-top:12px;max-width:40em;color:var(--text-2)}
+.strip{list-style:none;position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.stripw{position:relative;margin-top:32px}
+.stripw .wire{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-2)}
+.stripw .track{position:absolute;left:0;right:0;top:calc(50% - 3px);height:6px;overflow:clip;pointer-events:none;z-index:2}
+.stripw .tok{position:absolute;inset:0 0 0 0;transform:translateX(-10%)}
+.stripw .tok::before{content:"";position:absolute;left:-3px;top:0;width:6px;height:6px;background:var(--acc)}
+.strip li{position:relative;z-index:1;min-width:0;padding:16px;border-radius:14px;background:var(--paper-card)}
+.strip li.me{border:1.5px solid var(--text)}
+.strip li.bot{border:1px dashed var(--line-2)}
+.strip .nm{display:flex;align-items:center;gap:8px;font:600 15px/1.2 var(--f-sans);color:var(--text)}
+.strip .g{flex:none;width:8px;height:8px;background:var(--text)}
+.strip .bot .g{background:none;border:1px dashed var(--text-mute);border-radius:50%}
+.strip .lane{display:block;margin-top:10px;font:500 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-mute)}
+.strip .me .lane{color:var(--acc)}
+.strip .art{display:block;margin-top:6px;font:400 12px/1.4 var(--f-mono);color:var(--text-mute)}
+.agentic .more{margin-top:24px;max-width:48em;font-size:var(--fs-small);color:var(--text-2)}
+@media(max-width:1023px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}.stripw .wire,.stripw .track{display:none}}
+@media(max-width:699px){
+  .strip{grid-template-columns:1fr;gap:8px}
+  .strip::before{content:"";position:absolute;left:20px;top:16px;bottom:16px;width:1px;background:var(--line-2)}
+  .strip li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;min-height:56px;padding:10px 14px}
+  .strip .nm{grid-column:1;grid-row:1}
+  .strip .lane{grid-column:1;grid-row:2;margin:0 0 0 16px}
+  .strip .art{grid-column:2;grid-row:1/3;margin:0;text-align:right;max-width:20ch}
+}
+.tk{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-top:72px;padding-top:32px;border-top:1px solid var(--line)}
+.tk dt{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-mute)}
+.tk dd{margin:8px 0 0;font-size:var(--fs-small);color:var(--text-2)}
+
+/* ===== Projects: the wall, back in the dark room ===== */
+#projects{padding:176px 0 120px}
+.wall{list-style:none;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);margin-top:64px}
+.wall>li{display:grid;min-width:0}
+.wall>li:nth-child(1){grid-column:span 7;height:600px}
+.wall>li:nth-child(2){grid-column:span 5;height:600px}
+.wall>li:nth-child(3){grid-column:span 5;height:560px}
+.wall>li:nth-child(4){grid-column:span 7;height:560px}
+.wall>li:nth-child(5),.wall>li:nth-child(6){grid-column:span 6;height:520px}
+.ptile{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;border-radius:28px;background:var(--ink-1);border:1px solid var(--ink-line);overflow:clip;isolation:isolate;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);text-decoration:none;color:inherit;transition:transform .18s var(--ease-out)}
+.ptile::after{content:"";position:absolute;top:0;left:30%;width:40%;height:1px;background:color-mix(in srgb,var(--pc) 60%,transparent)}
+.ptile:focus-visible{outline:2px solid var(--acc-hi);outline-offset:4px}
+.pstage{position:relative;min-height:0;overflow:clip}
+.pstage::before{content:"";position:absolute;inset:0;background:radial-gradient(75% 95% at 50% 105%,color-mix(in srgb,var(--pc) 55%,transparent),transparent 72%);opacity:.7;transition:opacity .42s var(--ease-out)}
+.devs,.lift{position:absolute;inset:0}
+.lift{transition:transform .7s var(--ease-out)}
+.lift>*{position:absolute}
+.ptxt{padding:24px 28px 28px;position:relative}
+.pmeta{display:flex;flex-wrap:wrap;gap:4px 14px;font:400 12px/1.4 var(--f-mono);color:var(--ink-mute)}
+.pmeta .st{display:inline-flex;align-items:center;gap:6px;color:var(--ink-text)}
+.pmeta .st::before{content:"";width:7px;height:7px;border-radius:50%;background:#3FB950}
+.pmeta .st.pre::before{background:none;border:1.5px solid var(--ink-mute)}
+.pmeta .st.rel::before{background:var(--ink-mute)}
+.ptile h3{margin-top:8px;font-size:28px;letter-spacing:-.02em;color:var(--ink-text)}
+.ptile p{margin-top:6px;font-size:var(--fs-small);line-height:1.5;color:var(--ink-mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.parrow{position:absolute;z-index:3;top:20px;right:20px;width:40px;height:40px;border-radius:50%;background:var(--ink-2);border:1px solid var(--ink-line-2);display:grid;place-items:center;color:var(--ink-text)}
+.parrow svg{width:18px;height:18px;transition:transform .18s var(--ease-out)}
+@media(hover:hover) and (pointer:fine){
+  .ptile:hover{transform:translateY(-4px)}
+  .ptile:hover .pstage::before{opacity:1}
+  .ptile:hover .lift{transform:translateY(-10px)}
+  .ptile:hover .parrow{background:var(--ink-text);color:var(--ink-0)}
+  .ptile:hover .parrow svg{transform:translateX(3px)}
+}
+.ptile:active{transform:scale(.99)}
+/* Tile compositions (decorative: the tile name labels the link) */
+.t-froese .frame{width:124%;left:5%;bottom:-24px}
+.t-froese .frame img{aspect-ratio:8/3}
+.t-alooma .phone{width:33%;bottom:-40px}
+.t-alooma .phone:first-child{left:calc(50% - 33% - 6px)}
+.t-alooma .phone:last-child{left:calc(50% + 6px);bottom:0}
+.t-fattuna .phone{width:30%}
+.t-fattuna .phone:first-child{left:14%;bottom:-48px;z-index:2}
+.t-fattuna .phone:last-child{right:12%;bottom:0;filter:brightness(.8)}
+.t-hotspot .frame{width:88%;left:6%;bottom:-32px}
+.t-hotspot .frame img{aspect-ratio:16/10}
+.t-linkperks .card{border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.t-linkperks .card:first-child{width:50%;left:8%;bottom:-40px}
+.t-linkperks .card:last-child{width:36%;right:8%;bottom:16px;border-radius:16px;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 30px 60px -20px rgba(0,0,0,.6)}
+.t-trainr .phone{width:28%;left:44%;bottom:-56px}
+.t-trainr .card{width:28%;left:16%;bottom:80px;border-radius:16px;overflow:hidden;transform:rotate(-4deg);box-shadow:0 0 0 1px rgba(255,255,255,.12),0 30px 60px -20px rgba(0,0,0,.7);z-index:2}
+@media(max-width:1023px){
+  .wall{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wall>li:nth-child(n){grid-column:span 1;height:480px}
+}
+@media(max-width:699px){
+  #projects{padding:96px 0 80px}
+  .wall{grid-template-columns:1fr;gap:16px}
+  .wall>li:nth-child(n){height:auto}
+  .ptile{grid-template-rows:168px auto}
+  .ptxt{padding:18px 20px 22px}
+  .ptile p{-webkit-line-clamp:1}
+  .pmeta>span:nth-child(2){display:none}
+  #projects{padding:80px 0 64px}
+  .agentic .more{font-size:14.5px}
+  .proof{gap:32px 16px}
+  .proof p{font-size:14px;margin-top:12px}
+  .proof small{margin-top:8px}
+  .tl .one{margin-top:8px}
+  .tl>li:not(.full) h3{font-size:18px}
+  .tl>li{padding-bottom:20px}
+  .how>li{padding:16px 0}
+  .how{margin-top:40px}
+  .tl{margin-top:40px}
+  .wall{margin-top:40px}
+  .sub{margin-top:16px}
+  #contact .walk{margin-top:24px}
+  .hero .cta{margin-top:24px}
+  .record{margin-top:28px}
+  .tk{grid-template-columns:1fr 1fr;gap:20px 16px;margin-top:48px}
+  .tk dd{font-size:14px}
+  .how p{font-size:var(--fs-small)}
+  .agentic{margin-top:64px}
+  #contact{padding:96px 0 40px}
+  .proof{margin-top:48px;padding-top:32px}
+  #experience{padding-top:80px}
+  .tl>li.full{padding-bottom:40px}
+}
+
+/* ===== Device frames (shared) ===== */
+.frame{background:#1f1f22;border-radius:10px 10px 0 0;overflow:hidden;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 0 0 1px rgba(255,255,255,.08),0 50px 100px -40px rgba(0,0,0,.8)}
+.frame .bar{height:28px;display:flex;align-items:center;gap:7px;padding:0 12px;background:linear-gradient(#2a2a2e,#1f1f22);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:#ff5f57;filter:saturate(.7)}
+.frame .bar i:nth-child(2){background:#febc2e}
+.frame .bar i:nth-child(3){background:#28c840}
+.frame img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:var(--ink-2)}
+.phone{padding:3.4%;border-radius:15%/7%;background:linear-gradient(145deg,#3a3a40,#121215 40%,#26262b);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 1px rgba(255,255,255,.1),0 40px 80px -30px rgba(0,0,0,.7)}
+.phone img{width:100%;aspect-ratio:660/1431;border-radius:12%/5.6%;object-fit:cover;object-position:top;background:var(--ink-2)}
+.tile{border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 40px 80px -30px rgba(0,0,0,.7)}
+.tile img{width:100%;object-fit:cover;object-position:top;background:var(--ink-2)}
+.card img{width:100%;background:var(--ink-2)}
+
+/* ===== Contact and footer: the dark room continued ===== */
+#contact{padding:160px 0 48px;text-align:center}
+#contact .h2{margin-inline:auto;max-width:14em}
+#contact .sub{margin-inline:auto}
+.mail{display:inline-block;position:relative;margin-top:48px;padding-block:4px;font:500 clamp(2rem,1rem + 4.4vw,4.5rem)/1.15 var(--f-sans);letter-spacing:-.04em;color:var(--ink-text);text-decoration:none;overflow-wrap:anywhere}
+.mail .at{font-family:var(--f-serif);font-style:italic;font-weight:400;color:var(--acc-hi);padding:0 .02em}
+.mail::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--acc-hi);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease-out)}
+.mail:hover::after,.mail:focus-visible::after{transform:none}
+#contact .acts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:40px}
+#contact .walk{margin:32px auto 0;max-width:36em;color:var(--ink-mute);font-size:var(--fs-small)}
+footer{background:var(--ink-0)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:32px 48px;background:linear-gradient(var(--ink-line),var(--ink-line)) var(--mx) 0/calc(100% - 2 * var(--mx)) 1px no-repeat;font:400 12px/1.5 var(--f-mono);color:var(--ink-mute)}
+footer .r{display:flex;align-items:center;gap:20px}
+footer a{color:var(--ink-text);min-height:44px;display:inline-flex;align-items:center}
+footer details summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;color:var(--ink-text)}
+footer details p{max-width:44em;margin-top:8px;font-family:var(--f-sans);font-size:13px}
+footer details[open]{flex-basis:100%;order:3}
+
+/* ===== Case pages ===== */
+.cs article{--a:var(--acc-hi)}
+.c-head{padding-block:64px 48px}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--ink-mute);text-decoration:none;font:500 15px/1 var(--f-sans)}
+.back:hover{color:var(--ink-text)}
+.back svg{width:16px;height:16px}
+.kick{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:24px;color:var(--ink-mute)}
+.c-head h1{margin-top:24px;font-size:var(--fs-d3);letter-spacing:-.05em;line-height:.92;max-width:12ch}
+.c-head .sum{margin-top:24px;font-size:var(--fs-lede);line-height:1.5;color:var(--ink-mute);max-width:32em}
+.c-stage{position:relative;height:min(80svh,820px);display:grid;place-items:end center;overflow:clip}
+.c-stage::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 50% 100%,color-mix(in srgb,var(--pc) 42%,transparent),transparent 72%)}
+.comp{position:relative;width:min(1120px,88vw);margin-bottom:-48px}
+.shot{display:block;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px 10px 0 0}
+.phone.shot,.shot .phone{border-radius:15%/7%}
+.comp .s1{position:relative;z-index:2}
+.cp-frames .s1{width:84%}
+.cp-frames .s2{position:absolute;z-index:1;right:0;top:-64px;width:84%;transform:scale(.82);transform-origin:100% 0;filter:brightness(.7)}
+.cp-frames.mirror .s1{margin-left:auto}
+.cp-frames.mirror .s2{left:0;right:auto;transform-origin:0 0}
+.cp-phones{display:flex;justify-content:center;align-items:flex-end;gap:24px}
+.cp-phones .shot{width:min(280px,26vw)}
+.cp-phones .s1{margin-bottom:-40px}
+.cp-phones .s2{margin-bottom:8px}
+.cp-phones .s3{margin-bottom:-40px}
+.cp-web-phones .s1{width:min(960px,80vw);margin-inline:auto}
+.cp-web-phones .s2,.cp-web-phones .s3{position:absolute;z-index:3;width:min(230px,20vw);bottom:-24px}
+.cp-web-phones .s2{left:2%}
+.cp-web-phones .s3{right:2%}
+.cp-cards .s1{width:76%;filter:brightness(.75)}
+.cp-cards .s2,.cp-cards .s3{position:absolute;z-index:3}
+.cp-cards .s2{right:0;bottom:40px;width:min(340px,30vw)}
+.cp-cards .s3{right:min(250px,22vw);bottom:-8px;width:min(280px,24vw)}
+.cp-cards .card{border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 40px 80px -30px rgba(0,0,0,.8)}
+.cp-trainr .s1{width:84%;margin-inline:auto;filter:brightness(.6)}
+.cp-trainr .s2{position:absolute;z-index:3;left:50%;bottom:-24px;width:min(270px,24vw);margin-left:calc(min(270px,24vw) / -2)}
+.cp-trainr .s3{position:absolute;z-index:4;left:8%;bottom:160px;width:min(230px,20vw);transform:rotate(-4deg)}
+.spec{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));border-block:1px solid var(--ink-line);margin:0}
+.spec>div{padding:24px;border-left:1px solid var(--ink-line);min-width:0}
+.spec>div:first-child{border-left:0;padding-left:0}
+.spec dt{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute)}
+.spec dd{margin:6px 0 0;font-size:var(--fs-small);color:var(--ink-text)}
+.outc{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--gap);padding-block:48px 96px}
+.outc li{padding:28px;border-radius:20px;background:var(--ink-1);border:1px solid var(--ink-line)}
+.outc strong{display:block;font:600 clamp(1.625rem,1.1rem + 1.2vw,2.25rem)/1.1 var(--f-sans);letter-spacing:-.03em;color:var(--ink-text);text-wrap:balance}
+.outc span{display:block;margin-top:12px;font-size:var(--fs-small);color:var(--ink-mute)}
+.c-ink-end{padding-bottom:96px}
+/* Ambient hero background: soft light from the brand colour, a faint dot field. Transform-only motion, static when reduced. */
+.c-ink{position:relative;overflow:clip}
+.hero>.wrap,.c-ink>.wrap,.c-ink>.c-stage{position:relative;z-index:1}
+.amb{--amb:var(--acc-hi);position:absolute;inset:0;z-index:0;pointer-events:none;overflow:clip}
+.amb.c-amb{--amb:var(--pc);bottom:auto;height:min(900px,100%)}
+.amb i{position:absolute;border-radius:50%;will-change:transform}
+.amb .o1{width:62vmax;height:62vmax;left:-18vmax;top:-30vmax;background:radial-gradient(closest-side,color-mix(in srgb,var(--amb) 48%,transparent),transparent)}
+.amb .o2{width:48vmax;height:48vmax;right:-14vmax;top:-6vmax;background:radial-gradient(closest-side,color-mix(in oklab,color-mix(in oklab,var(--amb) 45%,#6E7BFF) 36%,transparent),transparent)}
+.amb .o3{width:30vmax;height:30vmax;left:34%;bottom:-16vmax;background:radial-gradient(closest-side,color-mix(in srgb,var(--amb) 30%,transparent),transparent)}
+.amb .dots{position:absolute;inset:-32px;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.5px);background-size:32px 32px;-webkit-mask-image:radial-gradient(70% 60% at 50% 35%,#000,transparent 75%);mask-image:radial-gradient(70% 60% at 50% 35%,#000,transparent 75%);will-change:transform}
+@keyframes ambA{0%,100%{transform:translate3d(0,0,0) scale(1)}33%{transform:translate3d(16vmax,9vmax,0) scale(1.18)}66%{transform:translate3d(6vmax,16vmax,0) scale(.94)}}
+@keyframes ambB{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-18vmax,14vmax,0) scale(.85)}}
+@keyframes ambC{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-20vmax,-10vmax,0) scale(1.25)}}
+@keyframes ambDots{to{transform:translate3d(32px,32px,0)}}
+.amb::after{content:"";position:absolute;top:-30%;left:0;width:36%;height:160%;display:none;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--amb) 16%,transparent) 45%,rgba(255,255,255,.05) 50%,color-mix(in srgb,var(--amb) 16%,transparent) 55%,transparent);will-change:transform}
+@keyframes ambSweep{0%{transform:translate3d(-130%,0,0) rotate(14deg)}55%,100%{transform:translate3d(330%,0,0) rotate(14deg)}}
+.c-body{padding-block:120px}
+.c-body+.c-body{padding-top:0}
+.blk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
+.blk+.blk{margin-top:96px}
+.blk>h2{grid-column:1/span 3;font-size:clamp(1.75rem,1.2rem + 1.2vw,2.5rem);letter-spacing:-.03em;align-self:start;position:sticky;top:96px}
+.blk>.bd{grid-column:4/span 9;min-width:0}
+.prose p{font-size:1.1875rem;line-height:1.6;color:var(--text-2);max-width:40em}
+.prose p+p{margin-top:20px}
+.dec{list-style:none;display:grid;gap:24px}
+.dec>li{padding:32px;border-radius:20px;background:var(--paper-card);border:1px solid var(--line)}
+.dec .n{display:block;font:500 12px/1.4 var(--f-mono);color:var(--text-mute)}
+.dec h3{margin-top:6px;font-size:26px;letter-spacing:-.02em}
+.dec dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px 24px;margin:24px 0 0}
+.dec dt{padding-top:4px;font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-mute)}
+.dec dd{margin:0;color:var(--text-2)}
+.dec dd.pick{border-left:3px solid var(--acc);padding-left:16px;font-weight:500;color:var(--text)}
+.dec dd.res{color:var(--text);font-weight:600}
+@media(max-width:600px){.dec>li{padding:24px 20px}.dec dl{grid-template-columns:1fr;gap:4px}.dec dd+dt{margin-top:12px}}
+/* Where the model stops and code takes over */
+.mb{margin-top:24px;max-width:680px}
+.mb ol{list-style:none;display:flex;align-items:center;flex-wrap:nowrap;gap:0;position:relative}
+.mb li{display:flex;align-items:center}
+.mb .node{display:inline-flex;align-items:center;white-space:nowrap;min-height:40px;padding:6px 14px;border-radius:999px;font:400 12px/1.3 var(--f-mono);color:var(--text);background:var(--paper)}
+.mb .node.m{border:1px dashed var(--text-mute)}
+.mb .node.c{border:1.5px solid var(--text)}
+.mb .node.x{border:1px dashed var(--line-2);color:var(--text-mute);text-decoration:line-through}
+.mb .arr{width:24px;height:1px;background:var(--line-2);position:relative;flex:none}
+.mb .arr::after{content:"";position:absolute;right:0;top:-3px;border-left:5px solid var(--line-2);border-top:3.5px solid transparent;border-bottom:3.5px solid transparent}
+.mb .bnd{position:relative;flex:none;width:28px;height:56px;display:grid;place-items:center}
+.mb .bnd::before{content:"";width:0;height:100%;border-left:1.5px dashed var(--acc)}
+.mb .bnd span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);white-space:nowrap;font:500 11px/1 var(--f-mono);color:var(--acc);padding-bottom:6px}
+.mb .dev{display:flex;align-items:center;padding:24px 12px 12px;border:1px solid var(--line-2);border-radius:22px;position:relative}
+.mb .dev>.lbl{position:absolute;top:6px;left:14px;font:500 11px/1 var(--f-mono);color:var(--text-mute)}
+.mb figcaption{margin-top:12px;font-size:14px;color:var(--text-mute)}
+.mb .scroll{overflow-x:auto;padding-top:20px;display:flex;align-items:center;gap:16px}
+@media(max-width:760px){
+  .mb .scroll,.mb ol,.mb .dev{flex-direction:column;align-items:flex-start}
+  .mb .arr{width:1px;height:20px;margin-left:24px}
+  .mb .arr::after{right:-3px;top:auto;bottom:0;border-top:5px solid var(--line-2);border-left:3.5px solid transparent;border-right:3.5px solid transparent;border-bottom:0}
+  .mb .bnd{width:200px;height:28px}
+  .mb .bnd::before{width:100%;height:0;border-left:0;border-top:1.5px dashed var(--acc)}
+  .mb .bnd span{bottom:auto;top:50%;left:100%;transform:translate(8px,-50%);padding:0}
+}
+.interlude{padding:96px 0;background:var(--ink-1);display:grid;justify-items:center}
+.interlude .shot{width:min(1120px,88vw)}
+.interlude figcaption{margin-top:16px;text-align:center;font-size:13px;color:var(--ink-mute)}
+.built{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.built>div{padding:24px;border-radius:16px;background:var(--paper-card);border:1px solid var(--line)}
+.built h3{font-size:20px;letter-spacing:-.015em}
+.built p{margin-top:8px;font-size:var(--fs-small);color:var(--text-2)}
+.fe{list-style:none;display:grid;gap:12px;max-width:44em}
+.fe li{position:relative;padding-left:24px;color:var(--text-2)}
+.fe li::before{content:"↳";position:absolute;left:0;color:var(--acc);font-family:var(--f-mono)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--paper-card);font:400 12.5px/1.3 var(--f-mono);color:var(--text-2)}
+@media(max-width:1099px){.blk>h2,.blk>.bd{grid-column:1/-1;position:static}.blk{gap:24px}}
+@media(max-width:600px){.built{grid-template-columns:1fr}.c-body{padding-block:80px}.blk+.blk{margin-top:72px}}
+.screens{padding:96px 0;background:var(--ink-1)}
+.screens .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px}
+.screens h2{font-size:clamp(1.75rem,1.2rem + 1.2vw,2.5rem);letter-spacing:-.03em}
+.screens .hd p{color:var(--ink-mute)}
+.rail{list-style:none;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding:0 max(var(--mx),calc(50vw - 640px)) 16px;scrollbar-color:var(--ink-3) transparent}
+.rail li{flex:none;scroll-snap-align:center}
+.rail .w{width:min(72vw,960px)}
+.rail .p{width:min(300px,64vw)}
+.rail .sq{width:min(360px,72vw)}
+.rail .shot{width:100%;border-radius:14px;overflow:hidden;background:radial-gradient(60% 60% at 50% 100%,color-mix(in srgb,var(--pc) 22%,transparent),transparent),var(--ink-2)}
+.rail img{width:100%;height:auto}
+.rail figcaption{margin-top:12px;font-size:13px;color:var(--ink-mute)}
+.end{padding:120px 0 0;text-align:center;overflow:clip}
+.end .ask{font:600 clamp(1.5rem,1.1rem + 1vw,2rem)/1.2 var(--f-sans);letter-spacing:-.02em;color:var(--ink-text);max-width:22em;margin-inline:auto;text-wrap:balance}
+.end .acts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:28px}
+.next{display:block;margin-top:96px;text-decoration:none;color:inherit;position:relative;isolation:isolate}
+.next .h2{margin:8px auto 0;display:inline-flex;align-items:center;gap:16px}
+.next .h2 svg{width:.6em;height:.6em;transition:transform .18s var(--ease-out)}
+.next:hover .h2 svg{transform:translateX(6px)}
+.peek{position:relative;height:240px;margin-top:48px;overflow:clip;display:grid;justify-items:center}
+.peek::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 90% at 50% 100%,color-mix(in srgb,var(--pc) 32%,transparent),transparent 70%)}
+.peek .lift{position:relative;inset:auto;width:min(820px,86vw)}
+.peek .lift>*{position:relative}
+.peek .phone,.peek .tile{width:min(280px,60vw);margin-inline:auto}
+@media(hover:hover){.next:hover .peek .lift{transform:translateY(-12px)}}
+@media(max-width:720px){
+  .c-head{padding-block:32px}
+  .c-stage{height:auto;place-items:stretch;padding:24px 0 0}
+  .comp{width:100%;margin:0;display:flex;justify-content:flex-start;align-items:flex-end;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:0 20px 20px}
+  .comp>.shot{position:relative!important;inset:auto!important;transform:none!important;filter:none!important;margin:0!important;flex:0 0 84%;width:auto!important;scroll-snap-align:start}
+  .comp>.shot.phone,.comp>.shot.k-phone,.comp>.shot.k-tile,.comp>.shot.k-card{flex-basis:56%}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .spec>div{padding:16px 16px 16px 0;border-left:0;border-top:1px solid var(--ink-line)}
+  .spec>div:nth-child(-n+2){border-top:0}
+  .outc{padding-block:32px 64px}
+}
+
+/* ===== Lightbox ===== */
+.lb{border:0;padding:8px;background:transparent;color:var(--ink-text);max-width:min(1200px,94vw);max-height:96vh;overflow:visible}
+.lb::backdrop{background:rgba(10,10,11,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.lb img{max-width:100%;max-height:80vh;width:auto;margin:0 auto;border-radius:14px}
+.lb .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:12px}
+.lb .count{color:var(--ink-mute);white-space:nowrap}
+.lb .cap{color:var(--ink-text);font-size:var(--fs-small);flex:1;min-width:0}
+.lb .ctrls{display:flex;gap:8px}
+.lb .ctrls button{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink-line-2);background:var(--ink-2);color:var(--ink-text);display:grid;place-items:center;padding:0}
+.lb .ctrls button:hover{border-color:var(--ink-text)}
+.lb :focus-visible{outline-color:var(--acc-hi)}
+.lb svg{width:18px;height:18px}
+@media(max-width:600px){.lb .bar{flex-wrap:wrap}.lb .cap{order:3;flex-basis:100%}}
+.nf{padding:120px 0}
+.nf h1{font-size:var(--fs-d2)}
+.nf .sub{margin-bottom:16px}
+
+/* ===== Motion: "settle, don't slide". Final state by default; transform and opacity only. ===== */
+@media(prefers-reduced-motion:no-preference){
+  .amb .o1{animation:ambA 18s ease-in-out infinite}
+  .amb .o2{animation:ambB 22s ease-in-out infinite}
+  .amb .o3{animation:ambC 15s ease-in-out infinite}
+  .amb .dots{animation:ambDots 9s linear infinite}
+  .amb::after{display:block;animation:ambSweep 14s cubic-bezier(.45,0,.25,1) 1.5s infinite}
+  html{scroll-behavior:smooth}
+  .dpw{animation:deviceIn .9s var(--ease-out) both}
+  .fchip.c1{animation:chipIn .9s var(--ease-out) .12s both}
+  .fchip.c2{animation:chipIn .9s var(--ease-out) .2s both}
+  .dp.pulse{animation:pulse .42s var(--ease-out)}
+  .comp{animation:deviceIn .9s var(--ease-out) both}
+  .lb[open]{animation:lbIn .28s var(--ease-out)}
+  .sheet:not([hidden]) li,.sheet:not([hidden]) .acts{animation:menuIn .32s var(--ease-out) both}
+  .sheet li:nth-child(2){animation-delay:40ms}.sheet li:nth-child(3){animation-delay:80ms}.sheet li:nth-child(4){animation-delay:120ms}.sheet:not([hidden]) .acts{animation-delay:160ms}
+  .stripw.run .tok{animation:token 2.4s var(--ease-out) both}
+  .stripw.run .me .g{animation:gate .24s var(--ease-out) var(--d) both}
+  @supports (animation-timeline:view()){
+    .devs{animation:devIn linear both;animation-timeline:view();animation-range:entry 0% cover 35%}
+  }
+}
+@keyframes deviceIn{from{transform:translateY(32px) scale(.97)}to{transform:none}}
+@keyframes chipIn{from{transform:translateY(12px)}to{transform:none}}
+@keyframes devIn{from{transform:translateY(40px)}to{transform:none}}
+@keyframes pulse{50%{transform:scale(1.02)}}
+@keyframes lbIn{from{transform:scale(.96);opacity:0}}
+@keyframes menuIn{from{transform:translateY(12px);opacity:0}}
+@keyframes token{0%{transform:translateX(8.33%)}8%{transform:translateX(8.33%)}66%{transform:translateX(75%)}74%{transform:translateX(75%)}100%{transform:translateX(91.67%)}}
+@keyframes gate{50%{transform:scale(1.25)}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+::view-transition-group(stage){animation-duration:.55s;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* ===== Print / Save as PDF: flat paper, no motion, no demo, nothing sticky ===== */
+@media print{
+  *,*::before,*::after{animation:none!important;transition:none!important;view-transition-name:none!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  :root,.ink,.paper,.hero,.cs article,#projects,#contact,footer,.interlude,.screens,.end{--bgc:#fff;--fg:#17150F;--fg2:#3D3A33;--mu:#5E5A51;--ink-text:#17150F;--ink-mute:#5E5A51;--ink-line:rgba(23,21,15,.18);--ink-line-2:rgba(23,21,15,.3);--ink-0:#fff;--ink-1:#fff;--ink-2:#fff;--acc-hi:#B83A14;--a:#B83A14;background:#fff!important;color:#3D3A33!important}
+  html,body{background:#fff!important}
+  .amb,.nav,.menu-btn,.sheet,.live,.cta,.acts,.lb,dialog,.skip,.parrow,.devs,.c-stage,.interlude,.screens,.next,.strip .track,.tl-more,footer details{display:none!important}
+  .tl .extra{display:grid!important}
+  .tl>li.full .when,.blk>h2{position:static!important}
+  .hero{padding:0}
+  .hero-grid{display:block;min-height:0}
+  .hero h1{font-size:34pt}
+  .h2,.c-head h1{font-size:26pt}
+  .ptile{display:block;border:1px solid #ccc;height:auto}
+  .wall>li:nth-child(n){height:auto}
+  .wall{grid-template-columns:1fr 1fr}
+  #projects,#contact,#experience,.sec,.c-body,.c-head{padding-block:18pt!important}
+  .mail{font-size:24pt}
+  h2,h3{break-after:avoid}
+  li,figure,.ptile,.dec>li,.built>div,.strip li{break-inside:avoid}
+  a{color:inherit}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- prerender:header -->
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Joe Sworyk, home"><span class="mark" aria-hidden="true"><svg viewBox="7 5 50 50" focusable="false"><defs><linearGradient id="mk-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="mk-a"/><stop offset="1" class="mk-b"/></linearGradient><filter id="mk-glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter></defs><path class="mk-l3" d="M14 31.5 L32 40.5 L50 31.5"/><path class="mk-l2" d="M14 22.5 L32 31.5 L50 22.5"/><path class="mk-halo" d="M32 13 L50 22 L32 31 L14 22 Z" filter="url(#mk-glow)"/><path d="M32 13 L50 22 L32 31 L14 22 Z" fill="url(#mk-top)"/></svg></span><span class="bn">Joe Sworyk<small>Full‑stack engineer</small></span></a>
+    <div class="crumb"><a href="#projects"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>All projects</a><span class="mono" id="crumbName"></span></div>
+    <nav class="nl" aria-label="Main">
+      <a href="#experience">Experience</a><a href="#how">How I work</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta"><a class="btn pri" href="mailto:joe@sworyk.com">Email</a></div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><span></span></button>
+  </div>
+  <nav class="sheet" id="sheet" aria-label="Menu" hidden>
+    <ul>
+      <li><a class="row" href="#experience">Experience <span class="mono">01</span></a></li>
+      <li><a class="row" href="#how">How I work <span class="mono">02</span></a></li>
+      <li><a class="row" href="#projects">Projects <span class="mono">03</span></a></li>
+      <li><a class="row" href="#contact">Contact <span class="mono">04</span></a></li>
+    </ul>
+    <div class="acts"><a class="btn pri" href="mailto:joe@sworyk.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/joseph-sworyk-860546123" rel="noopener">LinkedIn</a></div>
+  </nav>
+</header>
+<!-- /prerender:header -->
+<main id="main" tabindex="-1">
+<div id="home">
+<!-- prerender:home -->
+<section class="hero ink" aria-labelledby="hero-h">
+  <div class="amb" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i><span class="dots"></span></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-txt">
+        <p class="avail"><i aria-hidden="true"></i><span>Open to Staff roles · Full-time or contract · Remote · TN‑eligible for US roles</span></p>
+        <p class="status mono">End-to-end ownership · 0→1 · Web, iOS and Android</p>
+        <h1 id="hero-h">Senior full‑stack engineer. <em>Five years at Amazon, Staff&nbsp;today.</em></h1>
+        <p class="lede">I’m Joe Sworyk. For 9+ years I’ve built web and mobile apps that hundreds of thousands of people use. I spent five of those years at Amazon, building internal finance apps for hundreds of employees. There I led the <b>component library every product team in my org adopted</b>, and founded the org’s <b>Front-End Guild</b>. Today I’m a Staff engineer at Craver Solutions. I like end-to-end ownership: on my own builds I take products 0→1, from the first plan to production, with coding agents writing most of the code while I write the plans and set the gates.</p>
+        <div class="cta">
+          <a class="btn pri" href="mailto:joe@sworyk.com">Email me</a>
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn" href="joseph-sworyk-resume.pdf" data-resume download="Joseph-Sworyk-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Resume (PDF)</a>
+          <a class="btn icon" href="https://www.linkedin.com/in/joseph-sworyk-860546123" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.06c.53-1 1.83-2.06 3.77-2.06C20.6 8.64 21 11.2 21 14.5V21h-4v-5.8c0-1.38-.03-3.16-1.93-3.16-1.93 0-2.22 1.5-2.22 3.06V21H9z"/></svg></a>
+        </div>
+        <p class="record"><span class="eyebrow">Recent employment</span><span>Craver Solutions<small>2026–</small></span><span>Amazon<small>2020–25</small></span><span>Toronto Star<small>2018–20</small></span></p>
+      </div>
+      
+  <div class="live" role="region" aria-label="Live theming demo">
+    <div class="dpw"><span class="glow on" aria-hidden="true" style="--c:#f97316"></span><span class="glow" aria-hidden="true"></span>
+      <div class="dp" id="phone" style="--p:#f97316;--on:#111111;--pt:#f97316;--bg:#141210;--sf:#352519;--tx:#fafaf9;--mt:#c4926e;--ln:rgba(255,255,255,.1)">
+        <div class="ds">
+          <div class="sb" aria-hidden="true"><span>9:41</span><i></i></div>
+          <div class="dh">
+            <button class="x" type="button" id="demoClose" aria-label="Close step player"><span aria-hidden="true">×</span></button>
+            <div><b>Fix a squeaky door hinge</b><span id="demoStepLabel">Step 1 of 2</span></div>
+            <button class="all" type="button" id="demoAll" aria-expanded="false" aria-controls="demoSteps">All steps</button>
+          </div>
+          <div class="pg" aria-hidden="true"><i class="on"></i><i id="demoBar2"></i></div>
+          <div class="dm"><img src="img/hinge.jpg" width="740" height="410" alt="Close-up of a door hinge" decoding="async"><span class="pl" aria-hidden="true"></span></div>
+          <p class="dt" id="demoText">Support the door and tap the hinge pin up and out.</p>
+          <div class="dv"><i aria-hidden="true"></i><span>Say <b>“Next step”</b> and keep your hands on the job.</span></div>
+          <div class="db"><button type="button" id="demoPrev" disabled>Previous</button><button type="button" class="nx" id="demoNext">Next step</button></div>
+          <div class="dsteps" id="demoSteps" hidden>
+            <p>All steps</p>
+            <button type="button" data-step="0" aria-current="step"><span>1</span>Support the door and tap the hinge pin up and out.</button><button type="button" data-step="1"><span>2</span>Oil the pin, slide it back in and swing the door.</button>
+          </div>
+          <div class="dover" id="demoOverview" hidden>
+            <b>Fix a squeaky door hinge</b><span>2 steps</span>
+            <button type="button" class="nx" id="demoStart">Start</button>
+          </div>
+        </div>
+      </div>
+      <p class="fchip c1" aria-hidden="true" id="chip1"><span>Button label</span><b>6.73:1<em class="">AA</em></b></p>
+      <p class="fchip c2" aria-hidden="true" id="chip2"><span>Hint text</span><b>5.37:1<em class="">AA</em></b></p>
+    </div>
+    <div class="ctl">
+      <div class="sw" id="swatches" role="group" aria-label="Brand colour">
+        <button type="button" style="--c:#f97316" data-colour="#f97316" aria-label="Orange" aria-pressed="true" title="Orange"></button><button type="button" style="--c:#24342f" data-colour="#24342f" aria-label="Forest" aria-pressed="" title="Forest"></button><button type="button" style="--c:#0a66c2" data-colour="#0a66c2" aria-label="Ocean" aria-pressed="" title="Ocean"></button><button type="button" style="--c:#facc15" data-colour="#facc15" aria-label="Sunflower" aria-pressed="" title="Sunflower"></button><button type="button" style="--c:#e11d48" data-colour="#e11d48" aria-label="Rose" aria-pressed="" title="Rose"></button><button type="button" style="--c:#14b8a6" data-colour="#14b8a6" aria-label="Teal" aria-pressed="" title="Teal"></button>
+        <label title="Any colour"><input type="color" id="picker" value="#f97316" aria-label="Pick any brand colour"></label>
+      </div>
+      <p class="ichip" aria-hidden="true" id="chip3"><span>Button label</span><b>6.73:1<em class="">AA</em></b></p>
+      <div class="seg is-dark" id="mode" role="group" aria-label="Appearance"><button type="button" data-mode="light" aria-pressed="false">Light</button><button type="button" data-mode="dark" aria-pressed="true">Dark</button></div>
+      <details class="checks">
+        <summary>All contrast checks</summary>
+        <div class="panel">
+          <ul class="cr" id="checks" aria-label="Contrast checks"><li><span>Button label</span><b>6.73:1<em class="">AA</em></b></li><li><span>Button against screen</span><b>6.66:1<em class="">AA</em></b></li><li><span>Progress bar and icon</span><b>6.66:1<em class="">AA</em></b></li><li><span>Hint text</span><b>5.37:1<em class="">AA</em></b></li></ul>
+          <p>It builds a light and dark theme from one brand colour and checks contrast as you go. One difference from the shipped code: the real app lightens a weak colour in dark mode but only warns about text contrast, and lets the brand publish anyway. This demo adjusts every colour it checks.</p>
+          <p class="accent-chip mono"><i aria-hidden="true"></i><span id="accentText">Page accent #B83A14 · 5.09:1 contrast</span></p>
+        </div>
+      </details>
+      <p class="sr" role="status" aria-live="polite" id="demoStatus"></p>
+    </div>
+    <p class="cap">A small rebuild of the brand theming I built for a white-label app, not the shipped code. Pick a colour.</p>
+  </div>
+    </div>
+    <ul class="proof" role="list" aria-label="Highlights"><li><b class="num">9+</b><p><b>years</b> building web and mobile apps with React, React Native and TypeScript.</p><small>2016 – today</small></li><li><b class="num">6</b><p><b>companies</b> from early-stage, 0→1 startups to Amazon, a national newspaper and an ordering platform for thousands of coffee shops.</p><small>Startup · Enterprise · Media</small></li><li><b class="num word">Full stack</b><p><b>end-to-end ownership</b> from React and React Native front ends to Node APIs, Postgres and AWS, and from the first plan to production.</p><small>React · React Native · Node · AWS</small></li></ul>
+  </div>
+</section>
+<section id="experience" class="paper" aria-labelledby="xp-h">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2 class="h2" id="xp-h">Nine years building apps that hundreds of thousands of people use.</h2>
+    <p class="sub">Employment, newest first. Projects I built outside my day job are further down.</p>
+    <ol class="tl">
+<li class="current full">
+  <span class="when mono">Mar 2026 – Present</span><span class="node" aria-hidden="true"></span>
+  <div class="body">
+    <h3>Staff Software Engineer</h3>
+    <p class="org"><b>Craver Solutions</b><span>Vancouver</span></p>
+    <p class="about">Craver gives independent coffee shops and quick-service restaurants their own branded ordering app and site, synced with Square POS. Its website says it’s trusted by 2,500+ coffee shops and restaurants.</p>
+    <p class="one">Leads the architecture modernization of the Craver platform, which serves 100,000+ users: tightly coupled modules replaced one at a time with components that can be maintained on their own, shipped through CI/CD pipelines I set up for dev and prod. Mentors four mid-level engineers on the team through code review and pairing.</p>
+    <ul class="extra" id="job-0-more"><li>Authors the technical design documents for the work: architecture, implementation strategy and trade-offs</li><li>Builds customer-facing web and mobile apps in React, React Native and JavaScript</li></ul>
+    <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-0-more" data-more="2">Show 2 details</button>
+  </div>
+</li>
+<li class="">
+  <span class="when mono">Jul 2025 – Dec 2025</span><span class="node" aria-hidden="true"></span>
+  <div class="body">
+    <h3>Contract Swift Engineer</h3>
+    <p class="org"><b>Arena Physica</b><span>New York City</span></p>
+    
+    <p class="one">Integrated the full backend API into Atlas, an AR modelling app for iOS, in six weeks, two weeks ahead of schedule, enabling a critical Mercedes-Benz product demo. Also built its native iOS interface in Swift.</p>
+    
+  </div>
+</li>
+<li class="full">
+  <span class="when mono">Mar 2020 – Jul 2025</span><span class="node" aria-hidden="true"></span>
+  <div class="body">
+    <h3>Front-End Engineer II</h3>
+    <p class="org"><b>Amazon</b><span>Remote</span></p>
+    
+    <p class="one">Led the shared component library every Finance Operations Excellence product team adopted, founded the org’s Front-End Guild, and built internal financial planning apps in React Native for hundreds of employees.</p>
+    <ul class="extra" id="job-2-more"><li>Built the library with the org’s design lead</li><li>Migrated legacy JavaScript modules to TypeScript, with shared interfaces checked at compile time across app boundaries</li><li>Ran recurring technical office hours through the Front-End Guild</li><li>Mentored three engineers and conducted 25+ technical interviews</li></ul>
+    <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-2-more" data-more="4">Show 4 details</button>
+  </div>
+</li>
+<li class="">
+  <span class="when mono">Jun 2018 – Mar 2020</span><span class="node" aria-hidden="true"></span>
+  <div class="body">
+    <h3>Senior Fullstack Engineer</h3>
+    <p class="org"><b>Toronto Star</b><span>Toronto</span></p>
+    
+    <p class="one">Raised the flagship React Native news app, read by hundreds of thousands, to 99.67% crash-free sessions by strengthening its service integrations and review practices.</p>
+    <ul class="extra" id="job-3-more"><li>Integrated the backend content services that deliver articles to the app</li><li>Built the article discovery, reading and navigation interfaces</li></ul>
+    <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-3-more" data-more="2">Show 2 details</button>
+  </div>
+</li>
+<li class="">
+  <span class="when mono">Feb 2017 – Dec 2017</span><span class="node" aria-hidden="true"></span>
+  <div class="body">
+    <h3>Lead Frontend Engineer</h3>
+    <p class="org"><b>Perfect Presence</b><span>Remote</span></p>
+    
+    <p class="one">Led React Native development from design through implementation, and built its reusable components and conventions.</p>
+    
+  </div>
+</li>
+<li class="">
+  <span class="when mono">Jul 2016 – Feb 2017</span><span class="node" aria-hidden="true"></span>
+  <div class="body">
+    <h3>Frontend Engineering Lead</h3>
+    <p class="org"><b>Scrawlr</b><span>Vancouver</span></p>
+    
+    <p class="one">Led React front-end development, and put its coding standards and code review practice in place.</p>
+    
+  </div>
+</li>
+      <li class="edu"><span class="when mono">2011 – 2016</span><span class="node" aria-hidden="true"></span><div class="body"><h3>Computer Science</h3><p class="org"><b>University of Winnipeg</b></p></div></li>
+    </ol>
+  </div>
+</section>
+<section id="how" class="paper sec" aria-labelledby="how-h">
+  <div class="wrap">
+    <p class="eyebrow">How I work</p>
+    <h2 class="h2" id="how-h">The habits I bring to every team.</h2>
+    <p class="sub">How I approach the work, whichever team I’m on.</p>
+    <ul class="how" role="list"><li><h3><span>Types and tests guard the boundaries</span></h3><p>I use TypeScript with shared interfaces, so a mismatch between the app and its API fails at compile time instead of in production. I write Jest and React Testing Library tests alongside the feature, aimed at the things that break quietly.</p></li><li><h3><span>Decisions in writing</span></h3><p>For anything bigger than a ticket I write a short design doc: the options, the trade-offs, what it costs to run and why I chose one. It keeps the team aligned and gives the next engineer the reasoning, not just the code.</p></li><li><h3><span>A safe path to production</span></h3><p>Every pull request is built and tested in CI, and nothing deploys until the tests pass. Deploys run with the least access they need, so shipping code can’t touch infrastructure, secrets or the database.</p></li><li><h3><span>A stronger team</span></h3><p>I mentor through code review, pairing and office hours, and I’ve interviewed and helped hire engineers. Good reviews teach as much as they catch, and I try to leave every team with clearer conventions than I found.</p></li><li><h3><span>Accessibility and languages from the start</span></h3><p>Custom controls get proper screen-reader roles, motion respects the system’s reduce-motion setting, and layouts work right-to-left. UI text never goes in hard-coded, so every screen can be translated.</p></li></ul>
+    <section class="agentic" aria-labelledby="ag-h">
+      <p class="eyebrow">Agentic coding</p>
+      <h3 class="t" id="ag-h">Agents write the code. I own the plan.</h3>
+      <p class="line">On my own builds, coding agents write most of the code. I write the plans, set the repo rules, and make the architecture and product calls.</p>
+      <div class="stripw"><span class="wire" aria-hidden="true"></span><span class="track" aria-hidden="true"><span class="tok"></span></span>
+      <ol class="strip">
+        <li class="me" style="--d:0s"><span class="nm"><span class="g" aria-hidden="true"></span>Plan</span><span class="lane">Me</span><span class="art">scope + acceptance criteria</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Repo rules</span><span class="lane">Agent</span><span class="art">CLAUDE.md limits</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Agent run</span><span class="lane">Agent</span><span class="art">Claude Code writes the code</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Tests</span><span class="lane">CI</span><span class="art">GitHub Actions CI</span></li><li class="me" style="--d:1.6s"><span class="nm"><span class="g" aria-hidden="true"></span>Review</span><span class="lane">Me</span><span class="art">CODEOWNERS paths</span></li><li class="me" style="--d:2.3s"><span class="nm"><span class="g" aria-hidden="true"></span>Ship</span><span class="lane">Me</span><span class="art">a person deploys</span></li>
+      </ol></div>
+      <p class="more">Every piece of work starts as a written plan: the scope, the files it touches, numbered acceptance criteria, and the decisions that stay with a person. Each repo has rules the agent works inside, including what it must never do without a human asking, like deploying, changing infrastructure or permissions, or weakening a security control. Tests run on every change, and anything touching infrastructure, CI or the database waits for my review before it merges.</p>
+      <p class="more">I also ship AI features to production, including a research agent that searches the public web over several bounded turns. It cites a source for every passage, a second call with no tools turns the research into a form, and code drops any claim without a source before a person sees it. Every run has hard limits on turns and searches, and its cost is recorded. The agent never writes to a record: a person reads its output and decides.</p>
+    </section>
+    <dl class="tk"><div><dt>Front end</dt><dd>TypeScript, JavaScript (ES6+), React, Next.js, Redux, Zustand, React Query (TanStack), React Hooks, Tailwind, Vite, HTML5, CSS3</dd></div><div><dt>Mobile</dt><dd>React Native (bare), Expo, iOS and Android, Reanimated, React Navigation, react-native-maps, in-app purchases, Swift, UIKit</dd></div><div><dt>Back end</dt><dd>Node.js, Express, REST APIs, GraphQL, Socket.IO, Postgres, Prisma, AWS (Lambda, CDK, CloudFormation, Cognito, App Runner), Docker, LLM APIs (tool use, structured output)</dd></div><div><dt>Quality &amp; delivery</dt><dd>Jest, React Testing Library, Vitest, Supertest, zod, CI/CD, GitHub Actions, Claude Code with plans, repo rules and review gates</dd></div><div><dt>Design &amp; accessibility</dt><dd>Figma handoff, component libraries, design systems, screen readers, Reduce Motion, right-to-left layouts</dd></div></dl>
+  </div>
+</section>
+<section id="projects" class="ink" aria-labelledby="pj-h">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2 class="h2" id="pj-h">Six products, owned <em>end to end.</em></h2>
+    <p class="sub">I built these in the evenings and at weekends, outside my day job. Dates show when I was building. They’re ordered by real use, starting with Froese and LinkPerks, which are in clients’ hands today.</p>
+    
+    <ul class="wall" role="list">
+<li><a class="ptile t-froese" href="#froese" style="--pc:#1d5fc4" aria-labelledby="t-froese">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/fr-dashboard-band.jpg" srcset="img/fr-dashboard-band-800.jpg 800w, img/fr-dashboard-band.jpg 1600w" sizes="(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px" width="1600" height="600" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span>Aug–Dec 2026</span><span>React · Node · AWS</span><span class="st live">In production</span></span>
+    <h3 id="t-froese">Froese Financial</h3>
+    <p>A benefits CRM that turns insurer quotes into proposals; database and files in Canada.</p>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li><a class="ptile t-linkperks" href="#linkperks" style="--pc:#14b8a6" aria-labelledby="t-linkperks">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="card"><img src="img/linkperks-offers.jpg" width="660" height="660" alt="" loading="lazy" decoding="async"></div><div class="card"><img src="img/linkperks-map.jpg" width="421" height="415" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span>Nov 2025–Jan 2026</span><span>React Native · React</span><span class="st rel">Released Mar 2026</span></span>
+    <h3 id="t-linkperks">LinkPerks</h3>
+    <p>An iOS and Android perks app for LinkWell Insurance Group, released Mar 2026.</p>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li><a class="ptile t-alooma" href="#alooma" style="--pc:#a8926a" aria-labelledby="t-alooma">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/alooma-app-creator.jpg" width="432" height="948" alt="" loading="lazy" decoding="async"></div><div class="phone"><img src="img/alooma-app-brand.jpg" width="432" height="948" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span>Jan 2026 · Nov 2026</span><span>React · React Native · Node</span></span>
+    <h3 id="t-alooma">Alooma Network</h3>
+    <p>A creator marketplace on web and native: brands post, creators bid, agents match.</p>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li><a class="ptile t-fattuna" href="#fattuna" style="--pc:#2f6b52" aria-labelledby="t-fattuna">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/ft-app-step.jpg" width="660" height="1431" alt="" loading="lazy" decoding="async"></div><div class="phone"><img src="img/ft-app-home.jpg" width="660" height="1431" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span>Oct–Dec 2026</span><span>React Native · Next.js · Design systems</span></span>
+    <h3 id="t-fattuna">FatTuna</h3>
+    <p>Voice-guided how-to apps that each brand re-themes as its own, on a team of three.</p>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li><a class="ptile t-hotspot" href="#hotspot" style="--pc:#e8247a" aria-labelledby="t-hotspot">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/hs-content-crop.jpg" srcset="img/hs-content-crop-800.jpg 800w, img/hs-content-crop.jpg 1280w" sizes="(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px" width="1280" height="800" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span>Jul–Sep 2026</span><span>React Native · React · AWS</span></span>
+    <h3 id="t-hotspot">HotSpot</h3>
+    <p>A nightlife map app with chat, its admin, and AWS infrastructure defined in code.</p>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li><a class="ptile t-trainr" href="#trainr" style="--pc:#2f6bff" aria-labelledby="t-trainr">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/trainr-app.jpg" width="660" height="1434" alt="" loading="lazy" decoding="async"></div><div class="card"><img src="img/trainr-app-plan.jpg" width="660" height="760" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span>Built Jul 2025 · hardened Aug 2026</span><span>React Native · Node · AI</span><span class="st pre">Pre-launch</span></span>
+    <h3 id="t-trainr">Trainr</h3>
+    <p>An AI personal trainer app I built in 2025, then audited and hardened in 2026.</p>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li></ul>
+  </div>
+</section>
+<section class="ink" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 id="ct-h" class="h2">Hiring for a <em>Staff</em> or senior engineer?</h2>
+    <p class="sub">I’m open to Staff roles, full-time or contract, remote, and TN‑eligible for US roles. I’m in Winnipeg, on Central&nbsp;Time.</p>
+    <a class="mail" href="mailto:joe@sworyk.com">joe<span class="at">@</span>sworyk.com</a>
+    <div class="acts"><button class="btn" type="button" data-copy><span class="flip"><span>Copy email</span><span aria-hidden="true">✓ Copied</span></span></button><a class="btn" href="joseph-sworyk-resume.pdf" data-resume download="Joseph-Sworyk-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Resume (PDF)</a><a class="btn icon" href="https://www.linkedin.com/in/joseph-sworyk-860546123" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.06c.53-1 1.83-2.06 3.77-2.06C20.6 8.64 21 11.2 21 14.5V21h-4v-5.8c0-1.38-.03-3.16-1.93-3.16-1.93 0-2.22 1.5-2.22 3.06V21H9z"/></svg></a></div>
+    <p class="walk">Email me and I’ll walk you through the code behind any project here, the decisions in it, and how I plan the work that coding agents build.</p>
+  </div>
+</section>
+<!-- /prerender:home -->
+</div>
+<div id="case" class="cs" hidden></div>
+</main>
+<!-- prerender:footer -->
+<footer>
+  <div class="wrap">
+    <span>Joe Sworyk · Winnipeg · Central Time</span>
+    <div class="r">
+      <details><summary>How this site is built</summary><p>One HTML file with no framework, library or build step. A tagged-template renderer escapes every value, the home page is pre-rendered so it reads without JavaScript, and routes are hash-based. Motion uses view transitions and scroll-driven CSS, and is off when you ask for reduced motion. The theming demo computes its contrast ratios live.</p></details>
+      <a href="https://www.linkedin.com/in/joseph-sworyk-860546123" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+<!-- /prerender:footer -->
+<dialog class="lb" id="lb" aria-labelledby="lbCap">
+  <img id="lbImg" src="data:," alt="" width="1600" height="1000">
+  <div class="bar">
+    <span class="count mono" id="lbCount"></span>
+    <p class="cap" id="lbCap"></p>
+    <div class="ctrls">
+      <button type="button" id="lbPrev" aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 19l-7-7 7-7"/></svg></button>
+      <button type="button" id="lbNext" aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+      <button type="button" id="lbClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+</dialog>
+<p class="sr" role="status" aria-live="polite" id="announce"></p>
+<script>
+if (typeof window !== 'undefined' && typeof document !== 'undefined') { // Resume button: inside the claude.ai viewer, save through the downloads capability; elsewhere the plain link works.
+  let dl = null;
+  window.claude?.use?.('downloads').then(d => { dl = d; }).catch(() => {});
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[data-resume]');
+    if (!a || !dl) return;
+    e.preventDefault();
+    fetch(a.getAttribute('href')).then(r => r.blob())
+      .then(data => dl.save({ filename: 'Joseph-Sworyk-Resume.pdf', data }))
+      .catch(err => { if (err?.code && err.code !== 'declined' && err.code !== 'rate_limited') location.href = a.href; });
+  });
+}
+</script>
+<script>
+{
+/* ============================================================================
+   Joe Sworyk portfolio.
+   One script, no dependencies. The home page markup between the
+   "prerender" comments above is generated from the data in this script by
+   tools/prerender.mjs, so the page reads fine with JavaScript off.
+   Edit the data here, then run:  node tools/prerender.mjs
+   Case pages (#fattuna and so on) are rendered here at runtime.
+   ========================================================================== */
+
+/* ---------- Settings Joe may change: each lives in exactly one place ---------- */
+const PROFILE = {
+  name: 'Joe Sworyk',
+  level: 'Senior',                 // resume title "Senior Full Stack Engineer"; '' drops it
+  years: '9+',                     // resume summary
+  city: 'Winnipeg',
+  status: 'End-to-end ownership · 0→1 · Web, iOS and Android',   // copy-r4 3.1: the keyword strip
+  email: 'joe@sworyk.com',
+  linkedin: 'https://www.linkedin.com/in/joseph-sworyk-860546123',
+  availability: 'Open to Staff roles · Full-time or contract · Remote · TN‑eligible for US roles',  // Joe, 2026-12-19. Empty = not rendered.
+};
+const FREELANCE_CONTEXT = '';    // Joe's own sentence on how the project work fits around his day job. Empty = not rendered.
+/* Engagement type per project (case pages only). 'free' = Freelance, 'side' = Side project. */
+const ENGAGEMENT = { fattuna: 'free', froese: 'free', alooma: 'free', linkperks: 'free', trainr: 'free', hotspot: 'free' };
+const TAG_LABEL = { free: 'Freelance', side: 'Side project' };
+const DEFAULT_BRAND = '#f97316';
+const DEFAULT_ACCENT = '#B83A14';
+
+/* ---------- Safe HTML templating: every interpolated value is escaped ---------- */
+const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+const esc = value => String(value).replace(/[&<>"']/g, ch => ESCAPES[ch]);
+class SafeHTML { constructor(text) { this.text = text; } toString() { return this.text; } }
+const toHTML = value =>
+  value == null || value === false ? '' :
+  value instanceof SafeHTML ? value.text :
+  Array.isArray(value) ? value.map(toHTML).join('') : esc(value);
+/* Tagged template: html`<p>${userText}</p>` escapes userText; nested html`` passes through. */
+const html = (strings, ...values) => new SafeHTML(strings.reduce((out, str, i) => out + str + (i < values.length ? toHTML(values[i]) : ''), ''));
+const trusted = text => new SafeHTML(text);   // only for the static SVG icons below
+
+const ICON_ARROW = trusted('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg>');
+const ICON_LI = trusted('<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.06c.53-1 1.83-2.06 3.77-2.06C20.6 8.64 21 11.2 21 14.5V21h-4v-5.8c0-1.38-.03-3.16-1.93-3.16-1.93 0-2.22 1.5-2.22 3.06V21H9z"/></svg>');
+/* Copy email label: flips to a check; the check line is hidden from screen readers (the live region announces it). */
+const COPY_LABEL = trusted('<span class="flip"><span>Copy email</span><span aria-hidden="true">✓ Copied</span></span>');
+const ICON_BACK = trusted('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>');
+
+/* ---------- Colour maths (WCAG 2.x relative luminance) ---------- */
+const hexToRgb = hex => { let h = hex.replace('#', ''); if (h.length === 3) h = [...h].map(c => c + c).join(''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)); };
+const rgbToHex = rgb => '#' + rgb.map(v => Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, '0')).join('');
+const luminance = hex => { const [r, g, b] = hexToRgb(hex).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+const contrast = (a, b) => { const x = luminance(a), y = luminance(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+const mix = (a, b, t) => { const to = hexToRgb(b); return rgbToHex(hexToRgb(a).map((v, i) => v + (to[i] - v) * t)); };
+/* Ratios are floored, never rounded, so a 4.48 can never display as 4.5. */
+const floorRatio = r => (Math.floor(r * 100) / 100).toFixed(2);
+/* Smallest shift of `colour` toward black or white that satisfies `passes`. */
+const nudge = (colour, passes, directions = ['#000000', '#ffffff']) => {
+  if (passes(colour)) return colour;
+  for (let step = 1; step <= 50; step++) {
+    for (const to of directions) { const candidate = mix(colour, to, step / 50); if (passes(candidate)) return candidate; }
+  }
+  return colour;
+};
+
+/* ---------- Theme engine (a small version of FatTuna's brand theming) ---------- */
+const TEXT_MIN = 4.5, UI_MIN = 3;
+const NEUTRALS = {
+  light: { bg: '#fafaf9', card: '#ffffff', ink: '#1c1917', muted: '#57534e', line: 'rgba(0,0,0,.1)' },
+  dark:  { bg: '#141210', card: '#1f1c19', ink: '#fafaf9', muted: '#a8a29e', line: 'rgba(255,255,255,.1)' },
+};
+const labelFor = fill => contrast('#ffffff', fill) >= contrast('#111111', fill) ? '#ffffff' : '#111111';
+
+const buildTheme = (brand, mode) => {
+  const n = NEUTRALS[mode];
+  // Button fill: must stand out from the screen (3:1, non-text) and carry a readable label (4.5:1).
+  const fill = nudge(brand, f => contrast(f, n.bg) >= UI_MIN && contrast(labelFor(f), f) >= TEXT_MIN);
+  const label = labelFor(fill);
+  // Progress bar and mic icon: non-text, 3:1 on the screen.
+  const accent = nudge(brand, c => contrast(c, n.bg) >= UI_MIN);
+  // Brand-tinted card and hint text: hints sit on the tinted card and on the screen
+  // (step label, overview), so the weaker of the two pairs must stay at 4.5:1.
+  const card = mix(n.card, brand, mode === 'dark' ? .1 : .06);
+  const hintStart = mix(n.muted, brand, .35);
+  const hintRatio = c => Math.min(contrast(c, card), contrast(c, n.bg));
+  const hint = nudge(hintStart, c => hintRatio(c) >= TEXT_MIN);
+  const check = (name, before, after, min, kind) => ({ name, before, ratio: after, min, kind, fixed: before < min });
+  return {
+    vars: { '--p': fill, '--on': label, '--pt': accent, '--bg': n.bg, '--sf': card, '--tx': n.ink, '--mt': hint, '--ln': n.line },
+    checks: [
+      check('Button label', contrast(labelFor(brand), brand), contrast(label, fill), TEXT_MIN, 'text'),
+      check('Button against screen', contrast(brand, n.bg), contrast(fill, n.bg), UI_MIN, 'ui'),
+      check('Progress bar and icon', contrast(brand, n.bg), contrast(accent, n.bg), UI_MIN, 'ui'),
+      check('Hint text', hintRatio(hintStart), hintRatio(hint), TEXT_MIN, 'text'),
+    ],
+  };
+};
+const grade = c => {
+  const shown = Number(floorRatio(c.ratio));
+  if (shown < c.min) return ['Fail', 'fail'];
+  return [c.kind === 'text' && shown >= 7 ? 'AAA' : 'AA', ''];
+};
+const renderChecks = theme => theme.checks.map(c => {
+  const [badge, cls] = grade(c);
+  return html`<li><span>${c.name}${c.fixed ? html`<small>brand colour adjusted for contrast (was ${floorRatio(c.before)}:1)</small>` : ''}</span><b>${floorRatio(c.ratio)}:1<em class="${cls}">${badge}</em></b></li>`;
+});
+const styleVars = vars => Object.entries(vars).map(([k, v]) => `${k}:${v}`).join(';');
+
+/* The site accent follows the demo, clamped to 4.5:1 on paper and on the dark band. */
+const PAPER = '#F4F1EA', NIGHT = '#0A0A0B';
+const siteAccent = brand => brand.toLowerCase() === DEFAULT_BRAND ? { acc: DEFAULT_ACCENT, hi: '#FF7A4D' } : {
+  acc: nudge(brand, c => contrast(c, PAPER) >= TEXT_MIN, ['#000000']).toUpperCase(),
+  hi: nudge(brand, c => contrast(c, NIGHT) >= TEXT_MIN, ['#ffffff']).toUpperCase(),
+};
+const accentText = acc => `Page accent ${acc} · ${floorRatio(contrast(acc, PAPER))}:1 contrast`;
+
+const SWATCHES = [['Orange', '#f97316'], ['Forest', '#24342f'], ['Ocean', '#0a66c2'], ['Sunflower', '#facc15'], ['Rose', '#e11d48'], ['Teal', '#14b8a6']];
+const DEMO_STEPS = [
+  { text: 'Support the door and tap the hinge pin up and out.', focus: '50% 50%', zoom: 'none' },
+  { text: 'Oil the pin, slide it back in and swing the door.', focus: '50% 20%', zoom: 'scale(1.18)' },
+];
+
+/* ---------- Images: one registry for sizes, so every <img> has width and height ---------- */
+const IMAGES = {
+  'hinge.jpg': [740, 410],
+  'ft-app-home.jpg': [660, 1431], 'ft-app-overview.jpg': [660, 1431], 'ft-app-step.jpg': [660, 1431], 'ft-app-search.jpg': [660, 1431],
+  'ft-web-home.jpg': [1600, 1000], 'ft-web-overview.jpg': [1600, 1000], 'ft-web-step-crop.jpg': [1344, 840],
+  'fr-dashboard.jpg': [1600, 1000], 'fr-dashboard-band.jpg': [1600, 600], 'fr-dialler.jpg': [1600, 1000], 'fr-prospecting.jpg': [1600, 1000], 'froese-site.jpg': [1600, 1000],
+  'fr-lead.jpg': [1600, 1000], 'fr-leads.jpg': [1600, 1000], 'fr-leaderboard.jpg': [1600, 1000],
+  'alooma-app-creator.jpg': [432, 948], 'alooma-app-brand.jpg': [432, 948], 'alooma-01-welcome.jpg': [600, 1300], 'alooma-02-creator.jpg': [600, 1300], 'alooma-03-brand.jpg': [600, 1300], 'alooma-site.jpg': [1600, 1000],
+  'hs-venues.jpg': [1600, 1000], 'hs-venue.jpg': [1600, 1000], 'hs-content.jpg': [1600, 1000], 'hs-content-crop.jpg': [1280, 800], 'hs-users.jpg': [1600, 1000],
+  'hs-requests.jpg': [1600, 1000, false],   // no 800px copy
+  'linkperks-site.jpg': [1600, 1000], 'linkperks-offers.jpg': [660, 660], 'linkperks-map.jpg': [421, 415],
+  'trainr-site.jpg': [1600, 1000], 'trainr-app.jpg': [660, 1434], 'trainr-app-plan.jpg': [660, 760],
+};
+/* Screenshots 1280px wide or more also ship an 800px copy (name-800.jpg). */
+const img = (file, { alt = '', sizes = '100vw', eager = false, high = false, cls = '' } = {}) => {
+  const [w, h, has800 = true] = IMAGES[file];
+  const srcset = w >= 1280 && has800 ? `img/${file.replace('.jpg', '-800.jpg')} 800w, img/${file} ${w}w` : '';
+  return html`<img${cls ? html` class="${cls}"` : ''} src="img/${file}"${srcset ? html` srcset="${srcset}" sizes="${sizes}"` : ''} width="${w}" height="${h}" alt="${alt}"${eager ? '' : html` loading="lazy"`}${high ? html` fetchpriority="high"` : ''} decoding="async">`;
+};
+const frame = (file, alt, sizes, opts = {}) => html`<div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>${img(file, { alt, sizes, ...opts })}</div>`;
+const phone = (file, alt, opts = {}) => html`<div class="phone">${img(file, { alt, ...opts })}</div>`;
+const tile = (file, alt, opts = {}) => html`<div class="tile">${img(file, { alt, ...opts })}</div>`;
+const card = (file, alt, opts = {}) => html`<div class="card">${img(file, { alt, ...opts })}</div>`;
+/* A device from a [kind, file, alt] item. */
+const device = ([kind, file, alt = ''], sizes, opts = {}) =>
+  kind === 'frame' ? frame(file, alt, sizes, opts) : kind === 'phone' ? phone(file, alt, opts) : kind === 'card' ? card(file, alt, opts) : tile(file, alt, opts);
+const tag = id => { const type = ENGAGEMENT[id]; return html`<span class="tag ${type}">${TAG_LABEL[type]}</span>`; };
+
+/* ---------- Content (copy deck r4, with Joe's answers of 2026-12-19 applied) ---------- */
+/* [numeral, headline, line, source]. Numerals are 7 characters or fewer; a word sits smaller. */
+const PROOF = [
+  ['9+', 'years', 'building web and mobile apps with React, React Native and TypeScript.', '2016 – today'],
+  ['6', 'companies', 'from early-stage, 0→1 startups to Amazon, a national newspaper and an ordering platform for thousands of coffee shops.', 'Startup · Enterprise · Media'],
+  ['Full stack', 'end-to-end ownership', 'from React and React Native front ends to Node APIs, Postgres and AWS, and from the first plan to production.', 'React · React Native · Node · AWS'],
+];
+const RECORD = [['Craver Solutions', '2026–'], ['Amazon', '2020–25'], ['Toronto Star', '2018–20']];
+
+/* `full` entries get the large treatment; the rest are compact. */
+const JOBS = [
+  { when: 'Mar 2026 – Present', role: 'Staff Software Engineer', org: 'Craver Solutions', city: 'Vancouver', current: true, full: true,
+    about: 'Craver gives independent coffee shops and quick-service restaurants their own branded ordering app and site, synced with Square POS. Its website says it’s trusted by 2,500+ coffee shops and restaurants.',
+    one: 'Leads the architecture modernization of the Craver platform, which serves 100,000+ users: tightly coupled modules replaced one at a time with components that can be maintained on their own, shipped through CI/CD pipelines I set up for dev and prod. Mentors four mid-level engineers on the team through code review and pairing.',
+    more: ['Authors the technical design documents for the work: architecture, implementation strategy and trade-offs', 'Builds customer-facing web and mobile apps in React, React Native and JavaScript'] },
+  { when: 'Jul 2025 – Dec 2025', role: 'Contract Swift Engineer', org: 'Arena Physica', city: 'New York City',
+    one: 'Integrated the full backend API into Atlas, an AR modelling app for iOS, in six weeks, two weeks ahead of schedule, enabling a critical Mercedes-Benz product demo. Also built its native iOS interface in Swift.',
+    more: [] },
+  { when: 'Mar 2020 – Jul 2025', role: 'Front-End Engineer II', org: 'Amazon', city: 'Remote', full: true,
+    one: 'Led the shared component library every Finance Operations Excellence product team adopted, founded the org’s Front-End Guild, and built internal financial planning apps in React Native for hundreds of employees.',
+    more: ['Built the library with the org’s design lead', 'Migrated legacy JavaScript modules to TypeScript, with shared interfaces checked at compile time across app boundaries', 'Ran recurring technical office hours through the Front-End Guild', 'Mentored three engineers and conducted 25+ technical interviews'] },
+  { when: 'Jun 2018 – Mar 2020', role: 'Senior Fullstack Engineer', org: 'Toronto Star', city: 'Toronto',
+    one: 'Raised the flagship React Native news app, read by hundreds of thousands, to 99.67% crash-free sessions by strengthening its service integrations and review practices.',
+    more: ['Integrated the backend content services that deliver articles to the app', 'Built the article discovery, reading and navigation interfaces'] },
+  { when: 'Feb 2017 – Dec 2017', role: 'Lead Frontend Engineer', org: 'Perfect Presence', city: 'Remote',
+    one: 'Led React Native development from design through implementation, and built its reusable components and conventions.', more: [] },
+  { when: 'Jul 2016 – Feb 2017', role: 'Frontend Engineering Lead', org: 'Scrawlr', city: 'Vancouver',
+    one: 'Led React front-end development, and put its coding standards and code review practice in place.', more: [] },
+];
+const EDUCATION = { when: '2011 – 2016', what: 'Computer Science', where: 'University of Winnipeg' };
+
+/* [title, body] */
+const HOW = [
+  ['Types and tests guard the boundaries', 'I use TypeScript with shared interfaces, so a mismatch between the app and its API fails at compile time instead of in production. I write Jest and React Testing Library tests alongside the feature, aimed at the things that break quietly.'],
+  ['Decisions in writing', 'For anything bigger than a ticket I write a short design doc: the options, the trade-offs, what it costs to run and why I chose one. It keeps the team aligned and gives the next engineer the reasoning, not just the code.'],
+  ['A safe path to production', 'Every pull request is built and tested in CI, and nothing deploys until the tests pass. Deploys run with the least access they need, so shipping code can’t touch infrastructure, secrets or the database.'],
+  ['A stronger team', 'I mentor through code review, pairing and office hours, and I’ve interviewed and helped hire engineers. Good reviews teach as much as they catch, and I try to leave every team with clearer conventions than I found.'],
+  ['Accessibility and languages from the start', 'Custom controls get proper screen-reader roles, motion respects the system’s reduce-motion setting, and layouts work right-to-left. UI text never goes in hard-coded, so every screen can be translated.'],
+];
+/* The agentic process strip: [step, lane ('me' | 'bot'), tag, artefact]. Every artefact traces to a repo file. */
+const PROCESS = [
+  ['Plan', 'me', 'Me', 'scope + acceptance criteria'],
+  ['Repo rules', 'bot', 'Agent', 'CLAUDE.md limits'],
+  ['Agent run', 'bot', 'Agent', 'Claude Code writes the code'],
+  ['Tests', 'bot', 'CI', 'GitHub Actions CI'],
+  ['Review', 'me', 'Me', 'CODEOWNERS paths'],
+  ['Ship', 'me', 'Me', 'a person deploys'],
+];
+const TOOLKIT = [
+  ['Front end', 'TypeScript, JavaScript (ES6+), React, Next.js, Redux, Zustand, React Query (TanStack), React Hooks, Tailwind, Vite, HTML5, CSS3'],
+  ['Mobile', 'React Native (bare), Expo, iOS and Android, Reanimated, React Navigation, react-native-maps, in-app purchases, Swift, UIKit'],
+  ['Back end', 'Node.js, Express, REST APIs, GraphQL, Socket.IO, Postgres, Prisma, AWS (Lambda, CDK, CloudFormation, Cognito, App Runner), Docker, LLM APIs (tool use, structured output)'],
+  ['Quality & delivery', 'Jest, React Testing Library, Vitest, Supertest, zod, CI/CD, GitHub Actions, Claude Code with plans, repo rules and review gates'],
+  ['Design & accessibility', 'Figma handoff, component libraries, design systems, screen readers, Reduce Motion, right-to-left layouts'],
+];
+
+/* Projects, in wall order. `home` is the tile line (90 characters or fewer).
+   `tile` is the wall composition; `stage` the case stage (first item is the morph target);
+   `interlude` the full-bleed screen between decisions and the build notes. */
+const PROJECTS = [
+  {
+    id: 'froese', name: 'Froese Financial', pc: '#1d5fc4', when: 'Aug–Dec 2026', tileStatus: ['In production', 'live'],
+    stackLine: 'React · Node · AWS',
+    one: 'A CRM and public site for a Canadian employee-benefits firm, taken 0→1 alone, with its database and files hosted in Canada (AWS ca-central-1). Its AI turns insurer quotes into proposals, and a research agent reads up on a company before a call.',
+    home: 'A benefits CRM that turns insurer quotes into proposals; database and files in Canada.',
+    role: 'Sole engineer', team: '1', engagement: 'Freelance',
+    site: { label: 'Client site', href: 'https://froesefinancial.ca', text: 'froesefinancial.ca' },
+    tile: [['frame', 'fr-dashboard-band.jpg']],
+    outcomes: [['Live six days after the first commit', 'the CRM at crm.froesefinancial.ca (staff-only) went to production on Aug 25 2026, in AWS ca-central-1, with mandatory MFA and no stored database password. I kept shipping to it through Dec.'], ['Rejections in 0.1 s, not 5.1 s', 'after I moved sign-in token checks to API Gateway’s JWT authorizer, outside the private network.'], ['Under $30 a month to run', 'by estimate, because the Lambda has no NAT gateway: email leaves through a $7 SES endpoint instead of $32 of NAT.']],
+    challenge: ['Froese Financial builds health, dental and retirement plans for employers across Canada. They needed a new public site and a CRM to run the business: leads, calls, proposals, renewals, files and client email.', 'The data is sensitive, and “our CRM is in Virginia” is a hard answer to give a benefits client. I scoped and built it all as the only engineer, in one monorepo, with a shared brand package and a shared domain model so the browser and the API agree on every rule.'],
+    built: [['Proposal generator', 'Drop up to eight files from an insurer (PDF, image or spreadsheet) onto a lead. You get an editable proposal you can reorder and reword, then print as a branded PDF.'], ['Advisor workspace', 'A dashboard of what needs chasing, lead pages with call logs and notes, a dialler, a leaderboard and renewal reviews.'], ['Files and client uploads', 'Nested folders with drag and drop, plus secure links clients use to upload documents.'], ['Company research agent', 'Before a call, a rep can have an agent search the public web about a company. It comes back with a cited brief: company size, recent changes and the people to talk to, each linked to the page it came from.'], ['Privacy built in', 'Database and files in Canada, mandatory MFA, hashed upload links that lock after six failed attempts, and audited changes to client records.']],
+    decisions: [
+      { title: 'Canada over convenience.', context: 'Client records had to be hosted in Canada.', options: 'Use Aurora’s Data API, which keeps the Lambda outside a VPC, or put the Lambda in a VPC.', choice: 'A VPC Lambda with RDS IAM authentication. The Data API isn’t offered for Aurora PostgreSQL in ca-central-1. The Lambda signs a 15-minute token, so no password exists anywhere.', cost: 'A single-AZ SES endpoint (about $7 a month) replaces a NAT gateway (about $32), so client email depends on one availability zone. I traced a 5-second hang on every signed-in call to that trade-off: with no NAT, the Lambda couldn’t fetch Cognito’s signing keys. I moved token checks to API Gateway’s JWT authorizer.', result: 'Rejections now return in 0.1 s instead of 5.1 s.' },
+      { title: 'The model reads; code does math.', context: 'Every insurer sends quotes in its own layout, and the result is a proposal a prospect reads and judges the firm by.', options: 'Ask the model for JSON in the prompt, or force a tool call against a schema.', choice: 'A forced tool call with simple schemas. Claude reads the files in fixed passes: an overview finds every priced plan, then the design, employee and rate reads run against that list. Every answer is validated before it’s stored, and totals and savings are computed in plain, tested code.', cost: 'More calls per proposal. Even forced tool calls came back malformed about one time in three on one schema, and temperature 0 made it worse, so a failed answer is retried, never rendered.', result: 'A bad read can’t become an empty PDF in front of a prospect, and a draft can be rebuilt from the stored reads without paying to read the files again.' },
+      { title: 'The agent researches; code decides what’s true.', context: 'Reps wanted to know a company before calling it. A model with web search will happily fill a form with things no page said.', options: 'One call that searches and fills the form at once, or split the research from the form.', choice: 'Two calls. The first is an agent with web search that writes prose over up to six turns, with capped searches, and the API attaches a citation to each passage. The second has no tools and no internet and turns that prose into the form. Then plain code drops every claim, person and change that has no web source. The agent never writes to the company record; a rep reads the brief and decides.', cost: 'Two calls and more tokens per run. Each run records its searches and token cost, so a rep sees what it cost. The first real run dropped every finding, because the second call was shown prose without its sources; citations are now written into the prose beside the sentence they support.', result: 'Briefs a rep can check line by line, and a loop that can’t run up a bill overnight. Tests cover the rules: an unsourced claim does not survive, a degraded answer is refused, and the prompt won’t guess contact details.' },
+      { title: 'One template for preview and print.', choice: 'One pure function turns a proposal draft into HTML. The same HTML drives the live preview and the PDF, printed by headless Chromium with JavaScript off and network requests limited.', cost: 'A Chromium layer in the Lambda.' },
+    ],
+    details: ['One brand package generates the Tailwind theme, fonts, favicons and manifest for both apps.', 'Forms render from a shared zod domain model, and the API validates against the stored definition, not the client’s copy.', 'Proposal pages can be reordered and switched off from one list before printing.', 'Phone search puts numbers that start with the typed digits first.', 'Renewal reviews print in the same design and brand font as proposals.', 'Every model call goes through one client that forces a tool call, checks the answer before accepting it, and retries rate limits, overloads and server errors, never a bad request.', 'Model output is stripped of markup before it reaches the CRM, whatever page it read on the way.'],
+    stack: ['React 18', 'Vite', 'Tailwind 4', 'zod', 'Node', 'Claude API (tool use, web search)', 'AWS Lambda', 'Aurora Postgres (IAM auth)', 'Cognito', 'CloudFormation', 'GitHub Actions'],
+    stage: { comp: 'frames', items: [['frame', 'fr-dashboard.jpg', 'Advisor dashboard: what needs chasing'], ['frame', 'fr-prospecting.jpg', 'Prospecting: pick one trade in one city']] },
+    interlude: ['fr-leaderboard.jpg', 'Leaderboard'],
+    gallery: [['w', 'fr-lead.jpg', 'Lead page with call log and notes'], ['w', 'fr-leads.jpg', 'Leads'], ['w', 'fr-dialler.jpg', 'Dialler call plan'], ['w', 'froese-site.jpg', 'Marketing site, live at froesefinancial.ca', { text: 'froesefinancial.ca', href: 'https://froesefinancial.ca' }]],
+    galleryNote: 'CRM screens show synthetic demo data, never client records.',
+  },
+  {
+    id: 'alooma', name: 'Alooma Network', pc: '#a8926a', when: 'Jan 2026 · Nov 2026',
+    stackLine: 'React · React Native · Node', client: 'Alooma Media Group',
+    one: 'A network where brands post campaigns, creators bid on them and talent agents make the matches, on the web and in a native app.',
+    home: 'A creator marketplace on web and native: brands post, creators bid, agents match.',
+    role: 'Sole engineer', team: '1', engagement: 'Freelance',
+    tile: [['phone', 'alooma-app-creator.jpg'], ['phone', 'alooma-app-brand.jpg']],
+    outcomes: [['A test guards the data contract', 'it fails if the app’s categories drift from the API’s, which would otherwise drop data without an error.'], ['Web and app in step', 'the web portal was rebuilt to match the native app, down to the taxonomy and message board.'], ['Reach without six OAuth reviews', 'creator stats and recent posts come from each creator’s public media kit, kept as a normalized copy on their profile.']],
+    challenge: ['Alooma Media Group manages culinary, lifestyle and entertainment talent. Brands post campaigns, creators bid on them, and Alooma’s agents approve accounts and make the matches.', 'I built it in two passes: the web portal and API in Jan 2026, then a rebrand, the native app and creator media kits in Nov 2026. The hard part was keeping the web portal, the app and the API in agreement about the same data.'],
+    built: [['Campaigns and bids', 'Brands post jobs, review bids and invite creators from a searchable database. Creators browse, bid and track their bids.'], ['Agent console', 'Agents approve accounts, see every campaign with its matched creators, and run a message board with polls.'], ['Messaging', 'Real-time conversations over Socket.IO, with notifications that open the right chat or job.'], ['Media kits', 'A super-admin links each creator’s July (july.bio) media kit. The app keeps a normalized copy of their stats and recent posts, refreshed before the post images expire.']],
+    decisions: [
+      { title: 'One taxonomy, enforced by a test.', context: 'The API silently drops any category it doesn’t know, so a mismatch loses user data without an error.', choice: 'Keep a copy of the taxonomy in each client and add a test that fails if the app’s copy differs from the API’s.', cost: 'The web copy is still synced by hand.', result: 'The web portal moved onto the app’s taxonomy, and old records are converted on load.' },
+      { title: 'Media kits now, social sign-in later.', context: 'Brands need each creator’s reach. OAuth for Instagram, TikTok, YouTube, Facebook, X and Snapchat was already built in the backend in Jan 2026.', options: 'Ship the six social OAuth connections, or take creators’ reach from their media kits.', choice: 'Hide OAuth behind a feature flag and read each creator’s public July media kit instead, normalized onto their profile and refreshed every few hours.', cost: 'Finished OAuth work waits behind the flag, and the app now depends on the layout of a page I don’t control.' },
+    ],
+    details: ['Messages appear the moment you send them and roll back if the send fails.', 'Notification badges deep-link straight into the right conversation or job, on web and mobile.', 'Poll results and a composer for the agents’ message board.', 'The web portal and the native app share one visual language and one set of filters.'],
+    stack: ['React Native 0.87 (bare)', 'React 19', 'TypeScript', 'React Navigation 7', 'React (web)', 'Node', 'Express', 'Socket.IO', 'Postgres', 'Jest'],
+    stage: { comp: 'phones', items: [['tile', 'alooma-02-creator.jpg', 'Creator home'], ['tile', 'alooma-03-brand.jpg', 'Brand home'], ['tile', 'alooma-01-welcome.jpg', 'Welcome']] },
+    interlude: ['alooma-site.jpg', 'The website'],
+    gallery: [['p', 'alooma-app-creator.jpg', 'Native app, creator view'], ['p', 'alooma-app-brand.jpg', 'Native app, brand view']],
+  },
+  {
+    id: 'fattuna', name: 'FatTuna', pc: '#2f6b52', when: 'Oct–Dec 2026',
+    stackLine: 'React Native · Next.js · Design systems',
+    one: 'White-label, voice-guided how-to apps. One codebase that each brand re-themes as its own app and website.',
+    home: 'Voice-guided how-to apps that each brand re-themes as its own, on a team of three.',
+    role: 'Mobile, admin and theming', team: '3 engineers', engagement: 'Freelance',
+    tile: [['phone', 'ft-app-step.jpg'], ['phone', 'ft-app-home.jpg']],
+    outcomes: [['Older brand themes still load', 'every new theme token is optional and falls back to an existing one, so no live brand had to migrate.'], ['10 days', 'to move the whole mobile app onto a 90-frame Figma redesign.']],
+    challenge: ['Brands want customers to finish what they start, whether that’s assembling furniture or fixing a bike. FatTuna gives them step-by-step how-tos that people can follow hands-free by voice, in an app with the brand’s own name, colours and logo.', 'The hard part is making one product feel native to every brand without forking it. As one of three engineers, I led the admin app and large parts of the mobile app, including the brand theming system and a full redesign.'],
+    built: [['Admin app, from atoms up', 'The super-admin and brand-admin tools, built as a layered component library from atoms to full screens.'], ['Brand theming', 'Brand admins pick colours, logos and photos. The app gets a full light and dark theme, with contrast warnings and a live preview.'], ['Mobile redesign', 'Every main screen moved to the new design: Home, the video Feed, the step player, creators, comments and settings.'], ['Voice control', 'Voice commands and a per-brand wake-word setup. I also built a prototype that runs only in debug builds: a three.js viewer that plays an assembly step by step inside the app.']],
+    decisions: [
+      { title: 'Redesign without breaking existing brands.', context: 'A 90-frame Figma redesign had to land in an app already serving several brands, with a theme file shared with the website.', options: 'Make the new colour tokens required and migrate every brand, or make them optional.', choice: 'Every new token is optional and falls back to an existing one (link → primary, accent → secondary). Features without a backend were built on sample data behind flags, and the web stayed unchanged.', cost: 'Some of Figma’s design, such as its error red, couldn’t apply because the website shares the theme file. A few screens shipped as “Coming soon”.', result: 'The redesign landed in 10 days, and older brand themes still parse.' },
+      { title: 'Contrast warns, it doesn’t block.', context: 'Brands pick their own colours, and some fail contrast.', options: 'Reject failing themes, or warn.', choice: 'The dark palette is seeded from the brand colour and lightened to 3:1 on the dark background when needed. Eight text pairs per mode are checked against 4.5:1 and flagged.', cost: 'A brand can still publish a low-contrast theme.' },
+      { title: 'On-device speech, not trained classifiers.', context: 'After the wake word, the app has to understand a short command, hands-free, mid-task.', options: 'Train command classifiers, as the original plan proposed, or match the phone’s own speech recognizer against a fixed command list.', choice: 'The phone’s recognizer listens for up to 4 seconds after the wake word, and the transcript is matched against the command list. Where no on-device recognizer exists, the wake word alone means “next step”.', cost: 'Commands are a fixed list, and the plan went back for re-approval three times as the design changed.', result: 'No new vendor, and audio never leaves the phone. The test report passes every acceptance criterion, and the commands were confirmed on a real iPhone through TestFlight.',
+        flow: { device: 'on device', nodes: [['c', 'mic, after the wake word'], ['m', 'on-device recognizer'], ['B', 'matched here'], ['c', 'fixed command list'], ['c', 'step player']], outside: 'server', caption: 'All of it runs on the phone: the recognizer’s transcript is matched against a fixed list of commands, and no audio goes to a server.' } },
+    ],
+    details: ['A custom Slider built on React Native’s touch responder, which screen readers can step up and down.', 'Feed swipes mirror for right-to-left languages and skip the slide when Reduce Motion is on.', 'Only the video in view and the next one load ahead, nothing further.', 'Likes and follows update instantly and roll back if the request fails.', 'In the 3D prototype, a typed, zod-validated message protocol between React Native and the three.js WebView.', 'A lint rule blocks hard-coded UI strings, and right-to-left test locales catch layout bugs.'],
+    stack: ['React Native 0.87 (bare)', 'TypeScript', 'React Query', 'Zustand', 'Reanimated', 'React Navigation', 'Next.js 16', 'three.js', 'Jest + React Native Testing Library', 'Vitest'],
+    stage: { comp: 'web-phones', items: [['frame', 'ft-web-step-crop.jpg', 'The step player on the web'], ['phone', 'ft-app-step.jpg', 'Step player'], ['phone', 'ft-app-home.jpg', 'Home, in a brand’s own colours']] },
+    interlude: ['ft-web-home.jpg', 'The website, in a brand’s own colours'],
+    gallery: [['w', 'ft-web-overview.jpg', 'How-to overview on the web'], ['p', 'ft-app-overview.jpg', 'How-to overview with supplies'], ['p', 'ft-app-search.jpg', 'Search']],
+    galleryNote: 'Screens show “Demo Brand”, a white-label brand seeded for demos.',
+  },
+  {
+    id: 'hotspot', name: 'HotSpot', pc: '#e8247a', when: 'Jul–Sep 2026',
+    stackLine: 'React Native · React · AWS',
+    one: 'Nightlife discovery: a live venue map, posts and chat, plus an admin for venues and moderation.',
+    home: 'A nightlife map app with chat, its admin, and AWS infrastructure defined in code.',
+    role: 'Sole engineer', team: '1', engagement: 'Freelance',
+    tile: [['frame', 'hs-content-crop.jpg']],
+    outcomes: [],
+    challenge: ['HotSpot answers one question: where should we go tonight? Venues sit on a map with their crowd, posts and chat, so people can see the night before they commit to it.', 'I designed and built the whole product, then deployed it to AWS from code: a React Native app, an Express API, a React admin and five CDK stacks, all in one typed monorepo.'],
+    built: [['Live venue map', 'Venues on a map, each with its own page and chat room, and a filter sheet.'], ['Social layer', 'Posts, comments, follows, direct messages and a leaderboard.'], ['Admin console', 'A venue editor with specials and photos, venue requests, users and roles, and content moderation.'], ['Cloud', 'A VPC with a private Postgres database, App Runner for the API, and CloudFront for media and the admin.']],
+    decisions: [
+      { title: 'One App Runner instance, with long-polling.', context: 'The app needs real-time chat, but App Runner rejects raw WebSockets.', choice: 'Socket.IO on long-polling, pinned to one instance so sessions stay together.', cost: 'Chat can’t scale past one instance yet. The fix is written into the code: add a Socket.IO Redis adapter, then scale out.' },
+      { title: 'One NAT gateway, not two.', choice: 'Postgres sits in isolated subnets, encrypted, with 7-day backups, and isn’t publicly reachable. The VPC spans two availability zones but shares one NAT gateway, and S3 traffic goes through a free gateway endpoint.', cost: 'The database runs in one zone and both zones share the NAT gateway, so there’s no failover yet.', note: 'Push notifications are created only when credentials exist; otherwise the backend logs them.' },
+    ],
+    details: ['A map bottom sheet with three snap points, built on Animated and PanResponder.', 'Shared TypeScript contracts, including socket event names, so the app, API and admin can’t drift.', 'A moderation grid and a venue editor with specials and photo management.', 'A dark admin design system that matches the app.'],
+    stack: ['React Native 0.74 (bare)', 'TypeScript (strict)', 'React Navigation', 'react-native-maps', 'React + Vite', 'Express', 'Prisma', 'Postgres', 'Socket.IO', 'AWS CDK', 'App Runner', 'CloudFront'],
+    stage: { comp: 'frames mirror', items: [['frame', 'hs-content.jpg', 'Content moderation'], ['frame', 'hs-venues.jpg', 'Venues']] },
+    interlude: ['hs-venue.jpg', 'Venue editor'],
+    gallery: [['w', 'hs-users.jpg', 'Users and roles'], ['w', 'hs-requests.jpg', 'Venue requests']],
+    galleryNote: 'Admin screens use the seeded demo venues and users.',
+  },
+  {
+    id: 'linkperks', name: 'LinkPerks', pc: '#14b8a6', when: 'Built Nov 2025–Jan 2026 · released Mar 2026', homeWhen: 'Nov 2025–Jan 2026', tileStatus: ['Released Mar 2026', 'rel'],
+    stackLine: 'React Native · React', client: 'LinkWell Insurance Group',
+    one: 'Employee perks from LinkWell Insurance Group: find offers from partner businesses nearby and redeem them in store.',
+    home: 'An iOS and Android perks app for LinkWell Insurance Group, released Mar 2026.',
+    role: 'Sole engineer', team: '1', engagement: 'Freelance',
+    tile: [['card', 'linkperks-offers.jpg'], ['card', 'linkperks-map.jpg']],
+    outcomes: [['Released Mar 2026', 'the first release of the iOS and Android app, with a stable build in Sep 2026.'], ['Every redemption on record', 'each in-store redemption is recorded and shows up in the partner’s admin.']],
+    challenge: ['LinkPerks turns employee benefits into something people use every week: offers from partner businesses near them, redeemed at the counter.', 'I built the iOS and Android app, a role-based admin where businesses manage their own offers, and the marketing site, all on top of the client’s existing API. The app’s first release shipped in Mar 2026, and a stable build followed in Sep 2026.'],
+    built: [['Partners near you', 'A map of offers around you, with search, partner pages and favourites.'], ['Redeem in store', 'A timed redemption screen to show at the counter, with each redemption recorded and visible in the admin.'], ['Business admin', 'Partners edit their details with address autocomplete, upload images by drag and drop, and manage offers and hot deals.'], ['Store-ready accounts', 'Verification, password reset, a help centre and an in-app account deletion request.']],
+    decisions: [
+      { title: 'Swap the sheet, not the build.', context: 'On React Native 0.82, @gorhom/bottom-sheet crashed with Reanimated on the map screen, where a sheet opens when you tap a partner.', options: 'Keep the library and work around the crash, or replace it.', choice: 'Replace it with react-native-raw-bottom-sheet, which doesn’t depend on Reanimated or Gesture Handler.', cost: 'Fewer features: the sheet opens at a fixed 70% of the screen.', result: 'The crash was gone without a native rebuild.' },
+      { title: 'Redeem at the counter, not before.', choice: 'In-store offers start a countdown and are completed at the counter. Online offers are used up straight away and return a link or code. “Already redeemed” and “unavailable” are their own states.', result: 'Each redemption is recorded and visible in the business admin.' },
+    ],
+    details: ['Map-first discovery with location-aware offers.', 'One login for every role: the admin sends business admins and super admins to their own dashboards, and super admins can’t sign themselves up.', 'Drag and drop image upload in the admin.', 'One session-expired modal for every screen, which sends each user back to the login page for their role.'],
+    stack: ['React Native 0.82 (bare)', 'React 19', 'TypeScript', 'React Navigation 7', 'react-native-maps', 'React (admin)', 'Google Places'],
+    stage: { comp: 'cards', items: [['frame', 'linkperks-site.jpg', 'Marketing site'], ['card', 'linkperks-offers.jpg', 'App welcome screen: partner discounts'], ['card', 'linkperks-map.jpg', 'App welcome screen: partners near you']] },
+    gallery: [],
+  },
+  {
+    id: 'trainr', name: 'Trainr', pc: '#2f6bff', when: 'Built Jul 2025 · hardened Aug 2026', tileStatus: ['Pre-launch', 'pre'],
+    stackLine: 'React Native · Node · AI', status: 'Pre-launch',
+    one: 'An AI personal trainer and nutrition coach whose plans change after each weekly check-in.',
+    home: 'An AI personal trainer app I built in 2025, then audited and hardened in 2026.',
+    role: 'Sole engineer', team: '1', engagement: 'Freelance',
+    site: { label: 'Website', href: 'https://trainr.fitness', text: 'trainr.fitness' },
+    tile: [['phone', 'trainr-app.jpg'], ['card', 'trainr-app-plan.jpg']],
+    outcomes: [['Server-side entitlements', 'the app can no longer mark itself as subscribed; the status endpoint is read-only.'], ['Production receipts verified', 'receipts are checked against Apple’s production server first, then sandbox.']],
+    challenge: ['Trainr gives everyone a personal trainer: workout and meal plans written for their goal, schedule and level, which change as they report progress.', 'I built the app, API, admin and marketing site on my own in July 2025. That build trusted the subscription status the app reported. When I came back in Aug 2026, I audited my own code, found that the app could grant itself a subscription, moved entitlement to the server and ran a hardening pass on payments, security and accessibility.'],
+    built: [['AI plans', 'Plans generated from onboarding answers, including injuries, medications and liked or disliked exercises. Each weekly check-in regenerates them with a written rationale.'], ['Progress tracking', 'Weight, measurements and workout logs, with a training calendar.'], ['Subscriptions', 'iOS in-app purchases, App Store server notifications and in-app subscription management.'], ['White-label backend', 'A multi-tenant API so fitness brands can run their own version, in their colours.']],
+    decisions: [
+      { title: 'Trust the server, not the phone.', context: 'My July 2025 build believed whatever subscription status the app sent, and only ever checked receipts against Apple’s sandbox, so real receipts could never validate.', choice: 'The status endpoint is now read-only, so the app can’t grant itself access. Receipts are verified with Apple: production first, sandbox on status 21007, with 21008 handled. An unverified mode exists for local StoreKit testing and is forced off in production.', cost: 'Local testing needs a flag.' },
+      { title: 'Every plan change explains itself.', context: 'Plans regenerate after each weekly check-in. A plan that changes with no reason looks broken, or arbitrary.', choice: 'The model returns plans in a JSON response format, and every change must come with a rationale. The app renders the plan directly and shows the rationale in a modal built for it.', cost: 'Longer prompts.', result: 'Users see why their plan changed, in their own app, not in a chat transcript.',
+        flow: { nodes: [['c', 'weekly check-in'], ['m', 'model, JSON mode'], ['B', 'parsed here'], ['c', 'macros computed in code'], ['c', 'plan + rationale']], caption: 'The model writes the plan and its rationale as JSON. The server parses it, and the calorie and macro targets are computed in code, with a 1,200 kcal floor.' } },
+    ],
+    next: 'Before launch, verify the signature on Apple’s server notifications against Apple’s certificate chain. The pre-launch build decodes them but doesn’t check the signature yet.',
+    details: ['An onboarding funnel that leads into the iOS paywall.', 'A modal that explains why the AI changed your plan.', 'Changing one plan setting no longer resets the others.', 'Screen-reader labels added across the app’s main screens in the hardening pass.'],
+    stack: ['React Native 0.73 (bare)', 'TypeScript', 'React Navigation', 'Reanimated', 'react-native-iap', 'Express', 'Postgres', 'OpenAI', 'Jest + Supertest', 'AWS'],
+    stage: { comp: 'trainr', items: [['frame', 'trainr-site.jpg', 'trainr.fitness'], ['phone', 'trainr-app.jpg', 'Your training plan'], ['card', 'trainr-app-plan.jpg', 'Plan cards, close up']] },
+    gallery: [],
+  },
+];
+const byId = id => PROJECTS.find(p => p.id === id);
+const caseById = byId;   // all six projects have full case pages
+
+/* ---------- Home renderers (pure: data in, SafeHTML out) ---------- */
+const NUMBER_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+const count = (n, noun) => `${NUMBER_WORDS[n] ?? n} ${noun}${n === 1 ? '' : 's'}`;
+const roleTitle = () => PROFILE.level ? `${PROFILE.level} full‑stack engineer` : 'Full‑stack engineer';
+const mailParts = email => { const [user, host] = email.split('@'); return html`${user}<span class="at">@</span>${host}`; };
+
+const renderHeader = () => html`
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="${PROFILE.name}, home"><span class="mark" aria-hidden="true"><svg viewBox="7 5 50 50" focusable="false"><defs><linearGradient id="mk-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="mk-a"/><stop offset="1" class="mk-b"/></linearGradient><filter id="mk-glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter></defs><path class="mk-l3" d="M14 31.5 L32 40.5 L50 31.5"/><path class="mk-l2" d="M14 22.5 L32 31.5 L50 22.5"/><path class="mk-halo" d="M32 13 L50 22 L32 31 L14 22 Z" filter="url(#mk-glow)"/><path d="M32 13 L50 22 L32 31 L14 22 Z" fill="url(#mk-top)"/></svg></span><span class="bn">${PROFILE.name}<small>Full‑stack engineer</small></span></a>
+    <div class="crumb"><a href="#projects">${ICON_BACK}All projects</a><span class="mono" id="crumbName"></span></div>
+    <nav class="nl" aria-label="Main">
+      <a href="#experience">Experience</a><a href="#how">How I work</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta"><a class="btn pri" href="mailto:${PROFILE.email}">Email</a></div>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><span></span></button>
+  </div>
+  <nav class="sheet" id="sheet" aria-label="Menu" hidden>
+    <ul>
+      <li><a class="row" href="#experience">Experience <span class="mono">01</span></a></li>
+      <li><a class="row" href="#how">How I work <span class="mono">02</span></a></li>
+      <li><a class="row" href="#projects">Projects <span class="mono">03</span></a></li>
+      <li><a class="row" href="#contact">Contact <span class="mono">04</span></a></li>
+    </ul>
+    <div class="acts"><a class="btn pri" href="mailto:${PROFILE.email}">Email me</a><a class="btn" href="${PROFILE.linkedin}" rel="noopener">LinkedIn</a></div>
+  </nav>
+</header>`;
+
+/* One floating chip: [label, check] from the theme engine. */
+const chipBody = c => { const [badge, cls] = grade(c); return html`<span>${c.name}</span><b>${floorRatio(c.ratio)}:1<em class="${cls}">${badge}</em></b>`; };
+const renderLive = () => {
+  const theme = buildTheme(DEFAULT_BRAND, 'dark');
+  return html`
+  <div class="live" role="region" aria-label="Live theming demo">
+    <div class="dpw"><span class="glow on" aria-hidden="true" style="--c:${theme.vars['--p']}"></span><span class="glow" aria-hidden="true"></span>
+      <div class="dp" id="phone" style="${styleVars(theme.vars)}">
+        <div class="ds">
+          <div class="sb" aria-hidden="true"><span>9:41</span><i></i></div>
+          <div class="dh">
+            <button class="x" type="button" id="demoClose" aria-label="Close step player"><span aria-hidden="true">×</span></button>
+            <div><b>Fix a squeaky door hinge</b><span id="demoStepLabel">Step 1 of 2</span></div>
+            <button class="all" type="button" id="demoAll" aria-expanded="false" aria-controls="demoSteps">All steps</button>
+          </div>
+          <div class="pg" aria-hidden="true"><i class="on"></i><i id="demoBar2"></i></div>
+          <div class="dm">${img('hinge.jpg', { alt: 'Close-up of a door hinge', eager: true })}<span class="pl" aria-hidden="true"></span></div>
+          <p class="dt" id="demoText">${DEMO_STEPS[0].text}</p>
+          <div class="dv"><i aria-hidden="true"></i><span>Say <b>“Next step”</b> and keep your hands on the job.</span></div>
+          <div class="db"><button type="button" id="demoPrev" disabled>Previous</button><button type="button" class="nx" id="demoNext">Next step</button></div>
+          <div class="dsteps" id="demoSteps" hidden>
+            <p>All steps</p>
+            ${DEMO_STEPS.map((s, i) => html`<button type="button" data-step="${i}"${i === 0 ? html` aria-current="step"` : ''}><span>${i + 1}</span>${s.text}</button>`)}
+          </div>
+          <div class="dover" id="demoOverview" hidden>
+            <b>Fix a squeaky door hinge</b><span>${DEMO_STEPS.length} steps</span>
+            <button type="button" class="nx" id="demoStart">Start</button>
+          </div>
+        </div>
+      </div>
+      <p class="fchip c1" aria-hidden="true" id="chip1">${chipBody(theme.checks[0])}</p>
+      <p class="fchip c2" aria-hidden="true" id="chip2">${chipBody(theme.checks[3])}</p>
+    </div>
+    <div class="ctl">
+      <div class="sw" id="swatches" role="group" aria-label="Brand colour">
+        ${SWATCHES.map(([name, colour]) => html`<button type="button" style="--c:${colour}" data-colour="${colour}" aria-label="${name}" aria-pressed="${colour === DEFAULT_BRAND}" title="${name}"></button>`)}
+        <label title="Any colour"><input type="color" id="picker" value="${DEFAULT_BRAND}" aria-label="Pick any brand colour"></label>
+      </div>
+      <p class="ichip" aria-hidden="true" id="chip3">${chipBody(theme.checks[0])}</p>
+      <div class="seg is-dark" id="mode" role="group" aria-label="Appearance"><button type="button" data-mode="light" aria-pressed="false">Light</button><button type="button" data-mode="dark" aria-pressed="true">Dark</button></div>
+      <details class="checks">
+        <summary>All contrast checks</summary>
+        <div class="panel">
+          <ul class="cr" id="checks" aria-label="Contrast checks">${renderChecks(theme)}</ul>
+          <p>It builds a light and dark theme from one brand colour and checks contrast as you go. One difference from the shipped code: the real app lightens a weak colour in dark mode but only warns about text contrast, and lets the brand publish anyway. This demo adjusts every colour it checks.</p>
+          <p class="accent-chip mono"><i aria-hidden="true"></i><span id="accentText">${accentText(DEFAULT_ACCENT)}</span></p>
+        </div>
+      </details>
+      <p class="sr" role="status" aria-live="polite" id="demoStatus"></p>
+    </div>
+    <p class="cap">A small rebuild of the brand theming I built for a white-label app, not the shipped code. Pick a colour.</p>
+  </div>`;
+};
+
+const renderHero = () => html`
+<section class="hero ink" aria-labelledby="hero-h">
+  <div class="amb" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i><span class="dots"></span></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-txt">
+        ${PROFILE.availability ? html`<p class="avail"><i aria-hidden="true"></i><span>${PROFILE.availability}</span></p>` : ''}
+        <p class="status mono">${PROFILE.status}</p>
+        <h1 id="hero-h">${roleTitle()}. <em>Five years at Amazon, Staff&nbsp;today.</em></h1>
+        <p class="lede">I’m ${PROFILE.name}. For ${PROFILE.years} years I’ve built web and mobile apps that hundreds of thousands of people use. I spent five of those years at Amazon, building internal finance apps for hundreds of employees. There I led the <b>component library every product team in my org adopted</b>, and founded the org’s <b>Front-End Guild</b>. Today I’m a Staff engineer at Craver Solutions. I like end-to-end ownership: on my own builds I take products 0→1, from the first plan to production, with coding agents writing most of the code while I write the plans and set the gates.</p>
+        <div class="cta">
+          <a class="btn pri" href="mailto:${PROFILE.email}">Email me</a>
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn" href="joseph-sworyk-resume.pdf" data-resume download="Joseph-Sworyk-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Resume (PDF)</a>
+          <a class="btn icon" href="${PROFILE.linkedin}" rel="noopener" aria-label="LinkedIn">${ICON_LI}</a>
+        </div>
+        <p class="record"><span class="eyebrow">Recent employment</span>${RECORD.map(([org, years]) => html`<span>${org}<small>${years}</small></span>`)}</p>
+      </div>
+      ${renderLive()}
+    </div>
+    <ul class="proof" role="list" aria-label="Highlights">${PROOF.map(([num, rest, line, source]) => html`<li><b class="num${/^\d/.test(num) ? '' : ' word'}">${num}</b><p><b>${rest}</b> ${line}</p><small>${source}</small></li>`)}</ul>
+  </div>
+</section>`;
+
+const renderJob = (job, i) => html`
+<li class="${[job.current ? 'current' : '', job.full ? 'full' : ''].filter(Boolean).join(' ')}">
+  <span class="when mono">${job.when}</span><span class="node" aria-hidden="true"></span>
+  <div class="body">
+    <h3>${job.role}</h3>
+    <p class="org"><b>${job.org}</b><span>${job.city}</span></p>
+    ${job.about ? html`<p class="about">${job.about}</p>` : ''}
+    <p class="one">${job.one}</p>
+    ${job.more.length ? html`<ul class="extra" id="job-${i}-more">${job.more.map(m => html`<li>${m}</li>`)}</ul>
+    <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-${i}-more" data-more="${job.more.length}">Show ${job.more.length} details</button>` : ''}
+  </div>
+</li>`;
+
+const renderHistory = () => html`
+<section id="experience" class="paper" aria-labelledby="xp-h">
+  <div class="wrap">
+    <p class="eyebrow">Experience</p>
+    <h2 class="h2" id="xp-h">Nine years building apps that hundreds of thousands of people use.</h2>
+    <p class="sub">Employment, newest first. Projects I built outside my day job are further down.</p>
+    <ol class="tl">${JOBS.map(renderJob)}
+      <li class="edu"><span class="when mono">${EDUCATION.when}</span><span class="node" aria-hidden="true"></span><div class="body"><h3>${EDUCATION.what}</h3><p class="org"><b>${EDUCATION.where}</b></p></div></li>
+    </ol>
+  </div>
+</section>`;
+
+const GATE_DELAY = { Plan: '0s', Review: '1.6s', Ship: '2.3s' };
+const renderHow = () => html`
+<section id="how" class="paper sec" aria-labelledby="how-h">
+  <div class="wrap">
+    <p class="eyebrow">How I work</p>
+    <h2 class="h2" id="how-h">The habits I bring to every team.</h2>
+    <p class="sub">How I approach the work, whichever team I’m on.</p>
+    <ul class="how" role="list">${HOW.map(([title, body]) => html`<li><h3><span>${title}</span></h3><p>${body}</p></li>`)}</ul>
+    <section class="agentic" aria-labelledby="ag-h">
+      <p class="eyebrow">Agentic coding</p>
+      <h3 class="t" id="ag-h">Agents write the code. I own the plan.</h3>
+      <p class="line">On my own builds, coding agents write most of the code. I write the plans, set the repo rules, and make the architecture and product calls.</p>
+      <div class="stripw"><span class="wire" aria-hidden="true"></span><span class="track" aria-hidden="true"><span class="tok"></span></span>
+      <ol class="strip">
+        ${PROCESS.map(([step, lane, tagText, artefact]) => html`<li class="${lane}"${GATE_DELAY[step] ? html` style="--d:${GATE_DELAY[step]}"` : ''}><span class="nm"><span class="g" aria-hidden="true"></span>${step}</span><span class="lane">${tagText}</span><span class="art">${artefact}</span></li>`)}
+      </ol></div>
+      <p class="more">Every piece of work starts as a written plan: the scope, the files it touches, numbered acceptance criteria, and the decisions that stay with a person. Each repo has rules the agent works inside, including what it must never do without a human asking, like deploying, changing infrastructure or permissions, or weakening a security control. Tests run on every change, and anything touching infrastructure, CI or the database waits for my review before it merges.</p>
+      <p class="more">I also ship AI features to production, including a research agent that searches the public web over several bounded turns. It cites a source for every passage, a second call with no tools turns the research into a form, and code drops any claim without a source before a person sees it. Every run has hard limits on turns and searches, and its cost is recorded. The agent never writes to a record: a person reads its output and decides.</p>
+    </section>
+    <dl class="tk">${TOOLKIT.map(([group, list]) => html`<div><dt>${group}</dt><dd>${list}</dd></div>`)}</dl>
+  </div>
+</section>`;
+
+const renderTile = p => html`
+<li><a class="ptile t-${p.id}" href="#${p.id}" style="--pc:${p.pc}" aria-labelledby="t-${p.id}">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift">${p.tile.map(item => device([item[0], item[1], ''], '(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px'))}</div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span>${p.homeWhen || p.when}</span><span>${p.stackLine}</span>${p.tileStatus ? html`<span class="st ${p.tileStatus[1]}">${p.tileStatus[0]}</span>` : ''}</span>
+    <h3 id="t-${p.id}">${p.name}</h3>
+    <p>${p.home}</p>
+  </div>
+  <span class="parrow" aria-hidden="true">${ICON_ARROW}</span>
+</a></li>`;
+
+const renderProjects = () => html`
+<section id="projects" class="ink" aria-labelledby="pj-h">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2 class="h2" id="pj-h">Six products, owned <em>end to end.</em></h2>
+    <p class="sub">I built these in the evenings and at weekends, outside my day job. Dates show when I was building. They’re ordered by real use, starting with Froese and LinkPerks, which are in clients’ hands today.</p>
+    ${FREELANCE_CONTEXT ? html`<p class="sub">${FREELANCE_CONTEXT}</p>` : ''}
+    <ul class="wall" role="list">${PROJECTS.map(renderTile)}</ul>
+  </div>
+</section>`;
+
+const renderContact = () => html`
+<section class="ink" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 id="ct-h" class="h2">Hiring for a <em>Staff</em> or senior engineer?</h2>
+    <p class="sub">I’m open to Staff roles, full-time or contract, remote, and TN‑eligible for US roles. I’m in ${PROFILE.city}, on Central&nbsp;Time.</p>
+    <a class="mail" href="mailto:${PROFILE.email}">${mailParts(PROFILE.email)}</a>
+    <div class="acts"><button class="btn" type="button" data-copy>${COPY_LABEL}</button><a class="btn" href="joseph-sworyk-resume.pdf" data-resume download="Joseph-Sworyk-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Resume (PDF)</a><a class="btn icon" href="${PROFILE.linkedin}" rel="noopener" aria-label="LinkedIn">${ICON_LI}</a></div>
+    <p class="walk">Email me and I’ll walk you through the code behind any project here, the decisions in it, and how I plan the work that coding agents build.</p>
+  </div>
+</section>`;
+
+const renderFooter = () => html`
+<footer>
+  <div class="wrap">
+    <span>${PROFILE.name} · ${PROFILE.city} · Central Time</span>
+    <div class="r">
+      <details><summary>How this site is built</summary><p>One HTML file with no framework, library or build step. A tagged-template renderer escapes every value, the home page is pre-rendered so it reads without JavaScript, and routes are hash-based. Motion uses view transitions and scroll-driven CSS, and is off when you ask for reduced motion. The theming demo computes its contrast ratios live.</p></details>
+      <a href="${PROFILE.linkedin}" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>`;
+
+const renderHome = () => html`${renderHero()}${renderHistory()}${renderHow()}${renderProjects()}${renderContact()}`;
+
+/* ---------- Case page renderer ---------- */
+/* Ordered by real use: work in clients’ hands first, own and pre-launch builds last. */
+{ const rank = ['froese', 'linkperks', 'alooma', 'fattuna', 'hotspot', 'trainr']; PROJECTS.sort((a, b) => rank.indexOf(a.id) - rank.indexOf(b.id)); }
+const ORDER = PROJECTS.map(p => p.id);
+/* "Where the model stops": nodes are [kind, text]; kind m = model (dashed), c = code (solid), B = the trust boundary. */
+const renderFlow = f => {
+  const items = f.nodes.map(([kind, text], i) => {
+    if (kind === 'B') return html`<li class="bnd"><span>${text}</span></li>`;
+    const arrow = i > 0 && f.nodes[i - 1][0] !== 'B' ? html`<li class="arr" aria-hidden="true"></li>` : '';
+    return html`${arrow}<li><span class="node ${kind}">${text}</span></li>`;
+  });
+  const list = html`<ol>${items}</ol>`;
+  return html`<figure class="mb"><div class="scroll">${f.device ? html`<div class="dev"><span class="lbl">${f.device}</span>${list}</div>` : list}${f.outside ? html`<p class="out"><span class="node x">${f.outside}</span></p>` : ''}</div><figcaption>${f.caption}</figcaption></figure>`;
+};
+const renderDecision = (d, i) => html`
+<li>
+  <span class="n">Decision ${String(i + 1).padStart(2, '0')}</span><h3>${d.title}</h3>
+  <dl>
+    ${d.context ? html`<dt>Context</dt><dd>${d.context}</dd>` : ''}
+    ${d.options ? html`<dt>Options</dt><dd>${d.options}</dd>` : ''}
+    <dt>Choice</dt><dd class="pick">${d.choice}</dd>
+    ${d.cost ? html`<dt>Cost</dt><dd>${d.cost}</dd>` : ''}
+    ${d.result ? html`<dt>Result</dt><dd class="res">${d.result}</dd>` : ''}
+    ${d.note ? html`<dt>Also</dt><dd>${d.note}</dd>` : ''}
+  </dl>
+  ${d.flow ? renderFlow(d.flow) : ''}
+</li>`;
+
+/* A caption whose link text (e.g. a domain) becomes a link. */
+const linkedCaption = (caption, link) => {
+  if (!link || !caption.includes(link.text)) return caption;
+  const [before, ...rest] = caption.split(link.text);
+  return html`${before}<a class="tlink" href="${link.href}" rel="noopener">${link.text}</a>${rest.join(link.text)}`;
+};
+/* Stage, then interlude, then gallery: one lightbox list per case. */
+const shotsFor = p => [...p.stage.items, ...(p.interlude ? [['frame', ...p.interlude]] : []), ...p.gallery];
+const RAIL_SIZES = { w: '(max-width: 760px) 72vw, 960px', p: '300px', sq: '360px' };
+const renderCase = p => {
+  const next = byId(ORDER[(ORDER.indexOf(p.id) + 1) % ORDER.length]);
+  const shots = shotsFor(p), total = shots.length, nStage = p.stage.items.length, nInter = p.interlude ? 1 : 0;
+  const spec = [['Role', p.role], ['Team', p.team], ['Timeline', p.when], ['Stack', p.stackLine]];
+  const n = spec.length + (p.site ? 1 : 0) + (p.status ? 1 : 0);
+  const enlarge = (i, caption) => `Enlarge image ${i + 1} of ${total}: ${caption}`;
+  const blk = (id, title, body) => html`<section class="blk" aria-labelledby="${id}"><h2 id="${id}">${title}</h2><div class="bd">${body}</div></section>`;
+  const peek = next.stage.items[0];
+  return html`
+<article style="--pc:${p.pc}" aria-labelledby="case-h1">
+  <div class="ink c-ink">
+    <div class="amb c-amb" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i><span class="dots"></span></div>
+    <div class="wrap c-head">
+      <a class="back" href="#projects">${ICON_BACK}All projects</a>
+      <p class="kick mono">${tag(p.id)}<span>${p.when}</span>${p.client ? html`<span>Client: ${p.client}</span>` : ''}</p>
+      <h1 tabindex="-1" id="case-h1">${p.name}</h1>
+      <p class="sum">${p.one}</p>
+    </div>
+    <div class="c-stage">
+      <div class="comp ${p.stage.comp.split(' ').map(c => 'cp-' + c).join(' ').replace('cp-mirror', 'mirror')}">${p.stage.items.map((item, i) => html`<button type="button" class="shot s${i + 1} k-${item[0]}" data-shot="${i}" aria-label="${enlarge(i, item[2])}">${device(item, '(max-width: 720px) 84vw, 1120px', { eager: i < 2, high: i === 0 })}</button>`)}</div>
+    </div>
+    <div class="wrap c-ink-end">
+      <dl class="spec" style="--n:${n}">
+        ${spec.map(([k, v]) => html`<div><dt>${k}</dt><dd>${v}</dd></div>`)}
+        ${p.site ? html`<div><dt>${p.site.label}</dt><dd><a class="tlink" href="${p.site.href}" rel="noopener">${p.site.text}</a></dd></div>` : ''}
+        ${p.status ? html`<div><dt>Status</dt><dd>${p.status}</dd></div>` : ''}
+      </dl>
+      ${p.outcomes.length ? html`<ul class="outc" role="list" aria-label="Outcomes">${p.outcomes.map(([big, small]) => html`<li><strong>${big}</strong><span>${small}</span></li>`)}</ul>` : ''}
+    </div>
+  </div>
+  <div class="paper c-body">
+    <div class="wrap">
+      ${blk('ch-h', 'The challenge', html`<div class="prose">${p.challenge.map(t => html`<p>${t}</p>`)}</div>`)}
+      ${blk('kd-h', 'Key decisions', html`<ol class="dec">${p.decisions.map(renderDecision)}</ol>`)}
+    </div>
+  </div>
+  ${p.interlude ? html`<figure class="interlude"><button type="button" class="shot" data-shot="${nStage}" aria-label="${enlarge(nStage, p.interlude[1])}">${frame(p.interlude[0], '', '(max-width: 760px) 88vw, 1120px')}</button><figcaption>${p.interlude[1]}</figcaption></figure>` : ''}
+  <div class="paper c-body">
+    <div class="wrap">
+      ${p.next ? blk('nx-h', 'What I’d do next', html`<div class="prose"><p>${p.next}</p></div>`) : ''}
+      ${blk('wb-h', 'What I built', html`<div class="built">${p.built.map(([t, d]) => html`<div><h3>${t}</h3><p>${d}</p></div>`)}</div>`)}
+      ${blk('fe-h', 'Details', html`<ul class="fe">${p.details.map(t => html`<li>${t}</li>`)}</ul>`)}
+      ${blk('st-h', 'Stack', html`<ul class="chips" role="list">${p.stack.map(s => html`<li>${s}</li>`)}</ul>`)}
+    </div>
+  </div>
+  ${p.gallery.length ? html`<section class="screens ink" aria-labelledby="sc-h">
+    <div class="wrap hd"><h2 id="sc-h">Screens</h2>${p.galleryNote ? html`<p class="mono">${p.galleryNote}</p>` : ''}</div>
+    <ul class="rail" role="list">${p.gallery.map(([kind, file, caption, link], i) => html`<li class="${kind}"><figure>
+      <button type="button" class="shot" data-shot="${nStage + nInter + i}" aria-label="${enlarge(nStage + nInter + i, caption)}">${img(file, { sizes: RAIL_SIZES[kind] })}</button>
+      <figcaption>${linkedCaption(caption, link)}</figcaption></figure></li>`)}</ul>
+  </section>` : ''}
+  <section class="end ink" aria-label="Contact and next project">
+    <div class="wrap">
+      <p class="ask">Hiring a senior engineer who can own a product like this?</p>
+      <div class="acts"><a class="btn pri" href="mailto:${PROFILE.email}">Email me</a><a class="btn icon" href="${PROFILE.linkedin}" rel="noopener" aria-label="LinkedIn">${ICON_LI}</a></div>
+    </div>
+    <a class="next" href="#${next.id}" style="--pc:${next.pc}">
+      <span class="eyebrow">Next project</span>
+      <span class="h2">${next.name}${ICON_ARROW}</span>
+      <div class="peek" aria-hidden="true"><div class="lift">${device([peek[0], peek[1], ''], '(max-width: 720px) 86vw, 820px')}</div></div>
+    </a>
+  </section>
+</article>`;
+};
+
+const renderNotFound = () => html`
+<div class="nf ink"><div class="wrap">
+  <h1 tabindex="-1" id="case-h1">Page not found</h1>
+  <p class="sub">There’s nothing at this address.</p>
+  <p><a class="tlink" href="#">Back to the home page</a> · <a class="tlink" href="#projects">See the projects</a></p>
+</div></div>`;
+
+/* ===========================================================================
+   Pre-render hook: tools/prerender.mjs runs this script in Node (no DOM) and
+   collects the static markup. In the browser, boot() wires up behaviour.
+   ======================================================================== */
+if (typeof document === 'undefined') {
+  globalThis.PRERENDERED = { header: String(renderHeader()), home: String(renderHome()), footer: String(renderFooter()) };
+} else {
+  const $ = id => document.getElementById(id);
+  const root = document.documentElement;
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  root.classList.add('js');
+
+  /* ---- Polite announcements, throttled so screen readers aren't flooded ---- */
+  const announcer = (el, delay) => { let timer = 0; return text => { clearTimeout(timer); timer = setTimeout(() => { el.textContent = ''; requestAnimationFrame(() => { el.textContent = text; }); }, delay); }; };
+  const announce = announcer($('announce'), 50);
+
+  /* ---- Skip link: focus <main> without changing the route ---- */
+  document.querySelector('.skip').addEventListener('click', e => { e.preventDefault(); $('main').focus(); });
+
+  /* ---- Copy email ---- */
+  document.addEventListener('click', async e => {
+    const button = e.target.closest('[data-copy]'); if (!button) return;
+    const label = button.querySelector('.flip>span');
+    clearTimeout(button._reset);
+    try { await navigator.clipboard.writeText(PROFILE.email); button.classList.add('done'); announce(`Email address copied: ${PROFILE.email}`); }
+    catch { label.textContent = PROFILE.email; announce(`Copy failed. The address is ${PROFILE.email}`); }
+    button._reset = setTimeout(() => { button.classList.remove('done'); label.textContent = 'Copy email'; }, 1800);
+  });
+
+  /* ---- Mobile menu ---- */
+  const menuButton = document.querySelector('.menu-btn'), sheet = $('sheet');
+  const setMenu = (open, { restoreFocus = false } = {}) => {
+    menuButton.setAttribute('aria-expanded', String(open)); sheet.hidden = !open;
+    document.body.classList.toggle('menu-open', open);
+    if (open) sheet.querySelector('a').focus(); else if (restoreFocus) menuButton.focus();
+  };
+  menuButton.addEventListener('click', () => setMenu(sheet.hidden));
+  sheet.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !sheet.hidden) setMenu(false, { restoreFocus: true }); });
+  document.addEventListener('click', e => { if (!sheet.hidden && !e.target.closest('.nav')) setMenu(false); });
+  matchMedia('(min-width: 721px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+  /* ---- Work history: "Show n more" on small screens ---- */
+  document.querySelectorAll('.tl-more').forEach(button => button.addEventListener('click', () => {
+    const list = $(button.getAttribute('aria-controls'));
+    const open = list.classList.toggle('open');
+    button.setAttribute('aria-expanded', String(open));
+    button.textContent = open ? 'Show fewer' : `Show ${button.dataset.more} details`;
+  }));
+
+  /* ---- Nav: mark the section in view ---- */
+  const navLinks = [...document.querySelectorAll('.nl a')];
+  const sectionObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    const link = navLinks.find(a => a.getAttribute('href') === '#' + entry.target.id);
+    if (entry.isIntersecting) navLinks.forEach(a => a === link ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+    else link?.removeAttribute('aria-current');
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  ['experience', 'projects', 'how', 'contact'].forEach(id => sectionObserver.observe($(id)));
+
+  /* ---- The nav is dark at load (the hero is dark) and turns paper over the paper room; so does the browser chrome ---- */
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  let navFrame = 0;
+  const updateNav = () => {
+    navFrame = 0;
+    const paper = [...document.querySelectorAll('main .paper')].some(el => { const r = el.getBoundingClientRect(); return r.top <= 32 && r.bottom > 32; });
+    document.body.classList.toggle('nav-paper', paper);
+    themeMeta.content = paper ? '#F4F1EA' : '#0A0A0B';
+  };
+  const updateNavSoon = () => { if (!navFrame) navFrame = requestAnimationFrame(updateNav); };
+  addEventListener('scroll', updateNavSoon, { passive: true });
+  addEventListener('resize', updateNavSoon);
+  updateNav();
+
+
+  /* ---- Theming demo ---- */
+  const demo = { brand: DEFAULT_BRAND, mode: 'dark', step: 0 };
+  const demoAnnounce = announcer($('demoStatus'), 500);
+  const swatchName = colour => (SWATCHES.find(([, c]) => c === colour) || [`Custom ${colour}`])[0];
+
+  /* Two glow layers behind the phone: a swap cross-fades their opacity (no colour transition anywhere). */
+  const glows = [...document.querySelectorAll('.dpw .glow')];
+  let glowOn = 0, lastGlow = buildTheme(DEFAULT_BRAND, 'dark').vars['--p'];
+  const crossGlow = colour => {
+    const next = 1 - glowOn;
+    glows[next].style.setProperty('--c', colour);
+    glows[next].classList.add('on'); glows[glowOn].classList.remove('on');
+    glowOn = next;
+  };
+  const applySiteAccent = () => {
+    const { acc, hi } = siteAccent(demo.brand);
+    root.style.setProperty('--acc', acc); root.style.setProperty('--acc-hi', hi);
+    $('accentText').textContent = accentText(acc);
+  };
+  const paint = ({ announceResult = false } = {}) => {
+    const theme = buildTheme(demo.brand, demo.mode);
+    $('phone').setAttribute('style', styleVars(theme.vars));
+    if (theme.vars['--p'] !== lastGlow) { lastGlow = theme.vars['--p']; crossGlow(lastGlow); }
+    $('checks').innerHTML = toHTML(renderChecks(theme));
+    $('chip1').innerHTML = toHTML(chipBody(theme.checks[0]));
+    $('chip2').innerHTML = toHTML(chipBody(theme.checks[3]));
+    $('chip3').innerHTML = toHTML(chipBody(theme.checks[0]));
+    $('swatches').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.colour === demo.brand)));
+    if (announceResult) {
+      const fixed = theme.checks.filter(c => c.fixed).length;
+      const passed = theme.checks.filter(c => grade(c)[0] !== 'Fail').length;
+      demoAnnounce(`${swatchName(demo.brand)}, ${demo.mode} mode. ${passed} of ${theme.checks.length} contrast checks pass${fixed ? `; ${count(fixed, 'colour')} adjusted for contrast` : ''}.`);
+    }
+  };
+  const pulse = () => { const ph = $('phone'); ph.classList.remove('pulse'); void ph.offsetWidth; ph.classList.add('pulse'); };
+  $('phone').addEventListener('animationend', () => $('phone').classList.remove('pulse'));
+  let paintFrame = 0;
+  const paintSoon = () => { if (!paintFrame) paintFrame = requestAnimationFrame(() => { paintFrame = 0; paint(); }); };
+
+  $('swatches').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    demo.brand = b.dataset.colour; $('picker').value = demo.brand;
+    paint({ announceResult: true }); applySiteAccent(); pulse();
+  });
+  $('picker').addEventListener('input', e => { demo.brand = e.target.value; paintSoon(); });
+  $('picker').addEventListener('change', e => { demo.brand = e.target.value; paint({ announceResult: true }); applySiteAccent(); pulse(); });
+  $('mode').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    demo.mode = b.dataset.mode;
+    $('mode').classList.toggle('is-dark', demo.mode === 'dark');
+    $('mode').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    paint({ announceResult: true });
+  });
+
+  /* The phone's controls do what their labels say. */
+  const stepsPanel = $('demoSteps'), overview = $('demoOverview');
+  const setStepsPanel = open => { stepsPanel.hidden = !open; $('demoAll').setAttribute('aria-expanded', String(open)); if (open) stepsPanel.querySelector('[aria-current]').focus(); };
+  const goToStep = i => {
+    demo.step = i;
+    const step = DEMO_STEPS[i], picture = document.querySelector('.dm img');
+    $('demoStepLabel').textContent = `Step ${i + 1} of ${DEMO_STEPS.length}`;
+    $('demoText').textContent = step.text;
+    picture.style.objectPosition = step.focus;
+    picture.style.transform = reduceMotion.matches ? 'none' : step.zoom;
+    $('demoBar2').className = i ? 'on' : '';
+    $('demoPrev').disabled = i === 0;
+    $('demoNext').textContent = i === DEMO_STEPS.length - 1 ? 'Done' : 'Next step';
+    stepsPanel.querySelectorAll('button').forEach(b => b.dataset.step == i ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'));
+  };
+  const closePlayer = () => { setStepsPanel(false); overview.hidden = false; $('demoStart').focus(); };
+  $('demoNext').addEventListener('click', () => demo.step < DEMO_STEPS.length - 1 ? goToStep(demo.step + 1) : closePlayer());
+  $('demoPrev').addEventListener('click', () => { goToStep(demo.step - 1); if ($('demoPrev').disabled) $('demoNext').focus(); });
+  $('demoClose').addEventListener('click', closePlayer);
+  $('demoStart').addEventListener('click', () => { goToStep(0); overview.hidden = true; $('demoNext').focus(); });
+  $('demoAll').addEventListener('click', () => setStepsPanel(stepsPanel.hidden));
+  stepsPanel.addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (b) { goToStep(Number(b.dataset.step)); setStepsPanel(false); $('demoNext').focus(); } });
+  stepsPanel.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); setStepsPanel(false); $('demoAll').focus(); } });
+
+  /* ---- Signature: on first load the phone re-brands itself three times in 3.7 s, then hands over.
+     Motion allowed only; aborts on any input; auto swaps are not announced. ---- */
+  const autoBrand = () => {
+    if (reduceMotion.matches || location.hash || document.hidden) return;
+    const timers = [], startY = scrollY;
+    const abort = () => { timers.forEach(clearTimeout); off(); };
+    const onWheel = e => { if (Math.abs(e.deltaY) > 40) abort(); };
+    const onScroll = () => { if (Math.abs(scrollY - startY) > 40) abort(); };
+    const off = () => {
+      removeEventListener('pointerdown', abort, true); removeEventListener('keydown', abort, true);
+      removeEventListener('wheel', onWheel); removeEventListener('scroll', onScroll); document.removeEventListener('visibilitychange', abort);
+    };
+    addEventListener('pointerdown', abort, true); addEventListener('keydown', abort, true);
+    addEventListener('wheel', onWheel, { passive: true }); addEventListener('scroll', onScroll, { passive: true }); document.addEventListener('visibilitychange', abort);
+    [[900, '#24342f'], [2300, '#0a66c2'], [3700, DEFAULT_BRAND]].forEach(([t, colour], i, all) => timers.push(setTimeout(() => {
+      demo.brand = colour; $('picker').value = colour;
+      paint(); pulse();   // the tour re-brands the phone only; the page accent follows a viewer's own pick
+      if (i === all.length - 1) off();
+    }, t)));
+  };
+  const heroSeen = new IntersectionObserver(([entry]) => { if (entry.isIntersecting) { heroSeen.disconnect(); autoBrand(); } }, { threshold: .6 });
+  heroSeen.observe(document.querySelector('.dpw'));   // the phone, so a tall mobile hero still qualifies
+
+  /* ---- Process strip: one token pass from Plan to Ship, once ---- */
+  const strip = document.querySelector('.stripw');
+  if (strip && !reduceMotion.matches) {
+    const stripSeen = new IntersectionObserver(([entry]) => { if (entry.isIntersecting) { stripSeen.disconnect(); strip.classList.add('run'); } }, { threshold: .6 });
+    stripSeen.observe(strip);
+  }
+
+  /* ---- Lightbox ---- */
+  const lightbox = $('lb');
+  const shots = { list: [], index: 0, opener: null };
+  const preload = file => { const im = new Image(); im.src = `img/${file}`; };
+  const showShot = i => {
+    const n = shots.list.length; shots.index = (i + n) % n;
+    const [, file, caption] = shots.list[shots.index], [w, h] = IMAGES[file];
+    Object.assign($('lbImg'), { src: `img/${file}`, alt: caption, width: w, height: h });
+    $('lbCap').textContent = caption;
+    $('lbCount').textContent = `${shots.index + 1} of ${n}`;
+    preload(shots.list[(shots.index + 1) % n][1]);
+  };
+  const openLightbox = (list, i, opener) => { shots.list = list; shots.opener = opener; showShot(i); lightbox.showModal(); $('lbClose').focus(); };
+  $('lbPrev').addEventListener('click', () => showShot(shots.index - 1));
+  $('lbNext').addEventListener('click', () => showShot(shots.index + 1));
+  $('lbClose').addEventListener('click', () => lightbox.close());
+  lightbox.addEventListener('close', () => { if (shots.opener?.isConnected) shots.opener.focus(); });
+  lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.close(); });
+  lightbox.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); showShot(shots.index - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); showShot(shots.index + 1); }
+  });
+  /* Swipe: only down and up are needed, so there is no pointermove work at all. */
+  let swipeStart = null;
+  $('lbImg').addEventListener('pointerdown', e => { swipeStart = { x: e.clientX, y: e.clientY }; });
+  $('lbImg').addEventListener('pointerup', e => {
+    if (!swipeStart) return;
+    const dx = e.clientX - swipeStart.x, dy = e.clientY - swipeStart.y; swipeStart = null;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) showShot(shots.index + (dx < 0 ? 1 : -1));
+  });
+
+  /* ---- Router: hash routes only (#fattuna and so on) ---- */
+  const home = $('home'), caseView = $('case');
+  let homeScroll = 0;
+  const view = () => {
+    let id = location.hash.slice(1);
+    try { id = decodeURIComponent(id); } catch { return { kind: 'missing' }; }
+    if (!id) return { kind: 'home' };
+    const project = caseById(id);
+    if (project) return { kind: 'case', project };
+    if (byId(id)) return { kind: 'home', target: document.getElementById('projects') };
+    const target = document.getElementById(id);
+    if (id === 'main') return { kind: 'home' };
+    return target && home.contains(target) ? { kind: 'home', target } : { kind: 'missing' };
+  };
+  const render = () => {
+    const next = view(), wasHome = !home.hidden;
+    if (wasHome && next.kind !== 'home') homeScroll = scrollY;
+    document.body.classList.toggle('is-case', next.kind !== 'home');
+    home.hidden = next.kind !== 'home';
+    caseView.hidden = next.kind === 'home';
+    if (next.kind === 'home') {
+      caseView.innerHTML = '';
+      document.title = 'Joe Sworyk portfolio';
+      if (next.target && !wasHome) { next.target.scrollIntoView(); next.target.setAttribute('tabindex', '-1'); next.target.focus({ preventScroll: true }); }
+      else if (!next.target && !wasHome) scrollTo(0, homeScroll);
+      updateNav();
+      return;
+    }
+    caseView.innerHTML = next.kind === 'case' ? renderCase(next.project) : renderNotFound();
+    $('crumbName').textContent = next.kind === 'case' ? next.project.name : '';
+    document.title = next.kind === 'case' ? `${next.project.name} case study · Joe Sworyk portfolio` : 'Page not found · Joe Sworyk portfolio';
+    scrollTo(0, 0);
+    $('case-h1').focus({ preventScroll: true });
+    updateNav();
+  };
+  /* Shared-element morph: the clicked tile's devices or the next-project peek become the case stage. */
+  let morphFrom = null;
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); morphFrom = null;
+    if (!a || !byId(a.getAttribute('href').slice(1))) return;
+    morphFrom = a.matches('.ptile') ? a.querySelector('.lift') : a.matches('.next') ? a.querySelector('.peek .lift') : null;
+    if (morphFrom) morphFrom.dataset.to = a.getAttribute('href').slice(1);
+  }, true);
+  const route = () => {
+    const next = view();
+    const switching = (next.kind === 'home') !== !home.hidden || !caseView.hidden;
+    if (!(switching && document.startViewTransition && !reduceMotion.matches)) { morphFrom = null; render(); return; }
+    const src = morphFrom?.isConnected && next.kind === 'case' && morphFrom.dataset.to === next.project.id ? morphFrom : null;
+    morphFrom = null;
+    let dst = null;
+    if (src) src.style.viewTransitionName = 'stage';
+    const transition = document.startViewTransition(() => {
+      if (src) src.style.viewTransitionName = '';
+      render();
+      if (src) { dst = caseView.querySelector('.comp'); if (dst) dst.style.viewTransitionName = 'stage'; }
+    });
+    transition.finished.finally(() => { if (dst) dst.style.viewTransitionName = ''; });
+  };
+  caseView.addEventListener('click', e => {
+    const b = e.target.closest('[data-shot]'); if (!b) return;
+    openLightbox(shotsFor(byId(location.hash.slice(1))), Number(b.dataset.shot), b);
+  });
+  addEventListener('hashchange', route);
+  addEventListener('beforeprint', () => document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; }));
+  if (location.hash) render();
+}
+}
+</script>
+</body>
+</html>
