@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joe Sworyk portfolio</title>
-<meta name="claude:search" content="Portfolio of Joe Sworyk, a senior full-stack engineer in Winnipeg (Staff Software Engineer at Craver Solutions, over five years at Amazon) who works in TypeScript, React, React Native and Node. It opens on a dark hero with a live phone demo that re-brands itself from a brand colour and shows its contrast checks, then a dated work history (Craver Solutions, Arena Physica, Amazon, Toronto Star, Perfect Presence, Scrawlr), a How I work section with a skills list and his process for planning the work that coding agents build, a wall of six projects built outside his day job (Froese Financial, Alooma Network, FatTuna, HotSpot, LinkPerks, Trainr) with case studies, key decisions and screens, and contact details. Availability: open to Staff roles, full-time or contract, remote, TN-eligible for US roles, Central Time. Also a developer resume, CV or work showcase.">
-<meta name="description" content="Joe Sworyk is a senior full-stack engineer in Winnipeg: 9+ years with React, React Native and TypeScript, over five at Amazon, now Staff Software Engineer at Craver Solutions. Open to Staff roles, full-time or contract, remote.">
+<meta name="claude:search" content="Portfolio of Joe Sworyk, a senior full-stack engineer in Winnipeg (Staff Software Engineer at Craver Solutions, over five years at Amazon) who works in TypeScript, React, React Native and Node. It opens on a dark hero with a live phone demo that re-brands itself from a brand colour and shows its contrast checks, then a dated work history (Craver Solutions, Arena Physica, Amazon, Toronto Star, Perfect Presence, Scrawlr), a wall of six selected engineering projects (Froese Financial first, with its production research agent, then LinkPerks, Alooma Network, FatTuna, HotSpot and Trainr) with stack, status, outcomes and case studies, a How I work section with a skills list and his AI-assisted engineering process, and contact details. Availability: open to Senior and Staff engineering roles, remote or relocation, Canada and US, TN-eligible, Central Time. Also a developer resume, CV or work showcase.">
+<meta name="description" content="Joe Sworyk is a senior full-stack engineer in Winnipeg: 9+ years across React, React Native, Node, Postgres and AWS, over five at Amazon, now Staff Software Engineer at Craver Solutions. Open to Senior and Staff engineering roles, remote or relocation, Canada and US.">
 <link rel="canonical" href="https://joe.sworyk.com/">
 <meta property="og:url" content="https://joe.sworyk.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Joe Sworyk, senior full-stack engineer">
-<meta property="og:description" content="9+ years building web and mobile apps with React, React Native and TypeScript. Over five years at Amazon, now Staff engineer at Craver. Case studies with real decisions and screens.">
+<meta property="og:description" content="9+ years building full-stack web and mobile products. Over five years at Amazon, now Staff engineer at Craver. Case studies with real decisions, outcomes and a production AI agent.">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0A0A0B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='t' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FF7A4D'/%3E%3Cstop offset='1' stop-color='%23FFC2A8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%230A0A0B'/%3E%3Cpath d='M11 34 L32 44.5 L53 34' fill='none' stroke='%23F4F4F5' stroke-opacity='.4' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M11 23.5 L32 34 L53 23.5' fill='none' stroke='%23F4F4F5' stroke-opacity='.78' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Cpath d='M32 9 L53 19.5 L32 30 L11 19.5 Z' fill='url(%23t)'/%3E%3C/svg%3E">
@@ -355,7 +355,9 @@ body.menu-open{overflow:hidden}
   .strip .lane{grid-column:1;grid-row:2;margin:0 0 0 16px}
   .strip .art{grid-column:2;grid-row:1/3;margin:0;text-align:right;max-width:20ch}
 }
-.tk{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-top:72px;padding-top:32px;border-top:1px solid var(--line)}
+.tk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:72px;padding-top:32px;border-top:1px solid var(--line)}
+@media(max-width:899px){.tk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:559px){.tk{grid-template-columns:1fr}}
 .tk dt{font:500 12px/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--text-mute)}
 .tk dd{margin:8px 0 0;font-size:var(--fs-small);color:var(--text-2)}
 
@@ -363,11 +365,44 @@ body.menu-open{overflow:hidden}
 #projects{padding:176px 0 120px}
 .wall{list-style:none;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);margin-top:64px}
 .wall>li{display:grid;min-width:0}
-.wall>li:nth-child(1){grid-column:span 7;height:600px}
-.wall>li:nth-child(2){grid-column:span 5;height:600px}
-.wall>li:nth-child(3){grid-column:span 5;height:560px}
-.wall>li:nth-child(4){grid-column:span 7;height:560px}
-.wall>li:nth-child(5),.wall>li:nth-child(6){grid-column:span 6;height:520px}
+.wall>li{grid-column:span 4;height:560px}
+.wall>li.w-froese{grid-column:span 7;height:640px}
+.wall>li.w-ai{grid-column:span 5;height:640px}
+.wall>li.w-linkperks{grid-column:span 5;height:600px}
+.wall>li.w-alooma{grid-column:span 7;height:600px}
+/* Status legend and tile extras: stack chips and outcomes */
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;font:400 12.5px/1.4 var(--f-mono);color:var(--ink-mute)}
+.legend li,.pmeta .st{display:inline-flex;align-items:center;gap:6px}
+.legend b{font-weight:500;color:var(--ink-text)}
+.kick .st{display:inline-flex;align-items:center;gap:6px}
+.aip .tlink svg{width:16px;height:16px;vertical-align:-3px;margin-left:4px}
+.sdot{display:inline-block;flex:none;width:8px;height:8px;border-radius:50%;background:#3FB950;box-shadow:0 0 0 3px rgba(63,185,80,.22)}
+.sdot.live{background:none;border:1.5px solid #3FB950;box-shadow:none}
+.sdot.done{background:var(--ink-mute);box-shadow:none}
+.sdot.pre{background:none;border:1.5px dashed var(--ink-mute);box-shadow:none}
+.pwin{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:13.5px;line-height:1.4;color:var(--ink-text)}
+.pwin li{display:inline-flex;gap:6px;align-items:baseline}
+.pwin li::before{content:"↗";font-size:12px;color:color-mix(in srgb,var(--pc) 55%,#fff)}
+.pstk{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.pstk li{padding:4px 9px;border-radius:999px;border:1px solid var(--ink-line-2);font:400 11.5px/1.2 var(--f-mono);color:var(--ink-mute)}
+/* Production AI panel, beside the flagship tile */
+.aip{display:flex;flex-direction:column;border-radius:28px;padding:32px;background:linear-gradient(160deg,color-mix(in srgb,#1d5fc4 22%,var(--ink-1)),var(--ink-1) 60%);border:1px solid var(--ink-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);overflow:auto}
+.aip .eyebrow{color:var(--acc-hi)}
+.aip h3{margin-top:10px;font-size:26px;line-height:1.15;letter-spacing:-.02em;color:var(--ink-text)}
+.aip>p{margin-top:10px;font-size:var(--fs-small);color:var(--ink-mute)}
+.aip dl{margin-top:18px;display:grid;gap:12px}
+.aip dl div{display:grid;grid-template-columns:132px minmax(0,1fr);gap:12px;padding-top:12px;border-top:1px solid var(--ink-line)}
+.aip dt{font:500 11.5px/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-text)}
+.aip dd{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink-mute)}
+.aip .tlink{margin-top:auto;padding-top:20px;align-self:flex-start;color:var(--ink-text)}
+/* Amazon gets a panel so it reads first in the history; the earliest roles step back */
+.tl>li.feat .body{padding:28px 32px;margin-left:12px;border-radius:20px;background:var(--paper-card);border:1px solid var(--line);box-shadow:0 20px 50px -30px rgba(0,0,0,.25)}
+.tl .flag{display:inline-block;margin-bottom:10px;font:500 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.tl .wins{list-style:none;margin-top:16px;display:grid;gap:12px}
+.tl .wins li{padding-left:16px;border-left:2px solid var(--acc);font-size:var(--fs-small);color:var(--text-2)}
+.tl .wins b{display:block;color:var(--text);font-weight:600}
+.tl>li.early h3{font-size:17px}
+.tl>li.early .one{font-size:14px;color:var(--text-mute)}
 .ptile{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;border-radius:28px;background:var(--ink-1);border:1px solid var(--ink-line);overflow:clip;isolation:isolate;box-shadow:inset 0 1px 0 rgba(255,255,255,.06);text-decoration:none;color:inherit;transition:transform .18s var(--ease-out)}
 .ptile::after{content:"";position:absolute;top:0;left:30%;width:40%;height:1px;background:color-mix(in srgb,var(--pc) 60%,transparent)}
 .ptile:focus-visible{outline:2px solid var(--acc-hi);outline-offset:4px}
@@ -378,10 +413,7 @@ body.menu-open{overflow:hidden}
 .lift>*{position:absolute}
 .ptxt{padding:24px 28px 28px;position:relative}
 .pmeta{display:flex;flex-wrap:wrap;gap:4px 14px;font:400 12px/1.4 var(--f-mono);color:var(--ink-mute)}
-.pmeta .st{display:inline-flex;align-items:center;gap:6px;color:var(--ink-text)}
-.pmeta .st::before{content:"";width:7px;height:7px;border-radius:50%;background:#3FB950}
-.pmeta .st.pre::before{background:none;border:1.5px solid var(--ink-mute)}
-.pmeta .st.rel::before{background:var(--ink-mute)}
+.pmeta .st{color:var(--ink-text)}
 .ptile h3{margin-top:8px;font-size:28px;letter-spacing:-.02em;color:var(--ink-text)}
 .ptile p{margin-top:6px;font-size:var(--fs-small);line-height:1.5;color:var(--ink-mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .parrow{position:absolute;z-index:3;top:20px;right:20px;width:40px;height:40px;border-radius:50%;background:var(--ink-2);border:1px solid var(--ink-line-2);display:grid;place-items:center;color:var(--ink-text)}
@@ -412,12 +444,18 @@ body.menu-open{overflow:hidden}
 .t-trainr .card{width:28%;left:16%;bottom:80px;border-radius:16px;overflow:hidden;transform:rotate(-4deg);box-shadow:0 0 0 1px rgba(255,255,255,.12),0 30px 60px -20px rgba(0,0,0,.7);z-index:2}
 @media(max-width:1023px){
   .wall{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .wall>li:nth-child(n){grid-column:span 1;height:480px}
+  .wall>li:nth-child(n){grid-column:span 1;height:540px}
+  .wall>li.w-froese,.wall>li.w-ai{grid-column:span 2}
+  .wall>li.w-ai{height:auto}
+  .wall>li.w-trainr{grid-column:span 2}
 }
 @media(max-width:699px){
   #projects{padding:96px 0 80px}
   .wall{grid-template-columns:1fr;gap:16px}
   .wall>li:nth-child(n){height:auto}
+  .wall>li[class]{grid-column:1/-1}
+  .aip{padding:24px}
+  .aip dl div{grid-template-columns:1fr;gap:4px}
   .ptile{grid-template-rows:168px auto}
   .ptxt{padding:18px 20px 22px}
   .ptile p{-webkit-line-clamp:1}
@@ -717,7 +755,7 @@ footer details[open]{flex-basis:100%;order:3}
     <a class="brand" href="#" aria-label="Joe Sworyk, home"><span class="mark" aria-hidden="true"><svg viewBox="7 5 50 50" focusable="false"><defs><linearGradient id="mk-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="mk-a"/><stop offset="1" class="mk-b"/></linearGradient><filter id="mk-glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter></defs><path class="mk-l3" d="M14 31.5 L32 40.5 L50 31.5"/><path class="mk-l2" d="M14 22.5 L32 31.5 L50 22.5"/><path class="mk-halo" d="M32 13 L50 22 L32 31 L14 22 Z" filter="url(#mk-glow)"/><path d="M32 13 L50 22 L32 31 L14 22 Z" fill="url(#mk-top)"/></svg></span><span class="bn">Joe Sworyk<small>Full‑stack engineer</small></span></a>
     <div class="crumb"><a href="#projects"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>All projects</a><span class="mono" id="crumbName"></span></div>
     <nav class="nl" aria-label="Main">
-      <a href="#experience">Experience</a><a href="#how">How I work</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#how">How I work</a><a href="#contact">Contact</a>
     </nav>
     <div class="nav-cta"><a class="btn pri" href="mailto:joe@sworyk.com">Email</a></div>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><span></span></button>
@@ -725,8 +763,8 @@ footer details[open]{flex-basis:100%;order:3}
   <nav class="sheet" id="sheet" aria-label="Menu" hidden>
     <ul>
       <li><a class="row" href="#experience">Experience <span class="mono">01</span></a></li>
-      <li><a class="row" href="#how">How I work <span class="mono">02</span></a></li>
-      <li><a class="row" href="#projects">Projects <span class="mono">03</span></a></li>
+      <li><a class="row" href="#projects">Projects <span class="mono">02</span></a></li>
+      <li><a class="row" href="#how">How I work <span class="mono">03</span></a></li>
       <li><a class="row" href="#contact">Contact <span class="mono">04</span></a></li>
     </ul>
     <div class="acts"><a class="btn pri" href="mailto:joe@sworyk.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/joseph-sworyk-860546123" rel="noopener">LinkedIn</a></div>
@@ -741,10 +779,10 @@ footer details[open]{flex-basis:100%;order:3}
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-txt">
-        <p class="avail"><i aria-hidden="true"></i><span>Open to Staff roles · Full-time or contract · Remote · TN‑eligible for US roles</span></p>
-        <p class="status mono">End-to-end ownership · 0→1 · Web, iOS and Android</p>
+        <p class="avail"><i aria-hidden="true"></i><span>Open to Senior &amp; Staff Engineering roles · Remote or relocation · Canada &amp; US · TN‑eligible</span></p>
+        <p class="status mono">Full stack · AWS · Technical leadership · End-to-end ownership</p>
         <h1 id="hero-h">Senior full‑stack engineer. <em>Five years at Amazon, Staff&nbsp;today.</em></h1>
-        <p class="lede">I’m Joe Sworyk. For 9+ years I’ve built web and mobile apps that hundreds of thousands of people use. I spent five of those years at Amazon, building internal finance apps for hundreds of employees. There I led the <b>component library every product team in my org adopted</b>, and founded the org’s <b>Front-End Guild</b>. Today I’m a Staff engineer at Craver Solutions. I like end-to-end ownership: on my own builds I take products 0→1, from the first plan to production, with coding agents writing most of the code while I write the plans and set the gates.</p>
+        <p class="lede">I’m Joe Sworyk, a full-stack engineer with 9+ years building web and mobile products that hundreds of thousands of people use. At Amazon I led the <b>component library every product team in my org adopted</b>, built <b>self-service testing environments</b> to replace a shared beta, and founded the <b>Front-End Guild</b>. Today I’m a Staff engineer at Craver, leading its architecture modernization and CI/CD. I own products end to end, from React and React Native to Node, Postgres and AWS.</p>
         <div class="cta">
           <a class="btn pri" href="mailto:joe@sworyk.com">Email me</a>
           <a class="btn" href="#projects">See projects</a>
@@ -799,25 +837,27 @@ footer details[open]{flex-basis:100%;order:3}
       </details>
       <p class="sr" role="status" aria-live="polite" id="demoStatus"></p>
     </div>
-    <p class="cap">A small rebuild of the brand theming I built for a white-label app, not the shipped code. Pick a colour.</p>
+    <p class="cap"><b>Live demo: white-label theming.</b> Every brand needs the app in its own colours without failing contrast. Pick any colour and the engine builds a light and dark theme that passes WCAG AA. A small rebuild of a system I shipped.</p>
   </div>
     </div>
-    <ul class="proof" role="list" aria-label="Highlights"><li><b class="num">9+</b><p><b>years</b> building web and mobile apps with React, React Native and TypeScript.</p><small>2016 – today</small></li><li><b class="num">6</b><p><b>companies</b> from early-stage, 0→1 startups to Amazon, a national newspaper and an ordering platform for thousands of coffee shops.</p><small>Startup · Enterprise · Media</small></li><li><b class="num word">Full stack</b><p><b>end-to-end ownership</b> from React and React Native front ends to Node APIs, Postgres and AWS, and from the first plan to production.</p><small>React · React Native · Node · AWS</small></li></ul>
+    <ul class="proof" role="list" aria-label="Highlights"><li><b class="num">9+</b><p><b>years</b> building web and mobile apps with React, React Native and TypeScript.</p><small>2016 – today</small></li><li><b class="num">6</b><p><b>companies</b> from early-stage, 0→1 startups to Amazon, a national newspaper and an ordering platform for thousands of coffee shops.</p><small>Startup · Enterprise · Media</small></li><li><b class="num word">Full stack</b><p><b>end-to-end ownership</b> from React and React Native front ends to Node APIs, Postgres, auth and AWS infrastructure, through CI/CD to production.</p><small>React · Node · Postgres · AWS</small></li></ul>
   </div>
 </section>
 <section id="experience" class="paper" aria-labelledby="xp-h">
   <div class="wrap">
     <p class="eyebrow">Experience</p>
     <h2 class="h2" id="xp-h">Nine years building apps that hundreds of thousands of people use.</h2>
-    <p class="sub">Employment, newest first. Projects I built outside my day job are further down.</p>
+    <p class="sub">Employment, newest first.</p>
     <ol class="tl">
 <li class="current full">
   <span class="when mono">Mar 2026 – Present</span><span class="node" aria-hidden="true"></span>
   <div class="body">
+    
     <h3>Staff Software Engineer</h3>
     <p class="org"><b>Craver Solutions</b><span>Vancouver</span></p>
     <p class="about">Craver gives independent coffee shops and quick-service restaurants their own branded ordering app and site, synced with Square POS. Its website says it’s trusted by 2,500+ coffee shops and restaurants.</p>
     <p class="one">Leads the architecture modernization of the Craver platform, which serves 100,000+ users: tightly coupled modules replaced one at a time with components that can be maintained on their own, shipped through CI/CD pipelines I set up for dev and prod. Mentors four mid-level engineers on the team through code review and pairing.</p>
+    
     <ul class="extra" id="job-0-more"><li>Authors the technical design documents for the work: architecture, implementation strategy and trade-offs</li><li>Builds customer-facing web and mobile apps in React, React Native and JavaScript</li></ul>
     <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-0-more" data-more="2">Show 2 details</button>
   </div>
@@ -825,52 +865,62 @@ footer details[open]{flex-basis:100%;order:3}
 <li class="">
   <span class="when mono">Jul 2025 – Dec 2025</span><span class="node" aria-hidden="true"></span>
   <div class="body">
+    
     <h3>Contract Swift Engineer</h3>
     <p class="org"><b>Arena Physica</b><span>New York City</span></p>
     
     <p class="one">Integrated the full backend API into Atlas, an AR modelling app for iOS, in six weeks, two weeks ahead of schedule, enabling a critical Mercedes-Benz product demo. Also built its native iOS interface in Swift.</p>
     
+    
   </div>
 </li>
-<li class="full">
+<li class="full feat">
   <span class="when mono">Mar 2020 – Jul 2025</span><span class="node" aria-hidden="true"></span>
   <div class="body">
+    <span class="flag">Five years · Finance Operations Excellence</span>
     <h3>Front-End Engineer II</h3>
     <p class="org"><b>Amazon</b><span>Remote</span></p>
     
-    <p class="one">Led the shared component library every Finance Operations Excellence product team adopted, founded the org’s Front-End Guild, and built internal financial planning apps in React Native for hundreds of employees.</p>
-    <ul class="extra" id="job-2-more"><li>Built the library with the org’s design lead</li><li>Migrated legacy JavaScript modules to TypeScript, with shared interfaces checked at compile time across app boundaries</li><li>Ran recurring technical office hours through the Front-End Guild</li><li>Mentored three engineers and conducted 25+ technical interviews</li></ul>
-    <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-2-more" data-more="4">Show 4 details</button>
+    <p class="one">Built internal financial planning apps in React Native and JavaScript for hundreds of employees in Finance Operations Excellence, and drove the org’s shared front-end practice.</p>
+    <ul class="wins" role="list"><li><b>Self-service testing environments</b>On my own initiative, replaced the org’s shared beta environment with isolated environments for each team and one-click provisioning, which cut deployment conflicts and admin overhead across the organization.</li><li><b>A shared component library</b>Led it with the org’s design lead, and every Finance Operations Excellence product team adopted it. Standard, reusable components cut development time and UI defects.</li><li><b>The Front-End Guild</b>Founded and led it, with recurring technical office hours for engineers across product teams.</li></ul>
+    <ul class="extra" id="job-2-more"><li>Migrated legacy JavaScript modules to TypeScript, with shared interfaces checked at compile time across app boundaries</li><li>Mentored three engineers and conducted 25+ technical interviews</li></ul>
+    <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-2-more" data-more="2">Show 2 details</button>
   </div>
 </li>
 <li class="">
   <span class="when mono">Jun 2018 – Mar 2020</span><span class="node" aria-hidden="true"></span>
   <div class="body">
+    
     <h3>Senior Fullstack Engineer</h3>
     <p class="org"><b>Toronto Star</b><span>Toronto</span></p>
     
     <p class="one">Raised the flagship React Native news app, read by hundreds of thousands, to 99.67% crash-free sessions by strengthening its service integrations and review practices.</p>
+    
     <ul class="extra" id="job-3-more"><li>Integrated the backend content services that deliver articles to the app</li><li>Built the article discovery, reading and navigation interfaces</li></ul>
     <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-3-more" data-more="2">Show 2 details</button>
   </div>
 </li>
-<li class="">
+<li class="early">
   <span class="when mono">Feb 2017 – Dec 2017</span><span class="node" aria-hidden="true"></span>
   <div class="body">
+    
     <h3>Lead Frontend Engineer</h3>
     <p class="org"><b>Perfect Presence</b><span>Remote</span></p>
     
     <p class="one">Led React Native development from design through implementation, and built its reusable components and conventions.</p>
     
+    
   </div>
 </li>
-<li class="">
+<li class="early">
   <span class="when mono">Jul 2016 – Feb 2017</span><span class="node" aria-hidden="true"></span>
   <div class="body">
+    
     <h3>Frontend Engineering Lead</h3>
     <p class="org"><b>Scrawlr</b><span>Vancouver</span></p>
     
     <p class="one">Led React front-end development, and put its coding standards and code review practice in place.</p>
+    
     
   </div>
 </li>
@@ -878,97 +928,115 @@ footer details[open]{flex-basis:100%;order:3}
     </ol>
   </div>
 </section>
+<section id="projects" class="ink" aria-labelledby="pj-h">
+  <div class="wrap">
+    <p class="eyebrow">Projects</p>
+    <h2 class="h2" id="pj-h">Selected Engineering <em>Projects.</em></h2>
+    <p class="sub">Products I owned end to end, from the design doc to production, separate from the employment above. Froese Financial leads, with its production AI.</p>
+    
+    <ul class="legend" role="list" aria-label="Status key"><li><i class="sdot maint" aria-hidden="true"></i><b>Live · maintained</b></li><li><i class="sdot live" aria-hidden="true"></i><b>Live, released</b></li><li><i class="sdot done" aria-hidden="true"></i><b>Completed</b></li><li><i class="sdot pre" aria-hidden="true"></i><b>Pre-launch</b></li></ul>
+    <ul class="wall" role="list">
+<li class="w-froese"><a class="ptile t-froese" href="#froese" style="--pc:#1d5fc4" aria-labelledby="t-froese">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/fr-dashboard-band.jpg" srcset="img/fr-dashboard-band-800.jpg 800w, img/fr-dashboard-band.jpg 1600w" sizes="(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px" width="1600" height="600" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span class="st"><i class="sdot maint" aria-hidden="true"></i>Live · maintained</span><span>Aug–Dec 2026</span></span>
+    <h3 id="t-froese">Froese Financial</h3>
+    <p>A benefits CRM on AWS in Canada, with AI-read proposals and a cited research agent.</p>
+    <ul class="pwin" role="list" aria-label="Outcomes"><li>Live 6 days after the first commit</li><li>Auth rejections 5.1 s → 0.1 s</li><li>Under $30 a month to run (est.)</li></ul>
+    <ul class="pstk" role="list" aria-label="Stack"><li>React</li><li>Node</li><li>AWS Lambda</li><li>Aurora Postgres</li><li>Cognito</li><li>Claude API</li></ul>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li><li class="w-ai"><section class="aip" aria-labelledby="ai-h">
+  <p class="eyebrow">Production AI · Froese Financial</p>
+  <h3 id="ai-h">A research agent that cites every claim.</h3>
+  <p>Before a sales call, it researches a company on the public web and returns a brief a rep can check line by line.</p>
+  <dl><div><dt>Sources</dt><dd>The API attaches a citation to every passage, and code drops any claim without one.</dd></div><div><dt>Structured output</dt><dd>A second call with no tools or internet turns the research into a fixed form, checked before it’s accepted.</dd></div><div><dt>Limits</dt><dd>Up to six turns and a capped number of searches per run, so a loop can’t run up a bill.</dd></div><div><dt>Cost</dt><dd>Every run records its searches and token cost, and the rep sees it.</dd></div><div><dt>Human review</dt><dd>It never writes to a record. A rep reads the brief and decides. Tests prove an unsourced claim can’t survive.</dd></div></dl>
+  <a class="tlink" href="#froese">How it’s built, in the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+</section></li>
+<li class="w-linkperks"><a class="ptile t-linkperks" href="#linkperks" style="--pc:#14b8a6" aria-labelledby="t-linkperks">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="card"><img src="img/linkperks-offers.jpg" width="660" height="660" alt="" loading="lazy" decoding="async"></div><div class="card"><img src="img/linkperks-map.jpg" width="421" height="415" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span class="st"><i class="sdot live" aria-hidden="true"></i>Live on iOS &amp; Android</span><span>Nov 2025–Jan 2026</span></span>
+    <h3 id="t-linkperks">LinkPerks</h3>
+    <p>An iOS and Android perks app for LinkWell Insurance Group, released Mar 2026.</p>
+    <ul class="pwin" role="list" aria-label="Outcomes"><li>Released on iOS and Android, Mar 2026</li><li>Every redemption on record</li></ul>
+    <ul class="pstk" role="list" aria-label="Stack"><li>React Native</li><li>TypeScript</li><li>React</li><li>Google Places</li></ul>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li class="w-alooma"><a class="ptile t-alooma" href="#alooma" style="--pc:#a8926a" aria-labelledby="t-alooma">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/alooma-app-creator.jpg" width="432" height="948" alt="" loading="lazy" decoding="async"></div><div class="phone"><img src="img/alooma-app-brand.jpg" width="432" height="948" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span class="st"><i class="sdot done" aria-hidden="true"></i>Completed</span><span>Jan 2026 · Nov 2026</span></span>
+    <h3 id="t-alooma">Alooma Network</h3>
+    <p>A creator marketplace on web and native: brands post, creators bid, agents match.</p>
+    <ul class="pwin" role="list" aria-label="Outcomes"><li>A contract test keeps web, app and API in step</li><li>Real-time chat with rollback on failure</li></ul>
+    <ul class="pstk" role="list" aria-label="Stack"><li>React Native</li><li>React</li><li>Node</li><li>Express</li><li>Socket.IO</li><li>Postgres</li></ul>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li class="w-fattuna"><a class="ptile t-fattuna" href="#fattuna" style="--pc:#2f6b52" aria-labelledby="t-fattuna">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/ft-app-step.jpg" width="660" height="1431" alt="" loading="lazy" decoding="async"></div><div class="phone"><img src="img/ft-app-home.jpg" width="660" height="1431" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span class="st"><i class="sdot done" aria-hidden="true"></i>Completed</span><span>Oct–Dec 2026</span></span>
+    <h3 id="t-fattuna">FatTuna</h3>
+    <p>Voice-guided how-to apps that each brand re-themes as its own, on a team of three.</p>
+    <ul class="pwin" role="list" aria-label="Outcomes"><li>90-frame redesign shipped in 10 days</li><li>No brand had to migrate</li></ul>
+    <ul class="pstk" role="list" aria-label="Stack"><li>React Native</li><li>TypeScript</li><li>Next.js</li><li>React Query</li><li>Zustand</li></ul>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li class="w-hotspot"><a class="ptile t-hotspot" href="#hotspot" style="--pc:#e8247a" aria-labelledby="t-hotspot">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/hs-content-crop.jpg" srcset="img/hs-content-crop-800.jpg 800w, img/hs-content-crop.jpg 1280w" sizes="(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px" width="1280" height="800" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span class="st"><i class="sdot done" aria-hidden="true"></i>Completed</span><span>Jul–Sep 2026</span></span>
+    <h3 id="t-hotspot">HotSpot</h3>
+    <p>A nightlife map app with chat, its admin, and AWS infrastructure defined in code.</p>
+    <ul class="pwin" role="list" aria-label="Outcomes"><li>Five CDK stacks: all infrastructure in code</li><li>One typed monorepo</li></ul>
+    <ul class="pstk" role="list" aria-label="Stack"><li>React Native</li><li>Express</li><li>Prisma</li><li>Postgres</li><li>AWS CDK</li></ul>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
+<li class="w-trainr"><a class="ptile t-trainr" href="#trainr" style="--pc:#2f6bff" aria-labelledby="t-trainr">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/trainr-app.jpg" width="660" height="1434" alt="" loading="lazy" decoding="async"></div><div class="card"><img src="img/trainr-app-plan.jpg" width="660" height="760" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span class="st"><i class="sdot pre" aria-hidden="true"></i>Pre-launch</span><span>Built Jul 2025 · hardened Aug 2026</span></span>
+    <h3 id="t-trainr">Trainr</h3>
+    <p>An AI personal trainer app I built in 2025, then audited and hardened in 2026.</p>
+    <ul class="pwin" role="list" aria-label="Outcomes"><li>Entitlements moved to the server</li><li>Receipts verified against Apple production</li></ul>
+    <ul class="pstk" role="list" aria-label="Stack"><li>React Native</li><li>Express</li><li>Postgres</li><li>OpenAI</li><li>StoreKit</li></ul>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li></ul>
+  </div>
+</section>
 <section id="how" class="paper sec" aria-labelledby="how-h">
   <div class="wrap">
     <p class="eyebrow">How I work</p>
     <h2 class="h2" id="how-h">The habits I bring to every team.</h2>
     <p class="sub">How I approach the work, whichever team I’m on.</p>
-    <ul class="how" role="list"><li><h3><span>Types and tests guard the boundaries</span></h3><p>I use TypeScript with shared interfaces, so a mismatch between the app and its API fails at compile time instead of in production. I write Jest and React Testing Library tests alongside the feature, aimed at the things that break quietly.</p></li><li><h3><span>Decisions in writing</span></h3><p>For anything bigger than a ticket I write a short design doc: the options, the trade-offs, what it costs to run and why I chose one. It keeps the team aligned and gives the next engineer the reasoning, not just the code.</p></li><li><h3><span>A safe path to production</span></h3><p>Every pull request is built and tested in CI, and nothing deploys until the tests pass. Deploys run with the least access they need, so shipping code can’t touch infrastructure, secrets or the database.</p></li><li><h3><span>A stronger team</span></h3><p>I mentor through code review, pairing and office hours, and I’ve interviewed and helped hire engineers. Good reviews teach as much as they catch, and I try to leave every team with clearer conventions than I found.</p></li><li><h3><span>Accessibility and languages from the start</span></h3><p>Custom controls get proper screen-reader roles, motion respects the system’s reduce-motion setting, and layouts work right-to-left. UI text never goes in hard-coded, so every screen can be translated.</p></li></ul>
+    <ul class="how" role="list"><li><h3><span>Typed, tested boundaries</span></h3><p>Shared TypeScript types and zod schemas make an app and its API disagree at compile time, not in production. Tests ship with the feature.</p></li><li><h3><span>Decisions in writing</span></h3><p>Anything bigger than a ticket gets a short design doc: the options, the trade-offs, the running cost and the choice.</p></li><li><h3><span>A safe path to production</span></h3><p>CI tests every pull request and nothing deploys until it passes. Infrastructure lives in code, and deploys get only the access they need.</p></li><li><h3><span>A stronger team</span></h3><p>I mentor through code review, pairing and office hours, have run 25+ technical interviews, and leave clearer conventions behind.</p></li><li><h3><span>Accessible by default</span></h3><p>Screen-reader roles on custom controls, reduced motion respected, right-to-left layouts, and no hard-coded UI text.</p></li></ul>
     <section class="agentic" aria-labelledby="ag-h">
-      <p class="eyebrow">Agentic coding</p>
-      <h3 class="t" id="ag-h">Agents write the code. I own the plan.</h3>
-      <p class="line">On my own builds, coding agents write most of the code. I write the plans, set the repo rules, and make the architecture and product calls.</p>
+      <p class="eyebrow">How I use AI</p>
+      <h3 class="t" id="ag-h">AI-Assisted Engineering.</h3>
+      <p class="line">AI tools make me faster. The engineering judgment stays with me: I write the plan and acceptance criteria, make the architecture calls, and every change passes automated tests and my review before it ships.</p>
       <div class="stripw"><span class="wire" aria-hidden="true"></span><span class="track" aria-hidden="true"><span class="tok"></span></span>
       <ol class="strip">
-        <li class="me" style="--d:0s"><span class="nm"><span class="g" aria-hidden="true"></span>Plan</span><span class="lane">Me</span><span class="art">scope + acceptance criteria</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Repo rules</span><span class="lane">Agent</span><span class="art">CLAUDE.md limits</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Agent run</span><span class="lane">Agent</span><span class="art">Claude Code writes the code</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Tests</span><span class="lane">CI</span><span class="art">GitHub Actions CI</span></li><li class="me" style="--d:1.6s"><span class="nm"><span class="g" aria-hidden="true"></span>Review</span><span class="lane">Me</span><span class="art">CODEOWNERS paths</span></li><li class="me" style="--d:2.3s"><span class="nm"><span class="g" aria-hidden="true"></span>Ship</span><span class="lane">Me</span><span class="art">a person deploys</span></li>
+        <li class="me" style="--d:0s"><span class="nm"><span class="g" aria-hidden="true"></span>Plan</span><span class="lane">Me</span><span class="art">scope + acceptance criteria</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Repo rules</span><span class="lane">AI</span><span class="art">CLAUDE.md guardrails</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Build</span><span class="lane">AI</span><span class="art">AI-assisted implementation</span></li><li class="bot"><span class="nm"><span class="g" aria-hidden="true"></span>Tests</span><span class="lane">CI</span><span class="art">GitHub Actions CI</span></li><li class="me" style="--d:1.6s"><span class="nm"><span class="g" aria-hidden="true"></span>Review</span><span class="lane">Me</span><span class="art">CODEOWNERS paths</span></li><li class="me" style="--d:2.3s"><span class="nm"><span class="g" aria-hidden="true"></span>Ship</span><span class="lane">Me</span><span class="art">a person deploys</span></li>
       </ol></div>
-      <p class="more">Every piece of work starts as a written plan: the scope, the files it touches, numbered acceptance criteria, and the decisions that stay with a person. Each repo has rules the agent works inside, including what it must never do without a human asking, like deploying, changing infrastructure or permissions, or weakening a security control. Tests run on every change, and anything touching infrastructure, CI or the database waits for my review before it merges.</p>
-      <p class="more">I also ship AI features to production, including a research agent that searches the public web over several bounded turns. It cites a source for every passage, a second call with no tools turns the research into a form, and code drops any claim without a source before a person sees it. Every run has hard limits on turns and searches, and its cost is recorded. The agent never writes to a record: a person reads its output and decides.</p>
+      <p class="more">Repo rules spell out what AI tools may never do without a person asking: deploy, change infrastructure or permissions, or weaken a security control. Anything touching infrastructure, CI or the database waits for my review before it merges.</p>
     </section>
-    <dl class="tk"><div><dt>Front end</dt><dd>TypeScript, JavaScript (ES6+), React, Next.js, Redux, Zustand, React Query (TanStack), React Hooks, Tailwind, Vite, HTML5, CSS3</dd></div><div><dt>Mobile</dt><dd>React Native (bare), Expo, iOS and Android, Reanimated, React Navigation, react-native-maps, in-app purchases, Swift, UIKit</dd></div><div><dt>Back end</dt><dd>Node.js, Express, REST APIs, GraphQL, Socket.IO, Postgres, Prisma, AWS (Lambda, CDK, CloudFormation, Cognito, App Runner), Docker, LLM APIs (tool use, structured output)</dd></div><div><dt>Quality &amp; delivery</dt><dd>Jest, React Testing Library, Vitest, Supertest, zod, CI/CD, GitHub Actions, Claude Code with plans, repo rules and review gates</dd></div><div><dt>Design &amp; accessibility</dt><dd>Figma handoff, component libraries, design systems, screen readers, Reduce Motion, right-to-left layouts</dd></div></dl>
-  </div>
-</section>
-<section id="projects" class="ink" aria-labelledby="pj-h">
-  <div class="wrap">
-    <p class="eyebrow">Projects</p>
-    <h2 class="h2" id="pj-h">Six products, owned <em>end to end.</em></h2>
-    <p class="sub">I built these in the evenings and at weekends, outside my day job. Dates show when I was building. They’re ordered by real use, starting with Froese and LinkPerks, which are in clients’ hands today.</p>
-    
-    <ul class="wall" role="list">
-<li><a class="ptile t-froese" href="#froese" style="--pc:#1d5fc4" aria-labelledby="t-froese">
-  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/fr-dashboard-band.jpg" srcset="img/fr-dashboard-band-800.jpg 800w, img/fr-dashboard-band.jpg 1600w" sizes="(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px" width="1600" height="600" alt="" loading="lazy" decoding="async"></div></div></div></div>
-  <div class="ptxt">
-    <span class="pmeta"><span>Aug–Dec 2026</span><span>React · Node · AWS</span><span class="st live">In production</span></span>
-    <h3 id="t-froese">Froese Financial</h3>
-    <p>A benefits CRM that turns insurer quotes into proposals; database and files in Canada.</p>
-  </div>
-  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-</a></li>
-<li><a class="ptile t-linkperks" href="#linkperks" style="--pc:#14b8a6" aria-labelledby="t-linkperks">
-  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="card"><img src="img/linkperks-offers.jpg" width="660" height="660" alt="" loading="lazy" decoding="async"></div><div class="card"><img src="img/linkperks-map.jpg" width="421" height="415" alt="" loading="lazy" decoding="async"></div></div></div></div>
-  <div class="ptxt">
-    <span class="pmeta"><span>Nov 2025–Jan 2026</span><span>React Native · React</span><span class="st rel">Released Mar 2026</span></span>
-    <h3 id="t-linkperks">LinkPerks</h3>
-    <p>An iOS and Android perks app for LinkWell Insurance Group, released Mar 2026.</p>
-  </div>
-  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-</a></li>
-<li><a class="ptile t-alooma" href="#alooma" style="--pc:#a8926a" aria-labelledby="t-alooma">
-  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/alooma-app-creator.jpg" width="432" height="948" alt="" loading="lazy" decoding="async"></div><div class="phone"><img src="img/alooma-app-brand.jpg" width="432" height="948" alt="" loading="lazy" decoding="async"></div></div></div></div>
-  <div class="ptxt">
-    <span class="pmeta"><span>Jan 2026 · Nov 2026</span><span>React · React Native · Node</span></span>
-    <h3 id="t-alooma">Alooma Network</h3>
-    <p>A creator marketplace on web and native: brands post, creators bid, agents match.</p>
-  </div>
-  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-</a></li>
-<li><a class="ptile t-fattuna" href="#fattuna" style="--pc:#2f6b52" aria-labelledby="t-fattuna">
-  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/ft-app-step.jpg" width="660" height="1431" alt="" loading="lazy" decoding="async"></div><div class="phone"><img src="img/ft-app-home.jpg" width="660" height="1431" alt="" loading="lazy" decoding="async"></div></div></div></div>
-  <div class="ptxt">
-    <span class="pmeta"><span>Oct–Dec 2026</span><span>React Native · Next.js · Design systems</span></span>
-    <h3 id="t-fattuna">FatTuna</h3>
-    <p>Voice-guided how-to apps that each brand re-themes as its own, on a team of three.</p>
-  </div>
-  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-</a></li>
-<li><a class="ptile t-hotspot" href="#hotspot" style="--pc:#e8247a" aria-labelledby="t-hotspot">
-  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="frame"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/hs-content-crop.jpg" srcset="img/hs-content-crop-800.jpg 800w, img/hs-content-crop.jpg 1280w" sizes="(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px" width="1280" height="800" alt="" loading="lazy" decoding="async"></div></div></div></div>
-  <div class="ptxt">
-    <span class="pmeta"><span>Jul–Sep 2026</span><span>React Native · React · AWS</span></span>
-    <h3 id="t-hotspot">HotSpot</h3>
-    <p>A nightlife map app with chat, its admin, and AWS infrastructure defined in code.</p>
-  </div>
-  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-</a></li>
-<li><a class="ptile t-trainr" href="#trainr" style="--pc:#2f6bff" aria-labelledby="t-trainr">
-  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/trainr-app.jpg" width="660" height="1434" alt="" loading="lazy" decoding="async"></div><div class="card"><img src="img/trainr-app-plan.jpg" width="660" height="760" alt="" loading="lazy" decoding="async"></div></div></div></div>
-  <div class="ptxt">
-    <span class="pmeta"><span>Built Jul 2025 · hardened Aug 2026</span><span>React Native · Node · AI</span><span class="st pre">Pre-launch</span></span>
-    <h3 id="t-trainr">Trainr</h3>
-    <p>An AI personal trainer app I built in 2025, then audited and hardened in 2026.</p>
-  </div>
-  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-</a></li></ul>
+    <dl class="tk"><div><dt>Back end &amp; APIs</dt><dd>Node.js, Express, REST, GraphQL, Socket.IO, Prisma, zod</dd></div><div><dt>Cloud &amp; data</dt><dd>AWS (Lambda, API Gateway, Aurora Postgres, S3, SES, App Runner, CloudFront, CDK, CloudFormation), Postgres, Docker</dd></div><div><dt>Auth &amp; security</dt><dd>Cognito, JWT authorizers, MFA, RDS IAM auth, least-privilege deploys, server-side entitlements</dd></div><div><dt>CI/CD &amp; quality</dt><dd>GitHub Actions, CI/CD pipelines, Jest, React Testing Library, Vitest, Supertest</dd></div><div><dt>Front end &amp; mobile</dt><dd>TypeScript, React, Next.js, React Native (bare), Expo, Swift, UIKit, Redux, Zustand, React Query, Tailwind</dd></div><div><dt>AI</dt><dd>Claude API (tool use, web search, citations), OpenAI, structured output, Claude Code</dd></div></dl>
   </div>
 </section>
 <section class="ink" id="contact" aria-labelledby="ct-h">
   <div class="wrap">
     <p class="eyebrow">Contact</p>
     <h2 id="ct-h" class="h2">Hiring for a <em>Staff</em> or senior engineer?</h2>
-    <p class="sub">I’m open to Staff roles, full-time or contract, remote, and TN‑eligible for US roles. I’m in Winnipeg, on Central&nbsp;Time.</p>
+    <p class="sub">I’m open to Senior and Staff engineering roles, remote or with relocation, in Canada and the US (TN‑eligible). I’m in Winnipeg, on Central&nbsp;Time.</p>
     <a class="mail" href="mailto:joe@sworyk.com">joe<span class="at">@</span>sworyk.com</a>
     <div class="acts"><button class="btn" type="button" data-copy><span class="flip"><span>Copy email</span><span aria-hidden="true">✓ Copied</span></span></button><a class="btn" href="joseph-sworyk-resume.pdf" data-resume download="Joseph-Sworyk-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Resume (PDF)</a><a class="btn icon" href="https://www.linkedin.com/in/joseph-sworyk-860546123" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.06c.53-1 1.83-2.06 3.77-2.06C20.6 8.64 21 11.2 21 14.5V21h-4v-5.8c0-1.38-.03-3.16-1.93-3.16-1.93 0-2.22 1.5-2.22 3.06V21H9z"/></svg></a></div>
-    <p class="walk">Email me and I’ll walk you through the code behind any project here, the decisions in it, and how I plan the work that coding agents build.</p>
+    <p class="walk">Email me and I’ll walk you through the code behind any project here, the decisions in it, and how I use AI tools with tests and review as the gate.</p>
   </div>
 </section>
 <!-- /prerender:home -->
@@ -1030,15 +1098,19 @@ const PROFILE = {
   level: 'Senior',                 // resume title "Senior Full Stack Engineer"; '' drops it
   years: '9+',                     // resume summary
   city: 'Winnipeg',
-  status: 'End-to-end ownership · 0→1 · Web, iOS and Android',   // copy-r4 3.1: the keyword strip
+  status: 'Full stack · AWS · Technical leadership · End-to-end ownership',   // the keyword strip
   email: 'joe@sworyk.com',
   linkedin: 'https://www.linkedin.com/in/joseph-sworyk-860546123',
-  availability: 'Open to Staff roles · Full-time or contract · Remote · TN‑eligible for US roles',  // Joe, 2026-12-19. Empty = not rendered.
+  availability: 'Open to Senior & Staff Engineering roles · Remote or relocation · Canada & US · TN‑eligible',  // Joe, 2026-12-25. Empty = not rendered.
 };
 const FREELANCE_CONTEXT = '';    // Joe's own sentence on how the project work fits around his day job. Empty = not rendered.
 /* Engagement type per project (case pages only). 'free' = Freelance, 'side' = Side project. */
 const ENGAGEMENT = { fattuna: 'free', froese: 'free', alooma: 'free', linkperks: 'free', trainr: 'free', hotspot: 'free' };
 const TAG_LABEL = { free: 'Freelance', side: 'Side project' };
+/* Project status, shown on every tile and case page. Joe: flip any of these. 'maint' = live and I still ship to it. */
+const STATUS = { froese: 'maint', linkperks: 'live', alooma: 'done', fattuna: 'done', hotspot: 'done', trainr: 'pre' };
+const STATUS_LABEL = { maint: 'Live · maintained', live: 'Live on iOS & Android', done: 'Completed', pre: 'Pre-launch' };
+const LEGEND = [['maint', 'Live · maintained'], ['live', 'Live, released'], ['done', 'Completed'], ['pre', 'Pre-launch']];
 const DEFAULT_BRAND = '#f97316';
 const DEFAULT_ACCENT = '#B83A14';
 
@@ -1167,7 +1239,7 @@ const tag = id => { const type = ENGAGEMENT[id]; return html`<span class="tag ${
 const PROOF = [
   ['9+', 'years', 'building web and mobile apps with React, React Native and TypeScript.', '2016 – today'],
   ['6', 'companies', 'from early-stage, 0→1 startups to Amazon, a national newspaper and an ordering platform for thousands of coffee shops.', 'Startup · Enterprise · Media'],
-  ['Full stack', 'end-to-end ownership', 'from React and React Native front ends to Node APIs, Postgres and AWS, and from the first plan to production.', 'React · React Native · Node · AWS'],
+  ['Full stack', 'end-to-end ownership', 'from React and React Native front ends to Node APIs, Postgres, auth and AWS infrastructure, through CI/CD to production.', 'React · Node · Postgres · AWS'],
 ];
 const RECORD = [['Craver Solutions', '2026–'], ['Amazon', '2020–25'], ['Toronto Star', '2018–20']];
 
@@ -1180,42 +1252,48 @@ const JOBS = [
   { when: 'Jul 2025 – Dec 2025', role: 'Contract Swift Engineer', org: 'Arena Physica', city: 'New York City',
     one: 'Integrated the full backend API into Atlas, an AR modelling app for iOS, in six weeks, two weeks ahead of schedule, enabling a critical Mercedes-Benz product demo. Also built its native iOS interface in Swift.',
     more: [] },
-  { when: 'Mar 2020 – Jul 2025', role: 'Front-End Engineer II', org: 'Amazon', city: 'Remote', full: true,
-    one: 'Led the shared component library every Finance Operations Excellence product team adopted, founded the org’s Front-End Guild, and built internal financial planning apps in React Native for hundreds of employees.',
-    more: ['Built the library with the org’s design lead', 'Migrated legacy JavaScript modules to TypeScript, with shared interfaces checked at compile time across app boundaries', 'Ran recurring technical office hours through the Front-End Guild', 'Mentored three engineers and conducted 25+ technical interviews'] },
+  { when: 'Mar 2020 – Jul 2025', role: 'Front-End Engineer II', org: 'Amazon', city: 'Remote', full: true, feat: true,
+    one: 'Built internal financial planning apps in React Native and JavaScript for hundreds of employees in Finance Operations Excellence, and drove the org’s shared front-end practice.',
+    wins: [
+      ['Self-service testing environments', 'On my own initiative, replaced the org’s shared beta environment with isolated environments for each team and one-click provisioning, which cut deployment conflicts and admin overhead across the organization.'],
+      ['A shared component library', 'Led it with the org’s design lead, and every Finance Operations Excellence product team adopted it. Standard, reusable components cut development time and UI defects.'],
+      ['The Front-End Guild', 'Founded and led it, with recurring technical office hours for engineers across product teams.'],
+    ],
+    more: ['Migrated legacy JavaScript modules to TypeScript, with shared interfaces checked at compile time across app boundaries', 'Mentored three engineers and conducted 25+ technical interviews'] },
   { when: 'Jun 2018 – Mar 2020', role: 'Senior Fullstack Engineer', org: 'Toronto Star', city: 'Toronto',
     one: 'Raised the flagship React Native news app, read by hundreds of thousands, to 99.67% crash-free sessions by strengthening its service integrations and review practices.',
     more: ['Integrated the backend content services that deliver articles to the app', 'Built the article discovery, reading and navigation interfaces'] },
-  { when: 'Feb 2017 – Dec 2017', role: 'Lead Frontend Engineer', org: 'Perfect Presence', city: 'Remote',
+  { when: 'Feb 2017 – Dec 2017', role: 'Lead Frontend Engineer', org: 'Perfect Presence', city: 'Remote', early: true,
     one: 'Led React Native development from design through implementation, and built its reusable components and conventions.', more: [] },
-  { when: 'Jul 2016 – Feb 2017', role: 'Frontend Engineering Lead', org: 'Scrawlr', city: 'Vancouver',
+  { when: 'Jul 2016 – Feb 2017', role: 'Frontend Engineering Lead', org: 'Scrawlr', city: 'Vancouver', early: true,
     one: 'Led React front-end development, and put its coding standards and code review practice in place.', more: [] },
 ];
 const EDUCATION = { when: '2011 – 2016', what: 'Computer Science', where: 'University of Winnipeg' };
 
 /* [title, body] */
 const HOW = [
-  ['Types and tests guard the boundaries', 'I use TypeScript with shared interfaces, so a mismatch between the app and its API fails at compile time instead of in production. I write Jest and React Testing Library tests alongside the feature, aimed at the things that break quietly.'],
-  ['Decisions in writing', 'For anything bigger than a ticket I write a short design doc: the options, the trade-offs, what it costs to run and why I chose one. It keeps the team aligned and gives the next engineer the reasoning, not just the code.'],
-  ['A safe path to production', 'Every pull request is built and tested in CI, and nothing deploys until the tests pass. Deploys run with the least access they need, so shipping code can’t touch infrastructure, secrets or the database.'],
-  ['A stronger team', 'I mentor through code review, pairing and office hours, and I’ve interviewed and helped hire engineers. Good reviews teach as much as they catch, and I try to leave every team with clearer conventions than I found.'],
-  ['Accessibility and languages from the start', 'Custom controls get proper screen-reader roles, motion respects the system’s reduce-motion setting, and layouts work right-to-left. UI text never goes in hard-coded, so every screen can be translated.'],
+  ['Typed, tested boundaries', 'Shared TypeScript types and zod schemas make an app and its API disagree at compile time, not in production. Tests ship with the feature.'],
+  ['Decisions in writing', 'Anything bigger than a ticket gets a short design doc: the options, the trade-offs, the running cost and the choice.'],
+  ['A safe path to production', 'CI tests every pull request and nothing deploys until it passes. Infrastructure lives in code, and deploys get only the access they need.'],
+  ['A stronger team', 'I mentor through code review, pairing and office hours, have run 25+ technical interviews, and leave clearer conventions behind.'],
+  ['Accessible by default', 'Screen-reader roles on custom controls, reduced motion respected, right-to-left layouts, and no hard-coded UI text.'],
 ];
 /* The agentic process strip: [step, lane ('me' | 'bot'), tag, artefact]. Every artefact traces to a repo file. */
 const PROCESS = [
   ['Plan', 'me', 'Me', 'scope + acceptance criteria'],
-  ['Repo rules', 'bot', 'Agent', 'CLAUDE.md limits'],
-  ['Agent run', 'bot', 'Agent', 'Claude Code writes the code'],
+  ['Repo rules', 'bot', 'AI', 'CLAUDE.md guardrails'],
+  ['Build', 'bot', 'AI', 'AI-assisted implementation'],
   ['Tests', 'bot', 'CI', 'GitHub Actions CI'],
   ['Review', 'me', 'Me', 'CODEOWNERS paths'],
   ['Ship', 'me', 'Me', 'a person deploys'],
 ];
 const TOOLKIT = [
-  ['Front end', 'TypeScript, JavaScript (ES6+), React, Next.js, Redux, Zustand, React Query (TanStack), React Hooks, Tailwind, Vite, HTML5, CSS3'],
-  ['Mobile', 'React Native (bare), Expo, iOS and Android, Reanimated, React Navigation, react-native-maps, in-app purchases, Swift, UIKit'],
-  ['Back end', 'Node.js, Express, REST APIs, GraphQL, Socket.IO, Postgres, Prisma, AWS (Lambda, CDK, CloudFormation, Cognito, App Runner), Docker, LLM APIs (tool use, structured output)'],
-  ['Quality & delivery', 'Jest, React Testing Library, Vitest, Supertest, zod, CI/CD, GitHub Actions, Claude Code with plans, repo rules and review gates'],
-  ['Design & accessibility', 'Figma handoff, component libraries, design systems, screen readers, Reduce Motion, right-to-left layouts'],
+  ['Back end & APIs', 'Node.js, Express, REST, GraphQL, Socket.IO, Prisma, zod'],
+  ['Cloud & data', 'AWS (Lambda, API Gateway, Aurora Postgres, S3, SES, App Runner, CloudFront, CDK, CloudFormation), Postgres, Docker'],
+  ['Auth & security', 'Cognito, JWT authorizers, MFA, RDS IAM auth, least-privilege deploys, server-side entitlements'],
+  ['CI/CD & quality', 'GitHub Actions, CI/CD pipelines, Jest, React Testing Library, Vitest, Supertest'],
+  ['Front end & mobile', 'TypeScript, React, Next.js, React Native (bare), Expo, Swift, UIKit, Redux, Zustand, React Query, Tailwind'],
+  ['AI', 'Claude API (tool use, web search, citations), OpenAI, structured output, Claude Code'],
 ];
 
 /* Projects, in wall order. `home` is the tile line (90 characters or fewer).
@@ -1223,20 +1301,22 @@ const TOOLKIT = [
    `interlude` the full-bleed screen between decisions and the build notes. */
 const PROJECTS = [
   {
-    id: 'froese', name: 'Froese Financial', pc: '#1d5fc4', when: 'Aug–Dec 2026', tileStatus: ['In production', 'live'],
-    stackLine: 'React · Node · AWS',
-    one: 'A CRM and public site for a Canadian employee-benefits firm, taken 0→1 alone, with its database and files hosted in Canada (AWS ca-central-1). Its AI turns insurer quotes into proposals, and a research agent reads up on a company before a call.',
-    home: 'A benefits CRM that turns insurer quotes into proposals; database and files in Canada.',
+    id: 'froese', name: 'Froese Financial', pc: '#1d5fc4', when: 'Aug–Dec 2026',
+    stackLine: 'React · Node · AWS · Claude API',
+    tileStack: ['React', 'Node', 'AWS Lambda', 'Aurora Postgres', 'Cognito', 'Claude API'],
+    tileWins: ['Live 6 days after the first commit', 'Auth rejections 5.1 s → 0.1 s', 'Under $30 a month to run (est.)'],
+    one: 'A CRM and public site for a Canadian employee-benefits firm, which I took 0→1 as the only engineer. It runs on AWS in Canada with mandatory MFA and no stored database password. AI turns insurer quotes into proposals, and a research agent cites a source for every claim.',
+    home: 'A benefits CRM on AWS in Canada, with AI-read proposals and a cited research agent.',
     role: 'Sole engineer', team: '1', engagement: 'Freelance',
     site: { label: 'Client site', href: 'https://froesefinancial.ca', text: 'froesefinancial.ca' },
     tile: [['frame', 'fr-dashboard-band.jpg']],
     outcomes: [['Live six days after the first commit', 'the CRM at crm.froesefinancial.ca (staff-only) went to production on Aug 25 2026, in AWS ca-central-1, with mandatory MFA and no stored database password. I kept shipping to it through Dec.'], ['Rejections in 0.1 s, not 5.1 s', 'after I moved sign-in token checks to API Gateway’s JWT authorizer, outside the private network.'], ['Under $30 a month to run', 'by estimate, because the Lambda has no NAT gateway: email leaves through a $7 SES endpoint instead of $32 of NAT.']],
     challenge: ['Froese Financial builds health, dental and retirement plans for employers across Canada. They needed a new public site and a CRM to run the business: leads, calls, proposals, renewals, files and client email.', 'The data is sensitive, and “our CRM is in Virginia” is a hard answer to give a benefits client. I scoped and built it all as the only engineer, in one monorepo, with a shared brand package and a shared domain model so the browser and the API agree on every rule.'],
-    built: [['Proposal generator', 'Drop up to eight files from an insurer (PDF, image or spreadsheet) onto a lead. You get an editable proposal you can reorder and reword, then print as a branded PDF.'], ['Advisor workspace', 'A dashboard of what needs chasing, lead pages with call logs and notes, a dialler, a leaderboard and renewal reviews.'], ['Files and client uploads', 'Nested folders with drag and drop, plus secure links clients use to upload documents.'], ['Company research agent', 'Before a call, a rep can have an agent search the public web about a company. It comes back with a cited brief: company size, recent changes and the people to talk to, each linked to the page it came from.'], ['Privacy built in', 'Database and files in Canada, mandatory MFA, hashed upload links that lock after six failed attempts, and audited changes to client records.']],
+    built: [['Company research agent', 'Before a call, a rep can have an agent search the public web about a company. It comes back with a cited brief: company size, recent changes and the people to talk to, each linked to the page it came from.'], ['Proposal generator', 'Drop up to eight files from an insurer (PDF, image or spreadsheet) onto a lead. You get an editable proposal you can reorder and reword, then print as a branded PDF.'], ['Privacy and security built in', 'Database and files in Canada, mandatory MFA, no stored database password, hashed upload links that lock after six failed attempts, and audited changes to client records.'], ['Advisor workspace', 'A dashboard of what needs chasing, lead pages with call logs and notes, a dialler, a leaderboard and renewal reviews.'], ['Files and client uploads', 'Nested folders with drag and drop, plus secure links clients use to upload documents.']],
     decisions: [
       { title: 'Canada over convenience.', context: 'Client records had to be hosted in Canada.', options: 'Use Aurora’s Data API, which keeps the Lambda outside a VPC, or put the Lambda in a VPC.', choice: 'A VPC Lambda with RDS IAM authentication. The Data API isn’t offered for Aurora PostgreSQL in ca-central-1. The Lambda signs a 15-minute token, so no password exists anywhere.', cost: 'A single-AZ SES endpoint (about $7 a month) replaces a NAT gateway (about $32), so client email depends on one availability zone. I traced a 5-second hang on every signed-in call to that trade-off: with no NAT, the Lambda couldn’t fetch Cognito’s signing keys. I moved token checks to API Gateway’s JWT authorizer.', result: 'Rejections now return in 0.1 s instead of 5.1 s.' },
-      { title: 'The model reads; code does math.', context: 'Every insurer sends quotes in its own layout, and the result is a proposal a prospect reads and judges the firm by.', options: 'Ask the model for JSON in the prompt, or force a tool call against a schema.', choice: 'A forced tool call with simple schemas. Claude reads the files in fixed passes: an overview finds every priced plan, then the design, employee and rate reads run against that list. Every answer is validated before it’s stored, and totals and savings are computed in plain, tested code.', cost: 'More calls per proposal. Even forced tool calls came back malformed about one time in three on one schema, and temperature 0 made it worse, so a failed answer is retried, never rendered.', result: 'A bad read can’t become an empty PDF in front of a prospect, and a draft can be rebuilt from the stored reads without paying to read the files again.' },
       { title: 'The agent researches; code decides what’s true.', context: 'Reps wanted to know a company before calling it. A model with web search will happily fill a form with things no page said.', options: 'One call that searches and fills the form at once, or split the research from the form.', choice: 'Two calls. The first is an agent with web search that writes prose over up to six turns, with capped searches, and the API attaches a citation to each passage. The second has no tools and no internet and turns that prose into the form. Then plain code drops every claim, person and change that has no web source. The agent never writes to the company record; a rep reads the brief and decides.', cost: 'Two calls and more tokens per run. Each run records its searches and token cost, so a rep sees what it cost. The first real run dropped every finding, because the second call was shown prose without its sources; citations are now written into the prose beside the sentence they support.', result: 'Briefs a rep can check line by line, and a loop that can’t run up a bill overnight. Tests cover the rules: an unsourced claim does not survive, a degraded answer is refused, and the prompt won’t guess contact details.' },
+      { title: 'The model reads; code does math.', context: 'Every insurer sends quotes in its own layout, and the result is a proposal a prospect reads and judges the firm by.', options: 'Ask the model for JSON in the prompt, or force a tool call against a schema.', choice: 'A forced tool call with simple schemas. Claude reads the files in fixed passes: an overview finds every priced plan, then the design, employee and rate reads run against that list. Every answer is validated before it’s stored, and totals and savings are computed in plain, tested code.', cost: 'More calls per proposal. Even forced tool calls came back malformed about one time in three on one schema, and temperature 0 made it worse, so a failed answer is retried, never rendered.', result: 'A bad read can’t become an empty PDF in front of a prospect, and a draft can be rebuilt from the stored reads without paying to read the files again.' },
       { title: 'One template for preview and print.', choice: 'One pure function turns a proposal draft into HTML. The same HTML drives the live preview and the PDF, printed by headless Chromium with JavaScript off and network requests limited.', cost: 'A Chromium layer in the Lambda.' },
     ],
     details: ['One brand package generates the Tailwind theme, fonts, favicons and manifest for both apps.', 'Forms render from a shared zod domain model, and the API validates against the stored definition, not the client’s copy.', 'Proposal pages can be reordered and switched off from one list before printing.', 'Phone search puts numbers that start with the typed digits first.', 'Renewal reviews print in the same design and brand font as proposals.', 'Every model call goes through one client that forces a tool call, checks the answer before accepting it, and retries rate limits, overloads and server errors, never a bad request.', 'Model output is stripped of markup before it reaches the CRM, whatever page it read on the way.'],
@@ -1249,6 +1329,8 @@ const PROJECTS = [
   {
     id: 'alooma', name: 'Alooma Network', pc: '#a8926a', when: 'Jan 2026 · Nov 2026',
     stackLine: 'React · React Native · Node', client: 'Alooma Media Group',
+    tileStack: ['React Native', 'React', 'Node', 'Express', 'Socket.IO', 'Postgres'],
+    tileWins: ['A contract test keeps web, app and API in step', 'Real-time chat with rollback on failure'],
     one: 'A network where brands post campaigns, creators bid on them and talent agents make the matches, on the web and in a native app.',
     home: 'A creator marketplace on web and native: brands post, creators bid, agents match.',
     role: 'Sole engineer', team: '1', engagement: 'Freelance',
@@ -1269,6 +1351,8 @@ const PROJECTS = [
   {
     id: 'fattuna', name: 'FatTuna', pc: '#2f6b52', when: 'Oct–Dec 2026',
     stackLine: 'React Native · Next.js · Design systems',
+    tileStack: ['React Native', 'TypeScript', 'Next.js', 'React Query', 'Zustand'],
+    tileWins: ['90-frame redesign shipped in 10 days', 'No brand had to migrate'],
     one: 'White-label, voice-guided how-to apps. One codebase that each brand re-themes as its own app and website.',
     home: 'Voice-guided how-to apps that each brand re-themes as its own, on a team of three.',
     role: 'Mobile, admin and theming', team: '3 engineers', engagement: 'Freelance',
@@ -1292,11 +1376,13 @@ const PROJECTS = [
   {
     id: 'hotspot', name: 'HotSpot', pc: '#e8247a', when: 'Jul–Sep 2026',
     stackLine: 'React Native · React · AWS',
+    tileStack: ['React Native', 'Express', 'Prisma', 'Postgres', 'AWS CDK'],
+    tileWins: ['Five CDK stacks: all infrastructure in code', 'One typed monorepo'],
     one: 'Nightlife discovery: a live venue map, posts and chat, plus an admin for venues and moderation.',
     home: 'A nightlife map app with chat, its admin, and AWS infrastructure defined in code.',
     role: 'Sole engineer', team: '1', engagement: 'Freelance',
     tile: [['frame', 'hs-content-crop.jpg']],
-    outcomes: [],
+    outcomes: [['Infrastructure in code', 'five CDK stacks define the VPC, the private Postgres database, the App Runner API and CloudFront for media and the admin.'], ['One typed monorepo', 'the app, API and admin share TypeScript contracts, down to socket event names, so they can’t drift.']],
     challenge: ['HotSpot answers one question: where should we go tonight? Venues sit on a map with their crowd, posts and chat, so people can see the night before they commit to it.', 'I designed and built the whole product, then deployed it to AWS from code: a React Native app, an Express API, a React admin and five CDK stacks, all in one typed monorepo.'],
     built: [['Live venue map', 'Venues on a map, each with its own page and chat room, and a filter sheet.'], ['Social layer', 'Posts, comments, follows, direct messages and a leaderboard.'], ['Admin console', 'A venue editor with specials and photos, venue requests, users and roles, and content moderation.'], ['Cloud', 'A VPC with a private Postgres database, App Runner for the API, and CloudFront for media and the admin.']],
     decisions: [
@@ -1311,8 +1397,10 @@ const PROJECTS = [
     galleryNote: 'Admin screens use the seeded demo venues and users.',
   },
   {
-    id: 'linkperks', name: 'LinkPerks', pc: '#14b8a6', when: 'Built Nov 2025–Jan 2026 · released Mar 2026', homeWhen: 'Nov 2025–Jan 2026', tileStatus: ['Released Mar 2026', 'rel'],
+    id: 'linkperks', name: 'LinkPerks', pc: '#14b8a6', when: 'Built Nov 2025–Jan 2026 · released Mar 2026', homeWhen: 'Nov 2025–Jan 2026',
     stackLine: 'React Native · React', client: 'LinkWell Insurance Group',
+    tileStack: ['React Native', 'TypeScript', 'React', 'Google Places'],
+    tileWins: ['Released on iOS and Android, Mar 2026', 'Every redemption on record'],
     one: 'Employee perks from LinkWell Insurance Group: find offers from partner businesses nearby and redeem them in store.',
     home: 'An iOS and Android perks app for LinkWell Insurance Group, released Mar 2026.',
     role: 'Sole engineer', team: '1', engagement: 'Freelance',
@@ -1330,8 +1418,10 @@ const PROJECTS = [
     gallery: [],
   },
   {
-    id: 'trainr', name: 'Trainr', pc: '#2f6bff', when: 'Built Jul 2025 · hardened Aug 2026', tileStatus: ['Pre-launch', 'pre'],
-    stackLine: 'React Native · Node · AI', status: 'Pre-launch',
+    id: 'trainr', name: 'Trainr', pc: '#2f6bff', when: 'Built Jul 2025 · hardened Aug 2026',
+    stackLine: 'React Native · Node · AI',
+    tileStack: ['React Native', 'Express', 'Postgres', 'OpenAI', 'StoreKit'],
+    tileWins: ['Entitlements moved to the server', 'Receipts verified against Apple production'],
     one: 'An AI personal trainer and nutrition coach whose plans change after each weekly check-in.',
     home: 'An AI personal trainer app I built in 2025, then audited and hardened in 2026.',
     role: 'Sole engineer', team: '1', engagement: 'Freelance',
@@ -1367,7 +1457,7 @@ const renderHeader = () => html`
     <a class="brand" href="#" aria-label="${PROFILE.name}, home"><span class="mark" aria-hidden="true"><svg viewBox="7 5 50 50" focusable="false"><defs><linearGradient id="mk-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="mk-a"/><stop offset="1" class="mk-b"/></linearGradient><filter id="mk-glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter></defs><path class="mk-l3" d="M14 31.5 L32 40.5 L50 31.5"/><path class="mk-l2" d="M14 22.5 L32 31.5 L50 22.5"/><path class="mk-halo" d="M32 13 L50 22 L32 31 L14 22 Z" filter="url(#mk-glow)"/><path d="M32 13 L50 22 L32 31 L14 22 Z" fill="url(#mk-top)"/></svg></span><span class="bn">${PROFILE.name}<small>Full‑stack engineer</small></span></a>
     <div class="crumb"><a href="#projects">${ICON_BACK}All projects</a><span class="mono" id="crumbName"></span></div>
     <nav class="nl" aria-label="Main">
-      <a href="#experience">Experience</a><a href="#how">How I work</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#how">How I work</a><a href="#contact">Contact</a>
     </nav>
     <div class="nav-cta"><a class="btn pri" href="mailto:${PROFILE.email}">Email</a></div>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><span></span></button>
@@ -1375,8 +1465,8 @@ const renderHeader = () => html`
   <nav class="sheet" id="sheet" aria-label="Menu" hidden>
     <ul>
       <li><a class="row" href="#experience">Experience <span class="mono">01</span></a></li>
-      <li><a class="row" href="#how">How I work <span class="mono">02</span></a></li>
-      <li><a class="row" href="#projects">Projects <span class="mono">03</span></a></li>
+      <li><a class="row" href="#projects">Projects <span class="mono">02</span></a></li>
+      <li><a class="row" href="#how">How I work <span class="mono">03</span></a></li>
       <li><a class="row" href="#contact">Contact <span class="mono">04</span></a></li>
     </ul>
     <div class="acts"><a class="btn pri" href="mailto:${PROFILE.email}">Email me</a><a class="btn" href="${PROFILE.linkedin}" rel="noopener">LinkedIn</a></div>
@@ -1433,7 +1523,7 @@ const renderLive = () => {
       </details>
       <p class="sr" role="status" aria-live="polite" id="demoStatus"></p>
     </div>
-    <p class="cap">A small rebuild of the brand theming I built for a white-label app, not the shipped code. Pick a colour.</p>
+    <p class="cap"><b>Live demo: white-label theming.</b> Every brand needs the app in its own colours without failing contrast. Pick any colour and the engine builds a light and dark theme that passes WCAG AA. A small rebuild of a system I shipped.</p>
   </div>`;
 };
 
@@ -1446,7 +1536,7 @@ const renderHero = () => html`
         ${PROFILE.availability ? html`<p class="avail"><i aria-hidden="true"></i><span>${PROFILE.availability}</span></p>` : ''}
         <p class="status mono">${PROFILE.status}</p>
         <h1 id="hero-h">${roleTitle()}. <em>Five years at Amazon, Staff&nbsp;today.</em></h1>
-        <p class="lede">I’m ${PROFILE.name}. For ${PROFILE.years} years I’ve built web and mobile apps that hundreds of thousands of people use. I spent five of those years at Amazon, building internal finance apps for hundreds of employees. There I led the <b>component library every product team in my org adopted</b>, and founded the org’s <b>Front-End Guild</b>. Today I’m a Staff engineer at Craver Solutions. I like end-to-end ownership: on my own builds I take products 0→1, from the first plan to production, with coding agents writing most of the code while I write the plans and set the gates.</p>
+        <p class="lede">I’m ${PROFILE.name}, a full-stack engineer with ${PROFILE.years} years building web and mobile products that hundreds of thousands of people use. At Amazon I led the <b>component library every product team in my org adopted</b>, built <b>self-service testing environments</b> to replace a shared beta, and founded the <b>Front-End Guild</b>. Today I’m a Staff engineer at Craver, leading its architecture modernization and CI/CD. I own products end to end, from React and React Native to Node, Postgres and AWS.</p>
         <div class="cta">
           <a class="btn pri" href="mailto:${PROFILE.email}">Email me</a>
           <a class="btn" href="#projects">See projects</a>
@@ -1462,13 +1552,15 @@ const renderHero = () => html`
 </section>`;
 
 const renderJob = (job, i) => html`
-<li class="${[job.current ? 'current' : '', job.full ? 'full' : ''].filter(Boolean).join(' ')}">
+<li class="${[job.current ? 'current' : '', job.full ? 'full' : '', job.feat ? 'feat' : '', job.early ? 'early' : ''].filter(Boolean).join(' ')}">
   <span class="when mono">${job.when}</span><span class="node" aria-hidden="true"></span>
   <div class="body">
+    ${job.feat ? html`<span class="flag">Five years · Finance Operations Excellence</span>` : ''}
     <h3>${job.role}</h3>
     <p class="org"><b>${job.org}</b><span>${job.city}</span></p>
     ${job.about ? html`<p class="about">${job.about}</p>` : ''}
     <p class="one">${job.one}</p>
+    ${job.wins ? html`<ul class="wins" role="list">${job.wins.map(([t, d]) => html`<li><b>${t}</b>${d}</li>`)}</ul>` : ''}
     ${job.more.length ? html`<ul class="extra" id="job-${i}-more">${job.more.map(m => html`<li>${m}</li>`)}</ul>
     <button class="tl-more" type="button" aria-expanded="false" aria-controls="job-${i}-more" data-more="${job.more.length}">Show ${job.more.length} details</button>` : ''}
   </div>
@@ -1479,7 +1571,7 @@ const renderHistory = () => html`
   <div class="wrap">
     <p class="eyebrow">Experience</p>
     <h2 class="h2" id="xp-h">Nine years building apps that hundreds of thousands of people use.</h2>
-    <p class="sub">Employment, newest first. Projects I built outside my day job are further down.</p>
+    <p class="sub">Employment, newest first.</p>
     <ol class="tl">${JOBS.map(renderJob)}
       <li class="edu"><span class="when mono">${EDUCATION.when}</span><span class="node" aria-hidden="true"></span><div class="body"><h3>${EDUCATION.what}</h3><p class="org"><b>${EDUCATION.where}</b></p></div></li>
     </ol>
@@ -1495,39 +1587,56 @@ const renderHow = () => html`
     <p class="sub">How I approach the work, whichever team I’m on.</p>
     <ul class="how" role="list">${HOW.map(([title, body]) => html`<li><h3><span>${title}</span></h3><p>${body}</p></li>`)}</ul>
     <section class="agentic" aria-labelledby="ag-h">
-      <p class="eyebrow">Agentic coding</p>
-      <h3 class="t" id="ag-h">Agents write the code. I own the plan.</h3>
-      <p class="line">On my own builds, coding agents write most of the code. I write the plans, set the repo rules, and make the architecture and product calls.</p>
+      <p class="eyebrow">How I use AI</p>
+      <h3 class="t" id="ag-h">AI-Assisted Engineering.</h3>
+      <p class="line">AI tools make me faster. The engineering judgment stays with me: I write the plan and acceptance criteria, make the architecture calls, and every change passes automated tests and my review before it ships.</p>
       <div class="stripw"><span class="wire" aria-hidden="true"></span><span class="track" aria-hidden="true"><span class="tok"></span></span>
       <ol class="strip">
         ${PROCESS.map(([step, lane, tagText, artefact]) => html`<li class="${lane}"${GATE_DELAY[step] ? html` style="--d:${GATE_DELAY[step]}"` : ''}><span class="nm"><span class="g" aria-hidden="true"></span>${step}</span><span class="lane">${tagText}</span><span class="art">${artefact}</span></li>`)}
       </ol></div>
-      <p class="more">Every piece of work starts as a written plan: the scope, the files it touches, numbered acceptance criteria, and the decisions that stay with a person. Each repo has rules the agent works inside, including what it must never do without a human asking, like deploying, changing infrastructure or permissions, or weakening a security control. Tests run on every change, and anything touching infrastructure, CI or the database waits for my review before it merges.</p>
-      <p class="more">I also ship AI features to production, including a research agent that searches the public web over several bounded turns. It cites a source for every passage, a second call with no tools turns the research into a form, and code drops any claim without a source before a person sees it. Every run has hard limits on turns and searches, and its cost is recorded. The agent never writes to a record: a person reads its output and decides.</p>
+      <p class="more">Repo rules spell out what AI tools may never do without a person asking: deploy, change infrastructure or permissions, or weaken a security control. Anything touching infrastructure, CI or the database waits for my review before it merges.</p>
     </section>
     <dl class="tk">${TOOLKIT.map(([group, list]) => html`<div><dt>${group}</dt><dd>${list}</dd></div>`)}</dl>
   </div>
 </section>`;
 
 const renderTile = p => html`
-<li><a class="ptile t-${p.id}" href="#${p.id}" style="--pc:${p.pc}" aria-labelledby="t-${p.id}">
+<li class="w-${p.id}"><a class="ptile t-${p.id}" href="#${p.id}" style="--pc:${p.pc}" aria-labelledby="t-${p.id}">
   <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift">${p.tile.map(item => device([item[0], item[1], ''], '(max-width: 699px) 92vw, (max-width: 1023px) 46vw, 720px'))}</div></div></div>
   <div class="ptxt">
-    <span class="pmeta"><span>${p.homeWhen || p.when}</span><span>${p.stackLine}</span>${p.tileStatus ? html`<span class="st ${p.tileStatus[1]}">${p.tileStatus[0]}</span>` : ''}</span>
+    <span class="pmeta"><span class="st"><i class="sdot ${STATUS[p.id]}" aria-hidden="true"></i>${STATUS_LABEL[STATUS[p.id]]}</span><span>${p.homeWhen || p.when}</span></span>
     <h3 id="t-${p.id}">${p.name}</h3>
     <p>${p.home}</p>
+    <ul class="pwin" role="list" aria-label="Outcomes">${p.tileWins.map(w => html`<li>${w}</li>`)}</ul>
+    <ul class="pstk" role="list" aria-label="Stack">${p.tileStack.map(t => html`<li>${t}</li>`)}</ul>
   </div>
   <span class="parrow" aria-hidden="true">${ICON_ARROW}</span>
 </a></li>`;
 
+/* The production AI panel sits beside the flagship tile. Facts from the Froese research agent. */
+const AI_POINTS = [
+  ['Sources', 'The API attaches a citation to every passage, and code drops any claim without one.'],
+  ['Structured output', 'A second call with no tools or internet turns the research into a fixed form, checked before it’s accepted.'],
+  ['Limits', 'Up to six turns and a capped number of searches per run, so a loop can’t run up a bill.'],
+  ['Cost', 'Every run records its searches and token cost, and the rep sees it.'],
+  ['Human review', 'It never writes to a record. A rep reads the brief and decides. Tests prove an unsourced claim can’t survive.'],
+];
+const renderAI = () => html`<li class="w-ai"><section class="aip" aria-labelledby="ai-h">
+  <p class="eyebrow">Production AI · Froese Financial</p>
+  <h3 id="ai-h">A research agent that cites every claim.</h3>
+  <p>Before a sales call, it researches a company on the public web and returns a brief a rep can check line by line.</p>
+  <dl>${AI_POINTS.map(([k, v]) => html`<div><dt>${k}</dt><dd>${v}</dd></div>`)}</dl>
+  <a class="tlink" href="#froese">How it’s built, in the case study ${ICON_ARROW}</a>
+</section></li>`;
 const renderProjects = () => html`
 <section id="projects" class="ink" aria-labelledby="pj-h">
   <div class="wrap">
     <p class="eyebrow">Projects</p>
-    <h2 class="h2" id="pj-h">Six products, owned <em>end to end.</em></h2>
-    <p class="sub">I built these in the evenings and at weekends, outside my day job. Dates show when I was building. They’re ordered by real use, starting with Froese and LinkPerks, which are in clients’ hands today.</p>
+    <h2 class="h2" id="pj-h">Selected Engineering <em>Projects.</em></h2>
+    <p class="sub">Products I owned end to end, from the design doc to production, separate from the employment above. Froese Financial leads, with its production AI.</p>
     ${FREELANCE_CONTEXT ? html`<p class="sub">${FREELANCE_CONTEXT}</p>` : ''}
-    <ul class="wall" role="list">${PROJECTS.map(renderTile)}</ul>
+    <ul class="legend" role="list" aria-label="Status key">${LEGEND.map(([k, label]) => html`<li><i class="sdot ${k}" aria-hidden="true"></i><b>${label}</b></li>`)}</ul>
+    <ul class="wall" role="list">${PROJECTS.map((p, i) => i === 0 ? html`${renderTile(p)}${renderAI()}` : renderTile(p))}</ul>
   </div>
 </section>`;
 
@@ -1536,10 +1645,10 @@ const renderContact = () => html`
   <div class="wrap">
     <p class="eyebrow">Contact</p>
     <h2 id="ct-h" class="h2">Hiring for a <em>Staff</em> or senior engineer?</h2>
-    <p class="sub">I’m open to Staff roles, full-time or contract, remote, and TN‑eligible for US roles. I’m in ${PROFILE.city}, on Central&nbsp;Time.</p>
+    <p class="sub">I’m open to Senior and Staff engineering roles, remote or with relocation, in Canada and the US (TN‑eligible). I’m in ${PROFILE.city}, on Central&nbsp;Time.</p>
     <a class="mail" href="mailto:${PROFILE.email}">${mailParts(PROFILE.email)}</a>
     <div class="acts"><button class="btn" type="button" data-copy>${COPY_LABEL}</button><a class="btn" href="joseph-sworyk-resume.pdf" data-resume download="Joseph-Sworyk-Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Resume (PDF)</a><a class="btn icon" href="${PROFILE.linkedin}" rel="noopener" aria-label="LinkedIn">${ICON_LI}</a></div>
-    <p class="walk">Email me and I’ll walk you through the code behind any project here, the decisions in it, and how I plan the work that coding agents build.</p>
+    <p class="walk">Email me and I’ll walk you through the code behind any project here, the decisions in it, and how I use AI tools with tests and review as the gate.</p>
   </div>
 </section>`;
 
@@ -1554,7 +1663,7 @@ const renderFooter = () => html`
   </div>
 </footer>`;
 
-const renderHome = () => html`${renderHero()}${renderHistory()}${renderHow()}${renderProjects()}${renderContact()}`;
+const renderHome = () => html`${renderHero()}${renderHistory()}${renderProjects()}${renderHow()}${renderContact()}`;
 
 /* ---------- Case page renderer ---------- */
 /* Ordered by real use: work in clients’ hands first, own and pre-launch builds last. */
@@ -1596,8 +1705,8 @@ const RAIL_SIZES = { w: '(max-width: 760px) 72vw, 960px', p: '300px', sq: '360px
 const renderCase = p => {
   const next = byId(ORDER[(ORDER.indexOf(p.id) + 1) % ORDER.length]);
   const shots = shotsFor(p), total = shots.length, nStage = p.stage.items.length, nInter = p.interlude ? 1 : 0;
-  const spec = [['Role', p.role], ['Team', p.team], ['Timeline', p.when], ['Stack', p.stackLine]];
-  const n = spec.length + (p.site ? 1 : 0) + (p.status ? 1 : 0);
+  const spec = [['Role', p.role], ['Team', p.team], ['Timeline', p.when], ['Stack', p.stackLine], ['Engagement', p.engagement]];
+  const n = spec.length + (p.site ? 1 : 0);
   const enlarge = (i, caption) => `Enlarge image ${i + 1} of ${total}: ${caption}`;
   const blk = (id, title, body) => html`<section class="blk" aria-labelledby="${id}"><h2 id="${id}">${title}</h2><div class="bd">${body}</div></section>`;
   const peek = next.stage.items[0];
@@ -1607,7 +1716,7 @@ const renderCase = p => {
     <div class="amb c-amb" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i><span class="dots"></span></div>
     <div class="wrap c-head">
       <a class="back" href="#projects">${ICON_BACK}All projects</a>
-      <p class="kick mono">${tag(p.id)}<span>${p.when}</span>${p.client ? html`<span>Client: ${p.client}</span>` : ''}</p>
+      <p class="kick mono"><span class="st"><i class="sdot ${STATUS[p.id]}" aria-hidden="true"></i>${STATUS_LABEL[STATUS[p.id]]}</span><span>${p.when}</span>${p.client ? html`<span>Client: ${p.client}</span>` : ''}</p>
       <h1 tabindex="-1" id="case-h1">${p.name}</h1>
       <p class="sum">${p.one}</p>
     </div>
@@ -1618,7 +1727,6 @@ const renderCase = p => {
       <dl class="spec" style="--n:${n}">
         ${spec.map(([k, v]) => html`<div><dt>${k}</dt><dd>${v}</dd></div>`)}
         ${p.site ? html`<div><dt>${p.site.label}</dt><dd><a class="tlink" href="${p.site.href}" rel="noopener">${p.site.text}</a></dd></div>` : ''}
-        ${p.status ? html`<div><dt>Status</dt><dd>${p.status}</dd></div>` : ''}
       </dl>
       ${p.outcomes.length ? html`<ul class="outc" role="list" aria-label="Outcomes">${p.outcomes.map(([big, small]) => html`<li><strong>${big}</strong><span>${small}</span></li>`)}</ul>` : ''}
     </div>
