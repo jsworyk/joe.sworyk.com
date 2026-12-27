@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Joe Sworyk portfolio</title>
-<meta name="claude:search" content="Portfolio of Joe Sworyk, a senior full-stack engineer in Winnipeg (Staff Software Engineer at Craver Solutions, over five years at Amazon) who works in TypeScript, React, React Native and Node. It opens on a dark hero with a live phone demo that re-brands itself from a brand colour and shows its contrast checks, then a dated work history (Craver Solutions, Arena Physica, Amazon, Toronto Star, Perfect Presence, Scrawlr), a wall of six selected engineering projects (Froese Financial first, with its production research agent, then LinkPerks, Alooma Network, FatTuna, HotSpot and Trainr) with stack, status, outcomes and case studies, a How I work section with a skills list and his AI-assisted engineering process, and contact details. Availability: open to Senior and Staff engineering roles, remote or relocation, Canada and US, TN-eligible, Central Time. Also a developer resume, CV or work showcase.">
+<meta name="claude:search" content="Portfolio of Joe Sworyk, a senior full-stack engineer in Winnipeg (Staff Software Engineer at Craver Solutions, over five years at Amazon) who works in TypeScript, React, React Native and Node. It opens on a dark hero with a live phone demo that re-brands itself from a brand colour and shows its contrast checks, then a dated work history (Craver Solutions, Arena Physica, Amazon, Toronto Star, Perfect Presence, Scrawlr), a wall of seven selected engineering projects (Froese Financial first, with its production research agent, then Moon Poker, a free-to-play poker app where he was a founding engineer, LinkPerks, Alooma Network, FatTuna, HotSpot and Trainr) with stack, status, outcomes and case studies, a How I work section with a skills list and his AI-assisted engineering process, and contact details. Availability: open to Senior and Staff engineering roles, remote or relocation, Canada and US, TN-eligible, Central Time. Also a developer resume, CV or work showcase.">
 <meta name="description" content="Joe Sworyk is a senior full-stack engineer in Winnipeg: 9+ years across React, React Native, Node, Postgres and AWS, over five at Amazon, now Staff Software Engineer at Craver Solutions. Open to Senior and Staff engineering roles, remote or relocation, Canada and US.">
 <link rel="canonical" href="https://joe.sworyk.com/">
 <meta property="og:url" content="https://joe.sworyk.com/">
@@ -368,8 +368,11 @@ body.menu-open{overflow:hidden}
 .wall>li{grid-column:span 4;height:560px}
 .wall>li.w-froese{grid-column:span 7;height:640px}
 .wall>li.w-ai{grid-column:span 5;height:640px}
+.wall>li.w-moonpoker{grid-column:span 7;height:600px}
 .wall>li.w-linkperks{grid-column:span 5;height:600px}
 .wall>li.w-alooma{grid-column:span 7;height:600px}
+.wall>li.w-fattuna{grid-column:span 5;height:600px}
+.wall>li.w-hotspot,.wall>li.w-trainr{grid-column:span 6}
 /* Status legend and tile extras: stack chips and outcomes */
 .legend{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;font:400 12.5px/1.4 var(--f-mono);color:var(--ink-mute)}
 .legend li,.pmeta .st{display:inline-flex;align-items:center;gap:6px}
@@ -432,6 +435,9 @@ body.menu-open{overflow:hidden}
 .t-alooma .phone{width:33%;bottom:-40px}
 .t-alooma .phone:first-child{left:calc(50% - 33% - 6px)}
 .t-alooma .phone:last-child{left:calc(50% + 6px);bottom:0}
+.t-moonpoker .phone{width:30%;bottom:-48px}
+.t-moonpoker .phone:first-child{left:calc(50% - 30% - 8px);z-index:2}
+.t-moonpoker .phone:last-child{left:calc(50% + 8px);bottom:8px}
 .t-fattuna .phone{width:30%}
 .t-fattuna .phone:first-child{left:14%;bottom:-48px;z-index:2}
 .t-fattuna .phone:last-child{right:12%;bottom:0;filter:brightness(.8)}
@@ -447,7 +453,6 @@ body.menu-open{overflow:hidden}
   .wall>li:nth-child(n){grid-column:span 1;height:540px}
   .wall>li.w-froese,.wall>li.w-ai{grid-column:span 2}
   .wall>li.w-ai{height:auto}
-  .wall>li.w-trainr{grid-column:span 2}
 }
 @media(max-width:699px){
   #projects{padding:96px 0 80px}
@@ -541,6 +546,7 @@ footer details[open]{flex-basis:100%;order:3}
 .cp-phones .s1{margin-bottom:-40px}
 .cp-phones .s2{margin-bottom:8px}
 .cp-phones .s3{margin-bottom:-40px}
+.cp-phones .k-card img{border-radius:20px}
 .cp-web-phones .s1{width:min(960px,80vw);margin-inline:auto}
 .cp-web-phones .s2,.cp-web-phones .s3{position:absolute;z-index:3;width:min(230px,20vw);bottom:-24px}
 .cp-web-phones .s2{left:2%}
@@ -953,6 +959,17 @@ footer details[open]{flex-basis:100%;order:3}
   <dl><div><dt>Sources</dt><dd>The API attaches a citation to every passage, and code drops any claim without one.</dd></div><div><dt>Structured output</dt><dd>A second call with no tools or internet turns the research into a fixed form, checked before it’s accepted.</dd></div><div><dt>Limits</dt><dd>Up to six turns and a capped number of searches per run, so a loop can’t run up a bill.</dd></div><div><dt>Cost</dt><dd>Every run records its searches and token cost, and the rep sees it.</dd></div><div><dt>Human review</dt><dd>It never writes to a record. A rep reads the brief and decides. Tests prove an unsourced claim can’t survive.</dd></div></dl>
   <a class="tlink" href="#froese">How it’s built, in the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
 </section></li>
+<li class="w-moonpoker"><a class="ptile t-moonpoker" href="#moonpoker" style="--pc:#8b3dff" aria-labelledby="t-moonpoker">
+  <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="phone"><img src="img/mp-table.jpg" width="660" height="1434" alt="" loading="lazy" decoding="async"></div><div class="phone"><img src="img/mp-lobby.jpg" width="660" height="1434" alt="" loading="lazy" decoding="async"></div></div></div></div>
+  <div class="ptxt">
+    <span class="pmeta"><span class="st"><i class="sdot done" aria-hidden="true"></i>Completed</span><span>Nov 2023–Sep 2025</span></span>
+    <h3 id="t-moonpoker">Moon Poker</h3>
+    <p>A free-to-play poker app with nightly live tournaments for real cash prizes.</p>
+    <ul class="pwin" role="list" aria-label="Outcomes"><li>$8,000 in cash prizes paid out by Sep 2024</li><li>Live six-seat tables on a 10-second clock</li></ul>
+    <ul class="pstk" role="list" aria-label="Stack"><li>React Native</li><li>WebSockets</li><li>RevenueCat</li><li>AdMob</li><li>Firebase</li><li>Branch</li></ul>
+  </div>
+  <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+</a></li>
 <li class="w-linkperks"><a class="ptile t-linkperks" href="#linkperks" style="--pc:#14b8a6" aria-labelledby="t-linkperks">
   <div class="pstage" aria-hidden="true"><div class="devs"><div class="lift"><div class="card"><img src="img/linkperks-offers.jpg" width="660" height="660" alt="" loading="lazy" decoding="async"></div><div class="card"><img src="img/linkperks-map.jpg" width="421" height="415" alt="" loading="lazy" decoding="async"></div></div></div></div>
   <div class="ptxt">
@@ -1105,10 +1122,10 @@ const PROFILE = {
 };
 const FREELANCE_CONTEXT = '';    // Joe's own sentence on how the project work fits around his day job. Empty = not rendered.
 /* Engagement type per project (case pages only). 'free' = Freelance, 'side' = Side project. */
-const ENGAGEMENT = { fattuna: 'free', froese: 'free', alooma: 'free', linkperks: 'free', trainr: 'free', hotspot: 'free' };
-const TAG_LABEL = { free: 'Freelance', side: 'Side project' };
+const ENGAGEMENT = { moonpoker: 'found', fattuna: 'free', froese: 'free', alooma: 'free', linkperks: 'free', trainr: 'free', hotspot: 'free' };
+const TAG_LABEL = { free: 'Freelance', side: 'Side project', found: 'Founding team' };
 /* Project status, shown on every tile and case page. Joe: flip any of these. 'maint' = live and I still ship to it. */
-const STATUS = { froese: 'maint', linkperks: 'live', alooma: 'done', fattuna: 'done', hotspot: 'done', trainr: 'pre' };
+const STATUS = { froese: 'maint', moonpoker: 'done', linkperks: 'live', alooma: 'done', fattuna: 'done', hotspot: 'done', trainr: 'pre' };
 const STATUS_LABEL = { maint: 'Live · maintained', live: 'Live on iOS & Android', done: 'Completed', pre: 'Pre-launch' };
 const LEGEND = [['maint', 'Live · maintained'], ['live', 'Live, released'], ['done', 'Completed'], ['pre', 'Pre-launch']];
 const DEFAULT_BRAND = '#f97316';
@@ -1217,6 +1234,7 @@ const IMAGES = {
   'hs-venues.jpg': [1600, 1000], 'hs-venue.jpg': [1600, 1000], 'hs-content.jpg': [1600, 1000], 'hs-content-crop.jpg': [1280, 800], 'hs-users.jpg': [1600, 1000],
   'hs-requests.jpg': [1600, 1000, false],   // no 800px copy
   'linkperks-site.jpg': [1600, 1000], 'linkperks-offers.jpg': [660, 660], 'linkperks-map.jpg': [421, 415],
+  'mp-lobby.jpg': [660, 1434], 'mp-table.jpg': [660, 1434], 'mp-info.jpg': [660, 744],
   'trainr-site.jpg': [1600, 1000], 'trainr-app.jpg': [660, 1434], 'trainr-app-plan.jpg': [660, 760],
 };
 /* Screenshots 1280px wide or more also ship an 800px copy (name-800.jpg). */
@@ -1325,6 +1343,28 @@ const PROJECTS = [
     interlude: ['fr-leaderboard.jpg', 'Leaderboard'],
     gallery: [['w', 'fr-lead.jpg', 'Lead page with call log and notes'], ['w', 'fr-leads.jpg', 'Leads'], ['w', 'fr-dialler.jpg', 'Dialler call plan'], ['w', 'froese-site.jpg', 'Marketing site, live at froesefinancial.ca', { text: 'froesefinancial.ca', href: 'https://froesefinancial.ca' }]],
     galleryNote: 'CRM screens show synthetic demo data, never client records.',
+  },
+  {
+    id: 'moonpoker', name: 'Moon Poker', pc: '#8b3dff', when: 'Nov 2023–Sep 2025',
+    stackLine: 'React Native · WebSockets · Payments', client: 'Moon Gaming Inc.',
+    tileStack: ['React Native', 'WebSockets', 'RevenueCat', 'AdMob', 'Firebase', 'Branch'],
+    tileWins: ['$8,000 in cash prizes paid out by Sep 2024', 'Live six-seat tables on a 10-second clock'],
+    one: 'A free-to-play poker app from Toronto with nightly hyper-turbo tournaments for real cash prizes. Players enter with stars they earn, not their own money.',
+    home: 'A free-to-play poker app with nightly live tournaments for real cash prizes.',
+    role: 'Founding engineer', team: '2 on the app', engagement: 'Founding team',
+    tile: [['phone', 'mp-table.jpg'], ['phone', 'mp-lobby.jpg']],
+    outcomes: [['On the App Store in 2024', 'a beta in June, then nightly 9 p.m. ET tournaments from September, including a $5,000 event.'], ['$8,000 in prizes paid out', 'to players by Sep 2024, as reported at the time.'], ['Two years of releases', 'from the first commit in Nov 2023 to the last build in Sep 2025, with 227 of the app’s 364 commits mine.']],
+    challenge: ['Moon Poker set out to make tournament poker free to play. Every night there was a fast tournament with real cash prizes, and the entry fee was stars: players earned them from streaks, referrals and watching an ad, or bought them in the app. Nobody had to pay to play.', 'I joined in Nov 2023 as a founding member of the technology team, before there was an app, and made product and technical calls that shaped both the app and the company. I built most of the React Native app, from the first login screen to the App Store: live tables, the in-app economy, payments, ads, sign-in and install attribution. The hard part was a live game where a 10-second hand timer, a phone on a weak connection and a store purchase all had to behave.', 'The service is no longer running, so the screens here are the app’s own code, run locally against sample data.'],
+    built: [['Live tables', 'Six-seat Texas Hold’em over WebSockets, with a 10-second hand timer, rebuys and emoji reactions. When a player can’t join, the app says why: the tournament is full, closed or hasn’t started.'], ['Lobby and tournaments', 'Upcoming and live tournaments with countdowns, registration and late registration, structure and payout tables, plus a separate mini game.'], ['Stars, Moon Rocks and the shop', 'Two in-app currencies, a character shop with rarity tiers, star packs through App Store and Google Play billing, and rewarded ads that pay out stars.'], ['Growth loops', 'Daily streaks, promo codes, cash referral rewards and an affiliate dashboard. Deep links carry a referral code from the install through to sign-up.'], ['Accounts and payouts', 'Email and phone verification, Sign in with Apple and Google, and payout settings for prize winners.']],
+    decisions: [
+      { title: 'Show an error only when the player caused it.', context: 'Players saw “Purchase Error” messages while the store loaded in the background, even on working connections. The connectivity check behind them was strict and often wrong.', options: 'Check the network before every store call, or only when a player taps buy.', choice: 'Background loading retries quietly and never shows a message. The connectivity check runs only for a purchase the player starts, against a lighter endpoint with a 3-second timeout, and assumes the phone is online if the check itself fails. A cancelled purchase stays silent.', cost: 'A real outage during background loading shows nothing until the player tries to buy.', result: 'Error messages appear only for purchases players actually start.' },
+      { title: 'Count the installs we paid for.', context: 'About 700 iOS installs showed up in Meta’s pixel but not in Ads Manager, so Meta couldn’t attribute them and under-spent on iOS.', choice: 'Add SKAdNetwork IDs for Meta and the other major ad networks to the app, and set up a conversion schema in Events Manager, with installs and purchases as conversion values.', cost: 'SKAdNetwork reports arrive late and in aggregate, so iOS numbers stay coarser than Android’s.' },
+      { title: 'Test against beta without a new build.', choice: 'A switch in the profile screen moves the app between the production and beta servers, the API and both sockets, and remembers the choice.', cost: 'The app has to restart after a switch.', result: 'New server features could be tested on the same build players had.' },
+    ],
+    details: ['Purchase errors sorted into nine kinds, each with its own message, and retries only for the kinds worth retrying.', 'Memoized store filters and fewer retries, after the store screen re-rendered so often the app stopped responding.', 'A dark navigation theme and an image fallback behind the animated background, so switching tabs never flashes white.', 'Analytics and push notifications through Firebase, and install attribution through AppsFlyer.'],
+    stack: ['React Native 0.72 (bare)', 'JavaScript + TypeScript', 'React Navigation 6', 'WebSockets', 'Reanimated', 'RevenueCat', 'Google Mobile Ads', 'Firebase', 'AppsFlyer', 'Branch', 'Sign in with Apple', 'Google Sign-In'],
+    stage: { comp: 'phones', items: [['phone', 'mp-lobby.jpg', 'Lobby: tonight’s tournament (sample data)'], ['phone', 'mp-table.jpg', 'A live six-seat table (sample data)'], ['card', 'mp-info.jpg', 'Tournament info: hyper turbo, 10-second hands']] },
+    gallery: [],
   },
   {
     id: 'alooma', name: 'Alooma Network', pc: '#a8926a', when: 'Jan 2026 · Nov 2026',
@@ -1443,7 +1483,7 @@ const PROJECTS = [
   },
 ];
 const byId = id => PROJECTS.find(p => p.id === id);
-const caseById = byId;   // all six projects have full case pages
+const caseById = byId;   // every project has a full case page
 
 /* ---------- Home renderers (pure: data in, SafeHTML out) ---------- */
 const NUMBER_WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
@@ -1667,7 +1707,7 @@ const renderHome = () => html`${renderHero()}${renderHistory()}${renderProjects(
 
 /* ---------- Case page renderer ---------- */
 /* Ordered by real use: work in clients’ hands first, own and pre-launch builds last. */
-{ const rank = ['froese', 'linkperks', 'alooma', 'fattuna', 'hotspot', 'trainr']; PROJECTS.sort((a, b) => rank.indexOf(a.id) - rank.indexOf(b.id)); }
+{ const rank = ['froese', 'moonpoker', 'linkperks', 'alooma', 'fattuna', 'hotspot', 'trainr']; PROJECTS.sort((a, b) => rank.indexOf(a.id) - rank.indexOf(b.id)); }
 const ORDER = PROJECTS.map(p => p.id);
 /* "Where the model stops": nodes are [kind, text]; kind m = model (dashed), c = code (solid), B = the trust boundary. */
 const renderFlow = f => {
